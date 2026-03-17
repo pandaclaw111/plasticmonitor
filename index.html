@@ -23,12 +23,7 @@
   --danger: #ef4444;
   --radius: 10px;
   --font: 'Inter', system-ui, -apple-system, sans-serif;
-  /* WEF Risk Categories */
-  --wef-economic: #dc2626;
-  --wef-environmental: #059669;
-  --wef-geopolitical: #d97706;
-  --wef-societal: #ca8a04;
-  --wef-technological: #2563eb;
+
   /* Legacy category colors (fallback) */
   --cat-climate: #059669;
   --cat-democracy: #ca8a04;
@@ -138,7 +133,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .modal-section { margin-bottom: 16px; }
 .modal-section-title { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; color: var(--text-muted); margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
 .modal-section p { font-size: 12px; line-height: 1.7; color: #c8cad8; }
-.intervention-box { background: linear-gradient(135deg, rgba(14,165,233,0.08), rgba(0,245,196,0.04)); border: 1px solid rgba(14,165,233,0.25); border-radius: 8px; padding: 12px 14px; margin-top: 14px; }
+.intervention-box { background: linear-gradient(135deg, rgba(14,165,233,0.08), rgba(56,189,248,0.04)); border: 1px solid rgba(14,165,233,0.25); border-radius: 8px; padding: 12px 14px; margin-top: 14px; }
 .intervention-box .label { font-size: 9px; font-weight: 800; text-transform: uppercase; color: var(--accent); letter-spacing: 0.5px; margin-bottom: 4px; }
 .intervention-box p { font-size: 12px; line-height: 1.6; color: var(--text); }
 .timeline-wrap { margin: 14px 0; }
@@ -371,7 +366,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .actor-movement-tag { background: rgba(239,68,68,0.1); color: #ef4444; border-radius: 3px; padding: 2px 6px; font-size: 9px; font-weight: 500; }
 .actor-harm { font-size: 11px; color: #c8cad8; margin-bottom: 6px; line-height: 1.5; }
 .actor-claim { font-size: 10px; color: var(--text-muted); font-style: italic; margin-bottom: 10px; }
-.actor-leverage { background: linear-gradient(135deg, rgba(14,165,233,0.08), rgba(0,245,196,0.04)); border: 1px solid rgba(14,165,233,0.25); border-radius: 6px; padding: 10px; margin-top: 8px; }
+.actor-leverage { background: linear-gradient(135deg, rgba(14,165,233,0.08), rgba(56,189,248,0.04)); border: 1px solid rgba(14,165,233,0.25); border-radius: 6px; padding: 10px; margin-top: 8px; }
 .actor-leverage-label { font-size: 9px; font-weight: 700; color: var(--accent); text-transform: uppercase; margin-bottom: 4px; }
 .actor-leverage-text { font-size: 11px; color: var(--text); line-height: 1.5; }
 .pattern-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
@@ -649,6 +644,89 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
   background: rgba(255,107,107,0.15);
   color: var(--danger);
 }
+
+/* ===== RESEARCH REQUEST MODAL ===== */
+.research-modal-overlay {
+  position: fixed; inset: 0; z-index: 260; background: rgba(0,0,0,0.88);
+  backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center;
+  padding: 20px; overflow-y: auto; pointer-events: none; visibility: hidden;
+}
+.research-modal-overlay.open { display: flex; pointer-events: auto; visibility: visible; }
+.research-modal {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 24px; max-width: 500px; width: 100%; position: relative; animation: slideUp 0.25s ease;
+}
+.research-modal-close {
+  position: absolute; top: 12px; right: 12px; background: var(--surface2); border: none;
+  color: var(--text-muted); width: 36px; height: 36px; border-radius: 6px; cursor: pointer;
+  font-size: 18px; display: flex; align-items: center; justify-content: center; transition: all 0.2s;
+}
+.research-modal-close:hover { background: var(--surface3); color: var(--text); }
+.research-modal-title { font-size: 18px; font-weight: 800; margin-bottom: 4px; padding-right: 40px; }
+.research-modal-subtitle { color: var(--text-muted); font-size: 12px; line-height: 1.6; margin-bottom: 16px; }
+.research-case-context {
+  background: var(--surface2); border-radius: 8px; padding: 10px 14px;
+  font-size: 11px; color: var(--accent); margin-bottom: 16px; display: flex; align-items: center; gap: 8px;
+}
+.research-case-context .case-id { color: var(--text-muted); font-size: 10px; }
+.research-form-group { margin-bottom: 14px; }
+.research-form-label {
+  font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;
+  color: var(--text-muted); margin-bottom: 6px; display: block;
+}
+.research-form-select {
+  width: 100%; background: var(--surface2); border: 1px solid var(--border); border-radius: 8px;
+  padding: 10px 12px; font-size: 12px; font-family: var(--font); color: var(--text);
+  outline: none; transition: border-color 0.2s; appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b7394' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 12px center;
+}
+.research-form-select:focus { border-color: var(--accent); }
+.research-form-textarea {
+  width: 100%; min-height: 100px; resize: vertical; background: var(--surface2);
+  border: 1px solid var(--border); border-radius: 8px; padding: 12px; font-size: 13px;
+  font-family: var(--font); color: var(--text); outline: none; transition: border-color 0.2s;
+}
+.research-form-textarea:focus { border-color: var(--accent); }
+.research-form-textarea::placeholder { color: var(--text-muted); }
+.research-priority-pills { display: flex; gap: 8px; }
+.research-priority-pill {
+  flex: 1; text-align: center; background: var(--surface2); border: 1px solid var(--border);
+  border-radius: 8px; padding: 8px 12px; font-size: 12px; font-weight: 600;
+  color: var(--text-muted); cursor: pointer; transition: all 0.15s;
+}
+.research-priority-pill:hover { border-color: var(--accent); color: var(--text); }
+.research-priority-pill.active { background: rgba(14,165,233,0.15); border-color: var(--accent); color: var(--accent); }
+.research-priority-pill.urgent.active { background: rgba(255,107,107,0.15); border-color: var(--danger); color: var(--danger); }
+.research-submit-btn {
+  width: 100%; background: linear-gradient(135deg, var(--accent), #38bdf8); border: none;
+  border-radius: 8px; padding: 14px; font-size: 14px; font-weight: 700; color: #000;
+  cursor: pointer; transition: all 0.2s; font-family: var(--font); margin-top: 4px;
+}
+.research-submit-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(14,165,233,0.3); }
+.research-submit-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+.research-status {
+  text-align: center; padding: 12px; border-radius: 8px; font-size: 13px;
+  font-weight: 600; margin-top: 12px; display: none;
+}
+.research-status.success { display: block; background: rgba(14,165,233,0.15); color: var(--accent); }
+.research-status.error { display: block; background: rgba(255,107,107,0.15); color: var(--danger); }
+
+/* Case modal action buttons */
+.modal-action-buttons {
+  display: flex; gap: 8px; margin-top: 16px; padding-top: 16px;
+  border-top: 1px solid var(--border); flex-wrap: wrap;
+}
+.modal-action-btn {
+  flex: 1; min-width: 140px; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface2); color: var(--text-muted); font-size: 12px; font-weight: 600;
+  font-family: var(--font); cursor: pointer; transition: all 0.2s; display: flex;
+  align-items: center; justify-content: center; gap: 6px;
+}
+.modal-action-btn:hover { border-color: var(--accent); color: var(--text); background: var(--surface3); }
+.modal-action-btn.research:hover { border-color: var(--accent4); color: var(--accent4); }
+.modal-action-btn.bug-report:hover { border-color: var(--danger); color: var(--danger); }
+
 /* Upcoming page section headers */
 #page-upcoming .briefing-section-title { font-size:16px; font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px; }
 /* Compact candidate grid */
@@ -746,11 +824,13 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .about-community-subtitle { font-size: 12px; color: var(--text-muted); margin-top: 12px; }
 .about-community-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(14,165,233,0.1); border: 1px solid rgba(14,165,233,0.25); border-radius: 20px; padding: 6px 14px; font-size: 11px; font-weight: 600; color: var(--accent); margin-bottom: 20px; }
 .about-community-badge::before { content: '🌍'; }
+
+@media (max-width: 600px) { .filters select, .filters input[type=search] { width: 100%; min-width: 0; flex: 1 1 calc(50% - 4px); font-size: 11px; } .filters { gap: 6px; } }
 </style>
 </head>
 <body>
 <nav>
-  <div class="nav-logo" onclick="showTab('about')" style="cursor:pointer;" title="About PlasticMonitor">PLASTIC<span>Monitor</span></div>
+  <div class="nav-logo" onclick="showTab('about')" style="cursor:pointer;" title="About PLASTICMonitor">PLASTIC<span>Monitor</span></div>
   <button class="nav-tab" data-tab="upcoming">🚨 Active Campaigns</button>
   <button class="nav-tab" data-tab="cases">📚 Policy History</button>
   <button class="nav-tab" data-tab="ecosystem">🌐 Ecosystem</button>
@@ -774,17 +854,22 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
   <div class="filters">
     <input type="search" id="search-input" placeholder="Search cases..." style="flex:1;min-width:150px;max-width:300px;">
     <select id="filter-region"><option value="">All Regions</option></select>
-    <select id="filter-status"><option value="">Any Status</option><option value="norm-changed">✅ Norm Changed</option><option value="ongoing">⚡ Ongoing</option><option value="under-threat">⚠️ Under Threat</option><option value="partial">👁️ Partial Win</option><option value="failed">❌ Failed</option><option value="resolved">✅ Resolved</option></select>
-    <select id="filter-category"><option value="">All Categories</option><option value="Societal">Societal</option><option value="Environmental">Environmental</option><option value="Economic">Economic</option><option value="Geopolitical">Geopolitical</option><option value="Technological">Technological</option></select>
-    <select id="filter-tag"><option value="">All Tags</option><option value="institutional-trigger">Institutional Trigger</option><option value="compound-crisis">Compound Crisis</option><option value="visual-simplification">Visual Simplification</option><option value="identity-threat">Identity Threat</option><option value="slow-violence-made-visible">Slow Violence Made Visible</option><option value="manufactured-permission">Manufactured Permission</option><option value="participatory-structure">Participatory Structure</option><option value="cross-border-contagion">Cross-Border Contagion</option><option value="economic-shock-trigger">Economic Shock Trigger</option><option value="treaty-path">Treaty Path</option><option value="false-tip">Failed Tip</option></select>
+    <select id="filter-status">
+    <option value="">Any Status</option><option value="active">⚡ Active</option><option value="passed">✅ Passed</option><option value="proposed">📋 Proposed</option><option value="stalled">⏸️ Stalled</option><option value="failed">❌ Failed</option><option value="implemented">🏛️ Implemented</option><option value="legal-challenge">⚖️ Legal Challenge</option><option value="delayed">🕐 Delayed</option>
+    </select>
+
+    <select id="filter-tag">
+    <option value="">All Tags</option><optgroup label="Geography"><option value="US">US</option><option value="EU">EU</option><option value="Global">Global</option><option value="Canada">Canada</option><option value="UK">UK</option><option value="Australia">Australia</option><option value="Asia">Asia</option><option value="Africa">Africa</option><option value="Latin-America">Latin America</option><option value="Global-South">Global South</option></optgroup><optgroup label="Policy"><option value="epr">EPR</option><option value="ban">Ban</option><option value="treaty">Treaty</option><option value="federal">Federal</option><option value="state-level">State-level</option><option value="packaging">Packaging</option><option value="recycling">Recycling</option><option value="single-use">Single-use</option></optgroup><optgroup label="Issues"><option value="microplastics">Microplastics</option><option value="pfas">PFAS</option><option value="ocean">Ocean</option><option value="health">Health</option><option value="climate">Climate</option><option value="greenwashing">Greenwashing</option><option value="chemical-recycling">Chemical Recycling</option></optgroup>
+    </select>
+        <select id="filter-category"><option value="">All Categories</option><option value="epr">EPR / Producer Responsibility</option><option value="bans">Bans (bag, SUP, foam)</option><option value="microplastics-health">Microplastics &amp; Health</option><option value="treaty-international">Treaty &amp; International</option><option value="recycling-infrastructure">Recycling &amp; Infrastructure</option><option value="industry-opposition">Industry &amp; Opposition</option><option value="chemical-recycling">Chemical Recycling / False Solutions</option><option value="pfas">PFAS / Forever Chemicals</option><option value="ocean-marine">Ocean &amp; Marine</option><option value="deposit-return">Deposit Return / Bottle Bills</option></select>
     <div style="display:flex;align-items:center;gap:4px;"><span style="font-size:10px;color:var(--text-muted);">Min NCRS%:</span><input type="range" id="filter-score" min="0" max="100" value="0" style="width:60px;"><span id="score-val" style="font-size:10px;color:var(--text-muted);width:24px;">0%</span></div>
     <button class="filter-btn" id="reset-filters">↺</button>
   </div>
   <div class="filters" style="margin-bottom:8px;">
     <span style="font-size:10px;color:var(--text-muted);">Sort:</span>
     <button class="filter-btn" data-sort="num">#</button>
-    <button class="filter-btn active" data-sort="score">NCRS% ↓</button>
-    <button class="filter-btn" data-sort="outcome">Outcome ↓</button>
+    <button class="filter-btn active" data-sort="score" data-dir="desc">NCRS% ↓</button>
+    <button class="filter-btn" data-sort="status">Status</button>
     <button class="filter-btn" data-sort="year">Year</button>
   </div>
   <div class="results-count" id="results-count"></div>
@@ -792,7 +877,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
   <div class="pagination" id="pagination"></div>
 </div>
 <div class="page active" id="page-about">
-  <!-- Hero Section -->
+<!-- Hero Section -->
   <section class="about-hero">
     <h1 class="about-hero-title">PLASTIC<span>Monitor</span></h1>
     <p class="about-hero-subtitle">Tracking the global fight against plastic pollution — policy, movements, and the industry blocking change — where movements are brewing, who's involved, and when to act.</p>
@@ -847,7 +932,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
           <span class="about-ncrs-score" style="color:#fd9644;">7.5</span>
         </div>
       </div>
-    </div>
+</div>
   </section>
 
   <hr class="about-divider">
@@ -900,7 +985,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
       <div class="about-nav-card" onclick="showTab('upcoming')">
         <span class="about-nav-icon">📡</span>
         <div>
-          <div class="about-nav-title">Active Campaigns</div>
+          <div class="about-nav-title">Upcoming Movements</div>
           <p class="about-nav-desc">Emerging issues and intervention windows. What's building momentum right now and when to act.</p>
         </div>
       </div>
@@ -944,7 +1029,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
     <div class="about-community-section">
       <div class="about-section-label">Community</div>
       <h2 class="about-community-title">A living, community-driven database</h2>
-      <p class="about-community-text">PlasticMonitor is a dynamic research project that grows with your input. Every policy profile is built from public sources — and some details may be incomplete, outdated, or missing entirely. If you spot something wrong or know something we don't, we want to hear from you.</p>
+      <p class="about-community-text">MOVEMENTMonitor is a dynamic research project that grows with your input. Every movement profile is built from public sources — and some details may be incomplete, outdated, or missing entirely. If you spot something wrong or know something we don't, we want to hear from you.</p>
       <button class="about-community-cta" onclick="openReportModal()">📝 Suggest a Correction</button>
       <p class="about-community-subtitle">Flag a wrong source, add a missing organization, or share a relevant link.</p>
     </div>
@@ -962,10 +1047,10 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
     <div class="card-title" style="color:var(--accent);font-size:14px;">🌊 PlasticMonitor — Active Campaigns Intelligence</div>
     <p style="color:var(--text-muted);font-size:12px;">Live tracking of norm change candidates, intervention windows, and emerging movement signals. <strong style="color:var(--text);">NCRS = Norm Change Readiness Score (0–100%)</strong> — higher means closer to tipping point.</p>
     <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">
-      <span class="intel-briefing-stat"><span class="num">25M+</span><span class="label">US democracy protesters</span></span>
-      <span class="intel-briefing-stat"><span class="num">42+</span><span class="label">State AGs suing Meta</span></span>
-      <span class="intel-briefing-stat"><span class="num">$400B</span><span class="label">climate L&amp;D gap (vs $700M pledged)</span></span>
-      <span class="intel-briefing-stat"><span class="num">2026</span><span class="label">EU AI Act enforcement begins</span></span>
+      <span class="intel-briefing-stat"><span class="num">7</span><span class="label">US states with EPR packaging laws</span></span>
+      <span class="intel-briefing-stat"><span class="num">Aug 2026</span><span class="label">EU PPWR application begins</span></span>
+      <span class="intel-briefing-stat"><span class="num">5%</span><span class="label">US plastic recycling rate</span></span>
+      <span class="intel-briefing-stat"><span class="num">INC-5.2</span><span class="label">Plastics treaty stalled — no consensus</span></span>
     </div>
   </div>
 
@@ -1003,10 +1088,15 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
   <div class="eco-filters">
     <input type="search" id="eco-search" class="eco-search" placeholder="Search organizations, funders...">
     <button class="eco-filter-tag active" data-eco-filter="all">All</button>
-    <button class="eco-filter-tag" data-eco-filter="Climate">Climate</button>
-    <button class="eco-filter-tag" data-eco-filter="Democracy">Democracy</button>
-    <button class="eco-filter-tag" data-eco-filter="Digital">Digital Rights</button>
-    <button class="eco-filter-tag" data-eco-filter="Labor">Labor</button>
+    <button class="eco-filter-tag active" data-eco-filter="all">All</button>
+    <button class="eco-filter-tag" data-eco-filter="EPR">EPR</button>
+    <button class="eco-filter-tag" data-eco-filter="Ocean">Ocean & Marine</button>
+    <button class="eco-filter-tag" data-eco-filter="Microplastics">Health & Microplastics</button>
+    <button class="eco-filter-tag" data-eco-filter="Chemical">Chemical Recycling</button>
+    <button class="eco-filter-tag" data-eco-filter="Single-Use">Single-Use Bans</button>
+    <button class="eco-filter-tag" data-eco-filter="Industry">Industry Opposition</button>
+    <button class="eco-filter-tag" data-eco-filter="Treaty">Treaty Negotiations</button>
+    <button class="eco-filter-tag" data-eco-filter="Deposit">Deposit Return</button>
   </div>
   <div class="eco-tabs">
     <button class="eco-tab-btn active" data-eco="domains">🏛 Domains</button>
@@ -1101,15 +1191,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
         <li><strong>Leader Persistence (1-10):</strong> Are movement leaders sustained, protected, and able to continue despite opposition?</li>
       </ul>
       
-      <h3>WEF Risk Categories</h3>
-      <p>This dashboard organizes movements by the World Economic Forum's 5 Global Risk categories to reveal cross-domain connections:</p>
-      <ul>
-        <li><strong style="color:var(--wef-economic);">🔴 Economic:</strong> Labor, cost of living, debt, gig economy, AI displacement</li>
-        <li><strong style="color:var(--wef-environmental);">🟢 Environmental:</strong> Climate, plastics, water, extraction, biodiversity</li>
-        <li><strong style="color:var(--wef-geopolitical);">🟠 Geopolitical:</strong> War, sanctions, authoritarianism export, state conflict</li>
-        <li><strong style="color:var(--wef-societal);">🟡 Societal:</strong> Democracy, inequality, health, migration, polarization</li>
-        <li><strong style="color:var(--wef-technological);">🔵 Technological:</strong> AI governance, surveillance, digital rights, deepfakes</li>
-      </ul>
+
       
       <h3>Outcome Scoring</h3>
       <ul>
@@ -1125,14 +1207,14 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
       <p>The trigger doesn't create the conditions — the conditions determine when the trigger ignites. Build conditions relentlessly; be ready to amplify when the trigger comes.</p>
       
       <h3>Data Sources</h3>
-      <p>This dashboard synthesizes research from academic literature on social movements (Chenoweth, Tarrow, McAdam), WEF Global Risks methodology, historical case analysis, and real-time tracking of active campaigns. 154 cases spanning 1977-2026 across all continents.</p>
+      <p>This dashboard synthesizes research from academic literature on social movements (Chenoweth, Tarrow, McAdam), historical case analysis, and real-time tracking of active campaigns. 154 cases spanning 1977-2026 across all continents.</p>
     </div>
   </div>
 </div>
 <div class="modal-overlay" id="modal-overlay"><div class="modal" id="modal-content"></div></div>
 <footer class="footer">
   <p>🐼 PlasticMonitor · March 2026</p>
-  <p style="margin-top:4px;">Data: 153+ movement cases · NCRS: Norm Change Readiness Score · WEF Risk Categories · Emerging Trends</p>
+  <p style="margin-top:4px;">Data: 153+ movement cases · NCRS: Norm Change Readiness Score · Emerging Trends</p>
 </footer>
 <script>
 // ===== ENRICHED DATA (loaded from external JSON) =====
@@ -1532,109 +1614,102 @@ function renderNCRSBreakdown(ncrsScore) {
 }
 
 // ===== MOVEMENT LANGUAGE DATA =====
-const MOVEMENT_LANGUAGE = {
-  'MeToo': {
-    primaryHashtag: '#MeToo',
-    keySlogan: '"Me Too" — Tarana Burke (2006), viral via Alyssa Milano (2017)',
-    centralMetaphor: 'The mirror — if you say "me too," you reflect back someone else\'s experience',
-    viralMoment: 'Alyssa Milano\'s tweet + TIME "Silence Breakers" cover (Dec 2017)',
-    whyItWorked: 'Two words requiring almost no courage to say. Lowered barrier to participation exponentially. 12M Facebook posts in 24 hours.',
-    whatFailed: '#HimToo, #NotAllMen counter-hashtags; criticism of centering white Hollywood women over Tarana Burke\'s original focus'
+const MOVEMENT_LANGUAGE={
+  'Break Free From Plastic — Brand Audit Movement': {
+    primaryHashtag: '#BreakFreeFromPlastic',
+    keySlogan: '"Polluters Must Pay" — naming the top 3 corporate plastic polluters every year',
+    centralMetaphor: 'The brand audit — counting branded trash to hold corporations accountable by name',
+    viralMoment: 'Coca-Cola named #1 plastic polluter for 6th consecutive year (2024 brand audit)',
+    whyItWorked: 'Specific corporate names + quantitative evidence + global volunteer army. Impossible to dismiss as anecdotal.',
+    whatFailed: 'Corporate greenwashing ("World Without Waste") absorbs some pressure without systemic change'
   },
-  'Black Lives Matter — 2020 Tipping': {
-    primaryHashtag: '#BlackLivesMatter',
-    keySlogan: '"I Can\'t Breathe" — last words of Eric Garner (2014) and George Floyd (2020)',
-    centralMetaphor: 'The raised fist + "say their names" as memorial ritual',
-    viralMoment: 'Darnella Frazier\'s 9:29 video; BLACK LIVES MATTER painted on 16th Street NW',
-    whyItWorked: 'Video was irrefutable. 7 years of infrastructure from 2013-2020 activated instantly. 15-26M US participants.',
-    whatFailed: '"Defund the Police" — policy-accurate but politically catastrophic. 18% support, 58% opposition.'
+  'UN Global Plastics Treaty — INC Process Overview': {
+    primaryHashtag: '#EndPlasticPollution',
+    keySlogan: '"Turn Off the Tap" — production limits, not just cleanup',
+    centralMetaphor: 'The overflowing bathtub — mopping the floor while the tap is still running',
+    viralMoment: 'INC-5 collapse in Busan — petrostate bloc exposed as blockers on global stage',
+    whyItWorked: 'Reframes from waste management to production accountability. Forces upstream conversation.',
+    whatFailed: 'Consensus rule allows petrostate minority to veto majority will. Two failed sessions.'
   },
-  'Standing Rock / #NoDAPL': {
-    primaryHashtag: '#NoDAPL',
-    keySlogan: '"Mni Wiconi" / "Water is Life"',
-    centralMetaphor: '"Water Protectors" (not protesters) — stewardship vs. obstruction',
-    viralMoment: 'Attack dogs biting water protectors; veterans kneeling before elders',
-    whyItWorked: 'Indigenous language slogan felt universal yet rooted. Fused religious, environmental, and indigenous rights frames.',
-    whatFailed: 'Won temporary administrative victory but lost when Trump reversed; pipeline completed'
+  'Ocean Plastics Crisis and Global Ghost Gear Initiative': {
+    primaryHashtag: '#OceanPlastics',
+    keySlogan: '"By 2050, more plastic than fish in the ocean" — Ellen MacArthur Foundation',
+    centralMetaphor: 'The Great Pacific Garbage Patch — a floating continent of human waste',
+    viralMoment: 'Blue Planet II — David Attenborough showing whale with plastic bag; seahorse carrying cotton swab',
+    whyItWorked: 'Blue Planet effect is documented and measurable. Emotional connection to marine life transcends politics.',
+    whatFailed: 'Cleanup focus can distract from production reduction. Ocean Cleanup PR overshadows systemic advocacy.'
   },
-  'Fridays for Future': {
-    primaryHashtag: '#FridaysForFuture',
-    keySlogan: '"How dare you" — Greta Thunberg, UN 2019; "Our house is on fire"',
-    centralMetaphor: 'The school strike sign — handmade cardboard, a teenager alone',
-    viralMoment: 'Greta alone outside Swedish parliament; 4M+ strikers globally Sep 2019',
-    whyItWorked: 'A child sacrificing education to protest adult inaction is perfect moral inversion. "How dare you" = raw anger on diplomatic stage.',
-    whatFailed: 'Greta-centrism created fragility; no binding policy outcomes at 2019/2021 climate conferences'
+  'Microplastics — WHO Review and Emerging Regulation': {
+    primaryHashtag: '#MicroplasticsCrisis',
+    keySlogan: '"You Are What You Eat (Plastic)" — from ocean to blood to brain',
+    centralMetaphor: 'The invisible invasion — plastic particles too small to see but found in every human organ',
+    viralMoment: '2024-2025 studies finding microplastics in human brain tissue, testicles, placentas',
+    whyItWorked: 'Health framing transforms plastic from environmental issue to personal threat. Everyone is affected.',
+    whatFailed: 'EPA still has no maximum contaminant level for microplastics in drinking water'
   },
-  'Kenya Gen Z Accountability': {
-    primaryHashtag: '#RejectFinanceBill2024',
-    keySlogan: '"We are not our parents\' generation"',
-    centralMetaphor: 'Leaderless by design — an empty chair at the table they forced open',
-    viralMoment: 'Youth storming Parliament; TikTok organizing; fires outside State House',
-    whyItWorked: 'First successful Gen Z revolution. Digital-native organizing forced Finance Bill withdrawal in 48 hours.',
-    whatFailed: 'Post-victory fragmentation; movement energy dissipated without clear next demands'
+  'California SB 54 — Plastic Pollution Prevention and Packaging Producer Responsibility Act': {
+    primaryHashtag: '#CaliforniaLeads',
+    keySlogan: '"California leads — the nation follows"',
+    centralMetaphor: 'The domino — California as the first tile that tips the national cascade',
+    viralMoment: 'Governor Newsom signing SB 54 in 2022 — most comprehensive US plastic packaging law',
+    whyItWorked: 'California market size forces national compliance. What CA mandates, brands adopt everywhere.',
+    whatFailed: '2026 compliance planning still uncertain; industry lobbying for weaker implementation'
   },
-  'Pacific Islands ICJ Climate': {
-    primaryHashtag: '#ClimateJustice',
-    keySlogan: '"We are not drowning. We are fighting."',
-    centralMetaphor: 'Pacific Climate Warriors in traditional canoes blocking coal ships',
-    viralMoment: '2014 Newcastle blockade — traditional canoes vs. industrial port',
-    whyItWorked: 'Reframed Pacific islanders from victims to fighters. Beauty/fragility vs. industrial scale. ICJ victory July 2025.',
-    whatFailed: 'Still fighting for enforcement of ICJ advisory opinion'
+  'Rwanda Plastic Bag Ban — World\'s Strictest': {
+    primaryHashtag: '#RwandaClean',
+    keySlogan: '"Lead By Example" — proof that radical plastic bans work',
+    centralMetaphor: 'Kigali\'s spotless streets — the cleanest city in Africa as living proof',
+    viralMoment: 'Border agents confiscating plastic bags from travelers entering Rwanda',
+    whyItWorked: 'Irrefutable proof that strict enforcement is possible. Visual transformation of an entire country.',
+    whatFailed: 'Model struggles to export to countries without Rwanda\'s centralized governance structure'
   },
-  'Fast Fashion / Atacama': {
-    primaryHashtag: '#WhoMadeMyClothes',
-    keySlogan: '"Fast fashion\'s dump site is not a landfill — it\'s a desert"',
-    centralMetaphor: 'The Atacama clothing graveyard — your wardrobe ends here',
-    viralMoment: 'Mountains of discarded clothes in the Atacama Desert, Chile',
-    whyItWorked: 'Made invisible supply chain ending viscerally visible.',
-    whatFailed: 'Consumer behavior change limited; Shein IPO proceeding despite scrutiny'
-  },
-  'Marriage Equality — The Long Arc': {
-    primaryHashtag: '#LoveWins',
-    keySlogan: '"Love Wins" — Obergefell v. Hodges (2015)',
-    centralMetaphor: 'The rainbow — joy, diversity, promise; spectrum vs. single color',
-    viralMoment: 'White House illuminated in rainbow colors, June 26, 2015',
-    whyItWorked: 'Maximally elegant — names what movement is FOR (love) and implies there was a fight. Facebook profile filter enabled one-click solidarity.',
-    whatFailed: '"Religious freedom" counter-framing emerged; ongoing employment/housing discrimination'
-  },
-  'Chile Estallido Social': {
-    primaryHashtag: '#ChileDespertó',
-    keySlogan: '"No son 30 pesos, son 30 años" — "It\'s not 30 pesos, it\'s 30 years"',
-    centralMetaphor: 'The accumulation of grievances expressed through a trivial trigger (metro fare)',
-    viralMoment: 'Millions in Plaza Italia; laser pointers blinding police drones',
-    whyItWorked: 'Slogan compressed 30 years of neoliberal policy into one phrase. Won constitutional convention.',
-    whatFailed: 'New constitution rejected in 2022 referendum; movement fragmented'
+  'PFAS Forever Chemicals in Plastics — International Regulatory Push': {
+    primaryHashtag: '#BanPFAS',
+    keySlogan: '"Forever Chemicals, Now Banned" — chemicals that never break down, found in 97% of humans',
+    centralMetaphor: 'Forever — these chemicals persist longer than human civilization',
+    viralMoment: 'Dark Waters film (2019) + discovery of PFAS in 97% of human blood samples',
+    whyItWorked: 'The word "forever" is devastatingly effective. Nobody wants "forever chemicals" in their body.',
+    whatFailed: '10,000+ PFAS compounds make regulation complex; industry argues for substance-by-substance approach'
   }
 };
 
 // ===== INTERVENTION WINDOWS =====
-const INTERVENTION_WINDOWS = [
+const INTERVENTION_WINDOWS=[
+  {
+    date: 'May-July 2026',
+    title: 'US EPR Compliance Wave',
+    event: 'Maryland, Colorado, Washington all hit first compliance deadlines (data submission, PRO registration, fee payments)',
+    leverage: 'Seven US states now have active EPR packaging laws. First real money flowing from industry to recycling infrastructure. Oregon constitutional lawsuit could threaten entire model.',
+    movements: ['US EPR Laws', 'Oregon Constitutional Challenge', 'Packaging Reform'],
+    leadTime: '3 months preparation',
+    partnerships: 'Beyond Plastics, Circular Action Alliance, State recycling agencies'
+  },
+  {
+    date: 'August 2026',
+    title: 'EU PPWR Application Date',
+    event: 'EU Packaging and Packaging Waste Regulation begins application across all 27 member states',
+    leverage: 'First binding EU-wide packaging reuse and recycled content targets take effect. Global brands must comply or exit EU market. Sets global precedent.',
+    movements: ['EU PPWR', 'Recycled Content', 'Packaging Reuse', 'EPR'],
+    leadTime: '6 months compliance preparation',
+    partnerships: 'European Commission, Ellen MacArthur Foundation, Zero Waste Europe, Rethink Plastic Alliance'
+  },
   {
     date: 'September 2026',
-    title: 'UN General Assembly / SDG Summit',
-    event: 'Global leaders convene for SDG progress review',
-    leverage: 'Maximum visibility for cross-cutting issues (PFAS, microplastics, healthcare access). Multiple movement coalitions can coordinate messaging.',
-    movements: ['PFAS Forever Chemicals', 'Microplastics', 'Climate Finance', 'Global Health'],
+    title: 'UN General Assembly — Plastics Treaty Push',
+    event: 'Global leaders convene; plastics treaty advocates push for resumed INC negotiations after Busan/Geneva failures',
+    leverage: 'Maximum visibility for PFAS regulation, microplastics health data, and restarting INC process. High Ambition Coalition can coordinate messaging.',
+    movements: ['UN Plastics Treaty', 'PFAS Regulation', 'Microplastics Health', 'Ocean Plastics'],
     leadTime: '6 months preparation',
-    partnerships: 'UNEP, WHO, Environmental Health Coalition, Loss & Damage Fund'
+    partnerships: 'UNEP, High Ambition Coalition, Break Free From Plastic, Beyond Plastics'
   },
   {
     date: 'November 2026',
-    title: 'COP31 Australia + US Midterms',
-    event: 'Climate COP hosted by coal-exporting nation; US midterm elections',
-    leverage: 'Compound crisis moment: Australia\'s climate contradictions exposed globally while US democracy faces electoral test. Pacific Islands coalition has moral authority.',
-    movements: ['Deep Sea Mining', 'Cobalt Mining DRC', 'AI Data Center Water Crisis', 'US Democracy', 'Pacific ICJ'],
+    title: 'COP31 Australia — Plastics-Climate Nexus',
+    event: 'Climate COP with growing recognition of plastics-climate connection (plastics = 3.4% of global emissions)',
+    leverage: 'Plastics production as climate threat. Pacific Islands moral authority on ocean plastics. Petrochemical expansion plans vs. climate targets.',
+    movements: ['Plastic Production Caps', 'Ocean Plastics', 'Petrochemical Expansion'],
     leadTime: '8 months preparation',
-    partnerships: 'Pacific Islands Forum, DAIR Institute, Break Free From Plastic, ACLU'
-  },
-  {
-    date: '2028',
-    title: 'US Presidential Election',
-    event: 'Presidential election with democracy, AI governance, and climate as key issues',
-    leverage: 'Culmination of multi-year movement building. AI surveillance, democratic backsliding, and climate policy converge as electoral issues.',
-    movements: ['AI Surveillance', 'ICE Biometrics', 'Deepfakes', 'US Democracy', 'Climate'],
-    leadTime: '12 months+ coalition building',
-    partnerships: 'ACLU, EFF, Algorithmic Justice League, State AG coalitions'
+    partnerships: 'Pacific Islands Forum, Break Free From Plastic, CIEL, Beyond Plastics'
   }
 ];
 
@@ -1645,9 +1720,9 @@ let ALL_CASES = [];
 
 // Inline 2026 research cases (101+) — these are preserved and merged with cases.json
 // NCRS dimensions now use numeric values (1-10 each, sum = overall_readiness, max 60)
-const INLINE_CASES_2026 = [];
+const INLINE_CASES_2026=[];
 
-// Loading plastics policy data...
+// Load cases.json and merge with inline 2026 cases
 let casesDataLoaded = false;
 function loadCasesData() {
   fetch('cases.json')
@@ -1698,126 +1773,134 @@ function updateBadgeCount() {
   if (badge) badge.textContent = ALL_CASES.length + ' Cases';
 }
 
-// ===== WEF CATEGORY COLORS =====
-const WEF_COLORS = {
-  'Economic': '#dc2626',
-  'Environmental': '#059669',
-  'Geopolitical': '#d97706',
-  'Societal': '#ca8a04',
-  'Technological': '#2563eb'
-};
+
 
 // ===== FORECAST EVENTS =====
 const FORECAST_EVENTS={
   2025:[
-    {date:'Jul 23',title:'✅ ICJ Climate Advisory Opinion DELIVERED',movements:['Climate liability','Loss & Damage'],hot:true,enrichedId:'pacific-icj',
-     desc:'The International Court of Justice delivered its landmark advisory opinion on state obligations for climate change — the first time international law has formally established climate accountability. Pacific Island nations led by Vanuatu drove this 4-year campaign.',
-     whyItMatters:'Creates legal basis for compensation claims. Feeds directly into COP31 and national litigation. 100+ countries now have a foundation for climate lawsuits.',
-     orgs:'Pacific Islands Forum · Vanuatu government · World\'s Youth for Climate Justice · 350.org'},
-    {date:'Nov',title:'COP30 Belém, Brazil',movements:['Climate finance','Amazon','Indigenous rights'],hot:true,enrichedId:'loss-damage',
-     desc:'First COP hosted by a major Amazon nation. Brazil\'s Lula government positioned it as a Global South moment — but concrete outcomes on Loss & Damage funding fell short of the $400B/year need.',
-     whyItMatters:'The gap between pledged ($700M) and needed ($400B) is now formally documented. Civil society has a clear accountability frame: "You promised. You failed."',
-     orgs:'UNFCCC · Pacific Islands Forum · Climate Action Network · Loss and Damage Collaboration'},
-    {date:'Ongoing',title:'US Democracy Resistance (25M+ protests)',movements:['Anti-authoritarianism','Courts'],hot:true,enrichedId:'us-democracy',
-     desc:'The largest sustained protest movement since the 2020 BLM uprising. 25M+ Americans have participated in anti-authoritarian protests since January 2025, with ACLU filing 400+ legal challenges to executive overreach.',
-     whyItMatters:'The movement is sustaining — not fading. Courts remain the primary battleground. The 2026 midterms are the first electoral test.',
-     orgs:'ACLU · Protect Democracy · Indivisible · State AGs coalition'}
+    {date:'Aug',title:'INC-5.2 Geneva Collapse',movements:['UN Plastics Treaty','INC'],hot:true,enrichedId:'inc-process',
+     desc:'The resumed INC-5 session in Geneva ended without consensus, as the Like-Minded Group (led by Saudi Arabia, Russia, Iran) continued to block binding production limits and polymer caps.',
+     whyItMatters:'Two failed sessions mean there is no treaty and no clear procedural path forward. The High Ambition Coalition must find alternative strategies — regional agreements, bilateral treaties, or Article 15 voting.',
+     orgs:'UNEP · High Ambition Coalition · Break Free From Plastic · CIEL'},
+    {date:'Jul',title:'Oregon EPR Fees Begin Collection',movements:['US EPR','Packaging Reform'],hot:true,enrichedId:'oregon-epr',
+     desc:'Oregon became the first US state to actively collect EPR fees from producers — real money flowing from industry to recycling infrastructure for the first time.',
+     whyItMatters:'Proves EPR is operationally viable in the US. Data from Oregon\'s first year will validate or challenge the model that 6 other states have adopted.',
+     orgs:'Oregon DEQ · Circular Action Alliance · Beyond Plastics'},
+    {date:'Jul',title:'NAW v. Oregon DEQ — Constitutional Challenge Filed',movements:['US EPR','Legal Challenge'],hot:true,enrichedId:'naw-lawsuit',
+     desc:'National Association of Wholesaler-Distributors filed federal lawsuit challenging Oregon\'s EPR law as unconstitutional — threatening the entire PRO-based EPR model.',
+     whyItMatters:'If successful, could invalidate the EPR framework used by all 7 US states. Industry groups exploring parallel suits. The outcome shapes the entire US packaging policy landscape.',
+     orgs:'NAW · American Chemistry Council · Oregon DEQ · Circular Action Alliance'},
+    {date:'Ongoing',title:'Microplastics Found in Human Brain, Blood, Organs',movements:['Microplastics','Health'],hot:true,enrichedId:'microplastics-health',
+     desc:'Studies published 2024-2025 found microplastics in human brain tissue, testicles, ovaries, breast milk, placentas, and blood. The health science has crossed from concerning to alarming.',
+     whyItMatters:'Health framing transforms plastics from environmental issue to personal threat. NEJM cardiovascular study + brain tissue findings are shifting regulatory urgency.',
+     orgs:'WHO · 5 Gyres Institute · Plastic Health Coalition · NIEHS'}
   ],
   2026:[
-    {date:'Mar 22',title:'🇫🇷 France Municipal Election Second Round',movements:['France democracy','Far-right resistance'],hot:true,enrichedId:'france-far-right',
-     desc:'RN achieved best-ever municipal results — now governing in hundreds of French cities. This marks the qualitative shift from opposition to power at local level.',
-     whyItMatters:'Local power is how the far right embeds permanently. Libraries, cultural funding, policing priorities all change under RN mayors. The normalization window is NOW.',
-     orgs:'La France Insoumise · SOS Racisme · LICRA · Observatoire municipalités RN'},
-    {date:'Apr',title:'Section 702 FISA Expires',movements:['Digital rights','Surveillance reform'],hot:true,enrichedId:'digital-rights',
-     desc:'Section 702 of the Foreign Intelligence Surveillance Act — which enables mass collection of Americans\' digital communications — is up for reauthorization. Civil liberties groups are pushing for a warrant requirement.',
-     whyItMatters:'Section 702 is the legal basis for most mass digital surveillance. Reform now or entrench for another 5 years.',
-     orgs:'EFF · ACLU · Demand Progress · CDT'},
-    {date:'Jun 29',title:'EU Chat Control Final Deadline',movements:['Encryption','Digital rights'],hot:true,enrichedId:'eu-chat-control',
-     desc:'The EU\'s proposed Chat Control regulation — requiring all messaging apps to scan content for CSAM — would effectively ban end-to-end encryption. Privacy advocates call it a surveillance state backdoor.',
-     whyItMatters:'If passed, it sets a global precedent for mandated backdoors. If defeated, it shows democratic resistance to surveillance overreach can win.',
-     orgs:'EDRi · EFF · Mullvad · Signal Foundation · Mozilla'},
-    {date:'Jul 7',title:'🇫🇷 Le Pen Appeal Verdict',movements:['France democracy','Rule of law'],hot:true,enrichedId:'le-pen-trial',
-     desc:'Marine Le Pen\'s appeal against her 5-year election ban (embezzlement of €4.4M in EU funds) will either uphold accountability or signal that populist leaders are above the law.',
-     whyItMatters:'9 months before the 2027 presidential election. The verdict shapes the entire French political landscape. Civil society needs messaging frameworks ready regardless of outcome.',
-     orgs:'Transparency International France · Anticor · ATTAC · La France Insoumise'},
-    {date:'Aug 2',title:'EU AI Act High-Risk Enforcement Begins',movements:['AI governance','Biometric surveillance'],hot:true,enrichedId:'ai-governance',
-     desc:'The EU AI Act begins enforcing rules on high-risk AI applications — including bans on real-time biometric surveillance in public spaces, emotional recognition, and social scoring systems.',
-     whyItMatters:'First major AI regulation with teeth. Sets global precedent. Tech companies operating in EU must comply or exit. US companies watching closely — this drives US legislative pressure.',
-     orgs:'EU Commission DG CONNECT · AlgorithmWatch · EDRi · AI Now Institute'},
-    {date:'Sep',title:'UN General Assembly / SDG Summit',movements:['PFAS','Microplastics','Global Health'],hot:true,enrichedId:'pfas',
-     desc:'Maximum visibility moment for cross-cutting issues. PFAS contamination (97% of humans), microplastics in blood, and healthcare access failures are all addressable at the UN level.',
-     whyItMatters:'Multiple movement coalitions can coordinate messaging. The gap between SDG promises and delivery is starkest here.',
-     orgs:'UNEP · WHO · Environmental Health Coalition · Beyond Plastics'},
-    {date:'Mid-2026',title:'🇫🇷 Nahel Merzouk Murder Trial',movements:['France police violence','Racial justice'],hot:true,enrichedId:'france-police-violence',
-     desc:'Officer Florian M.\'s trial for the point-blank shooting of 17-year-old Nahel Merzouk — France\'s George Floyd moment. Video evidence is irrefutable. The verdict will define French racial justice norms.',
-     whyItMatters:'Accountability or impunity — no middle ground. The BLM playbook applies directly. European human rights law provides international pressure points.',
-     orgs:'Justice pour Nahel · SOS Racisme · Amnesty France · Ligue des droits de l\'homme'},
-    {date:'Nov',title:'US Midterm Elections',movements:['Democracy','Climate policy','Deepfakes','AI Surveillance'],hot:true,enrichedId:'us-democracy',
-     desc:'First electoral accountability moment for democratic backsliding. AI surveillance, deepfake disinformation, and climate policy are all on the ballot as live issues.',
-     whyItMatters:'Movement energy can convert to electoral power. The 3.5% rule applies: sustained mass participation changes outcomes.',
-     orgs:'ACLU · Indivisible · Climate Power · EFF · Protect Democracy'},
-    {date:'Nov',title:'COP31 Australia — Climate Contradiction',movements:['Climate','Deep Sea Mining','Pacific ICJ'],hot:true,enrichedId:'deep-sea-mining',
-     desc:'Australia hosts COP31 while being one of the world\'s top 10 coal exporters. The Pacific Islands — facing existential sea level rise — will be in the room with the country whose coal exports drive their destruction.',
-     whyItMatters:'Compound pressure: Australia\'s hypocrisy exposed globally + ICJ legal obligations + Pacific Islands moral authority. Maximum leverage for climate finance and deep sea mining moratorium.',
-     orgs:'Pacific Islands Forum · AYCC · 350.org · Deep Sea Conservation Coalition'}
+    {date:'Jan 1',title:'Colorado EPR Program Activates',movements:['US EPR','Packaging Reform'],hot:true,enrichedId:'colorado-epr',
+     desc:'Colorado\'s EPR packaging law officially took effect January 1, 2026 — mandatory producer fees and data reporting now required.',
+     whyItMatters:'Another state collecting real fees. Growing US EPR infrastructure creates momentum and industry acceptance.',
+     orgs:'Colorado CDPHE · Circular Action Alliance · Eco-Cycle'},
+    {date:'May 31',title:'Maryland & Washington EPR Data Deadlines',movements:['US EPR','Packaging Reform'],hot:true,enrichedId:'md-wa-epr',
+     desc:'Maryland producers face first compliance deadline May 31 for data submission. Washington PRO registration occurred early 2026 with first data due May 31.',
+     whyItMatters:'Six US states now have active EPR programs with real compliance obligations. Industry resistance is shifting from opposition to compliance.',
+     orgs:'Maryland MDE · Washington Ecology · Beyond Plastics'},
+    {date:'May',title:'Beyond Plastics: Plastic Detox Film Release',movements:['Plastic Health','Reproductive Health','Campaign'],warm:true,enrichedId:'plastic-detox',
+     desc:'Beyond Plastics\' Plastic Detox film and associated campaign mainstreams the connection between plastic chemicals and reproductive health.',
+     whyItMatters:'Fertility crisis + plastics connection is becoming mainstream. Powerful narrative frame that makes plastic pollution personal.',
+     orgs:'Beyond Plastics · Plastic Pollution Coalition · Defend Our Health'},
+    {date:'Jul 1',title:'Maryland PRO Registration Deadline',movements:['US EPR','Packaging Reform'],warm:true,enrichedId:'maryland-pro',
+     desc:'Maryland producers must register with a Producer Responsibility Organization by July 1, 2026.',
+     whyItMatters:'Sixth state to have operational PRO registration. Growing US EPR infrastructure.',
+     orgs:'Maryland MDE · Beyond Plastics'},
+    {date:'Aug',title:'EU PPWR Application Begins',movements:['EU PPWR','Packaging Reform','Recycled Content'],hot:true,enrichedId:'eu-ppwr',
+     desc:'The EU Packaging and Packaging Waste Regulation begins application across all 27 member states — binding recyclability, recycled content targets, and reuse quotas.',
+     whyItMatters:'Most comprehensive packaging regulation ever enacted. Global brands must comply. Sets worldwide precedent for packaging reform. Implementation timelines run through 2030-2040.',
+     orgs:'European Commission · Zero Waste Europe · Rethink Plastic Alliance · Ellen MacArthur Foundation'},
+    {date:'H2 2026',title:'EU REACH Universal PFAS Restriction — Potential Adoption',movements:['PFAS','Chemical Regulation'],hot:true,enrichedId:'pfas-restriction',
+     desc:'The EU REACH Universal PFAS Restriction — the largest single chemical regulation in history — is expected to move toward adoption in 2026.',
+     whyItMatters:'Would restrict over 10,000 PFAS chemicals across all uses. PFAS are found in 97% of human blood samples. Direct connection to plastics packaging and food contact materials.',
+     orgs:'European Chemicals Agency (ECHA) · ChemSec · CIEL · Defend Our Health'},
+    {date:'Sep',title:'UN General Assembly — Treaty Restart Push',movements:['UN Plastics Treaty','PFAS','Microplastics'],hot:true,enrichedId:'unga-plastics',
+     desc:'HAC coalition uses UNGA to push for resumed INC negotiations. PFAS contamination data and microplastics health studies provide new urgency.',
+     whyItMatters:'Critical moment to restart stalled treaty process. Multiple movement coalitions can coordinate messaging around health and ocean data.',
+     orgs:'UNEP · High Ambition Coalition · Break Free From Plastic · Beyond Plastics'},
+    {date:'Sep',title:'BFFP 10th Anniversary',movements:['Break Free From Plastic','Campaign','Corporate Accountability'],warm:true,enrichedId:'bffp-anniversary',
+     desc:'Break Free From Plastic marks 10 years with 13,000+ member organizations. Annual brand audit expected to name Coca-Cola as #1 polluter for 7th consecutive year.',
+     whyItMatters:'Decade of corporate accountability data. Most powerful naming-and-shaming mechanism in plastics movement.',
+     orgs:'Break Free From Plastic · GAIA · Plastic Pollution Coalition'},
+    {date:'Nov',title:'COP31 Australia — Plastics-Climate Nexus',movements:['Plastic Production','Climate','Petrochemical Expansion'],hot:true,enrichedId:'cop31-plastics',
+     desc:'Plastics production accounts for 3.4% of global emissions and rising. Petrochemical industry plans to double plastic production by 2040. COP31 is the venue to link plastics and climate.',
+     whyItMatters:'Compound pressure: Australia hosting while being a fossil fuel exporter. Pacific Islands coalition present. Break Free From Plastic and CIEL pushing production caps.',
+     orgs:'CIEL · Break Free From Plastic · Pacific Islands Forum · Beyond Plastics'},
+    {date:'Ongoing',title:'NAW v. Oregon DEQ — EPR Constitutional Test',movements:['US EPR','Legal Challenge'],hot:true,enrichedId:'naw-lawsuit',
+     desc:'Federal lawsuit challenging Oregon EPR law continues through 2026. If NAW wins, the entire PRO-based EPR model used by all 7 US states could be invalidated.',
+     whyItMatters:'The most consequential legal case in US packaging policy. Industry groups may file parallel suits in other states.',
+     orgs:'NAW · Oregon DEQ · American Chemistry Council · State recycling agencies'},
+    {date:'Ongoing',title:'Massachusetts EPR Bill — Potential 2026 Victory',movements:['US EPR','Legislation'],warm:true,enrichedId:'mass-epr',
+     desc:'Massachusetts packaging EPR bill reported favorably to full state senate in 2025. Advocates optimistic about 2026 passage — would be 8th US state.',
+     whyItMatters:'Northeast momentum: Maine, Maryland, now potentially Massachusetts. Each new state strengthens the national EPR trend.',
+     orgs:'Beyond Plastics · MassPIRG · Conservation Law Foundation'}
   ],
   2027:[
-    {date:'Apr-May',title:'🇫🇷 France Presidential Election',movements:['France democracy','Anti-fascism'],hot:true,enrichedId:'france-far-right',
-     desc:'The culmination of France\'s democratic crisis: will Le Pen (if eligible) or her successor win the presidency? The municipal and legislative elections have been the precursor.',
-     whyItMatters:'If RN wins the presidency, France becomes the EU\'s Hungary. European democratic norms are in the balance.',
-     orgs:'La France Insoumise · Nouveau Front Populaire · European Democracy Hub'},
-    {date:'TBD',title:'EU Deforestation Regulation Full Effect',movements:['Forests','Supply chain','Indigenous rights'],warm:true,enrichedId:'deforestation',
-     desc:'Companies must prove products (soy, beef, palm oil, timber) sold in the EU didn\'t drive deforestation after December 31, 2020. Supply chain due diligence at scale.',
-     whyItMatters:'First major supply chain deforestation rule with real enforcement. Creates leverage for indigenous land rights communities.',
-     orgs:'Global Canopy · WWF · Rainforest Alliance · Mighty Earth'}
+    {date:'TBD',title:'UK pEPR Full Implementation',movements:['UK EPR','Packaging Reform'],warm:true,enrichedId:'uk-pepr',
+     desc:'UK\'s Packaging Extended Producer Responsibility scheme continues scaling. Plastic Packaging Tax at £217.82/tonne drives reformulation.',
+     whyItMatters:'UK\'s tax-plus-EPR model is a global reference. Higher recycled content thresholds expected.',
+     orgs:'Defra · WRAP · UK Plastics Pact'},
+    {date:'TBD',title:'Minnesota EPR Stewardship Plan Deadline',movements:['US EPR','Packaging Reform'],warm:true,enrichedId:'mn-epr-plan',
+     desc:'Minnesota\'s 2028 stewardship plan deadline means preparation decisions in 2027 will shape outcomes. Producers already registered and submitting data.',
+     whyItMatters:'The stewardship plan defines the actual recycling infrastructure investment. What\'s designed now determines what gets built.',
+     orgs:'Minnesota MPCA · Circular Action Alliance · Eureka Recycling'}
   ],
   2028:[
-    {date:'Nov',title:'US Presidential Election',movements:['Democracy','AI Surveillance','Climate','Deepfakes'],hot:true,enrichedId:'us-democracy',
-     desc:'Four years of movement building — democracy resistance, AI governance, climate accountability — converge in the defining electoral moment of the decade.',
-     whyItMatters:'Culmination of everything. The movements that built infrastructure from 2025-2028 will determine whether this election consolidates or reverses democratic backsliding.',
-     orgs:'ACLU · Protect Democracy · Indivisible · Climate Power · EFF · Algorithmic Justice League'}
+    {date:'TBD',title:'EU PPWR Recycled Content Targets Ramp Up',movements:['EU PPWR','Recycled Content','Circular Economy'],warm:true,enrichedId:'ppwr-targets',
+     desc:'PPWR recycled content mandates increase through 2030-2040. By 2028, early compliance data reveals which industries are meeting targets.',
+     whyItMatters:'Real compliance data will show whether the EU\'s regulatory approach is working. Success creates pressure for global adoption.',
+     orgs:'European Commission · Ellen MacArthur Foundation · Zero Waste Europe'},
+    {date:'TBD',title:'Global Plastics Treaty — Resolution or Regional Fragmentation',movements:['UN Plastics Treaty','Regional Agreements'],hot:true,enrichedId:'treaty-resolution',
+     desc:'By 2028, either the INC process resumes and produces a binding treaty, or the world fragments into regional approaches — EU regulations, US state-level EPR, and bilateral agreements.',
+     whyItMatters:'The Kyoto Protocol pattern (1997 → 14 years → Paris 2015) suggests treaty processes can be slow but eventually succeed when conditions align.',
+     orgs:'UNEP · High Ambition Coalition · CIEL · Break Free From Plastic'}
   ]
 };
 
 // Fallback enriched data for forecast entries
-const FORECAST_FALLBACK_DATA = {
-  'pacific-icj': {
-    name: 'Pacific Islands ICJ Climate',
+const FORECAST_FALLBACK_DATA={
+  'inc-process': {
+    name: 'UN Plastics Treaty (INC Process)',
     timeline: [
-      { year: 2021, type: 'BUILDUP', event: 'Vanuatu launches UN campaign for ICJ advisory opinion' },
-      { year: 2023, type: 'WIN', event: 'UN General Assembly passes resolution requesting ICJ opinion' },
-      { year: 2024, type: 'BUILDUP', event: 'Hearings at The Hague — record number of countries submit views' },
-      { year: 2025, type: 'WIN', event: 'ICJ delivers advisory opinion — climate obligations affirmed' }
+      { year: 2022, type: 'BUILDUP', event: 'UNEA Resolution 5/14 mandates plastics treaty negotiation' },
+      { year: 2024, type: 'SETBACK', event: 'INC-5 Busan collapses — petrostate bloc blocks binding treaty' },
+      { year: 2025, type: 'SETBACK', event: 'INC-5.2 Geneva ends without consensus' },
+      { year: 2026, type: 'ONGOING', event: 'HAC explores alternative paths — regional agreements, Article 15 voting' }
     ],
-    key_actors: ['Vanuatu government', 'Pacific Islands Forum', '350.org Pacific', 'World\'s Youth for Climate Justice'],
+    key_actors: ['High Ambition Coalition', 'UNEP', 'Break Free From Plastic', 'CIEL', 'Like-Minded Group (blockers)'],
     sources: [
-      { title: 'ICJ Advisory Opinion on Climate Obligations', url: 'https://www.icj-cij.org/en', type: 'legal' },
-      { title: 'Pacific Climate Warriors', url: 'https://350.org/pacificwarriors/', type: 'org' }
+      { title: 'UNEP INC Plastics Treaty', url: 'https://www.unep.org/inc-plastic-pollution', type: 'legal' },
+      { title: 'CIEL Plastics & Climate', url: 'https://www.ciel.org/issue/plastics/', type: 'org' }
     ]
   },
-  'us-democracy': {
-    name: 'US Democracy Resistance',
+  'oregon-epr': {
+    name: 'Oregon EPR Program',
     timeline: [
-      { year: 2025, type: 'TIP', event: '25M+ Americans mobilize in largest protests since 2020' },
-      { year: 2025, type: 'ONGOING', event: 'ACLU files 400+ legal challenges to executive overreach' },
-      { year: 2026, type: 'BUILDUP', event: 'Midterm elections become referendum on democratic backsliding' }
+      { year: 2021, type: 'WIN', event: 'Oregon SB 582 signed — second US state with EPR packaging law' },
+      { year: 2025, type: 'WIN', event: 'First EPR fees collected from producers — program operational' },
+      { year: 2025, type: 'SETBACK', event: 'NAW files constitutional challenge in federal court' }
     ],
-    key_actors: ['ACLU', 'Indivisible', 'Protect Democracy', 'State attorneys general', 'Local election officials'],
+    key_actors: ['Oregon DEQ', 'Circular Action Alliance', 'NAW (challenger)', 'Beyond Plastics'],
     sources: [
-      { title: 'ACLU Legal Challenges Tracker', url: 'https://www.aclu.org', type: 'legal' },
-      { title: 'Protect Democracy Reports', url: 'https://protectdemocracy.org', type: 'report' }
+      { title: 'Oregon DEQ Recycling Modernization', url: 'https://www.oregon.gov/deq/recycling/Pages/Modernization.aspx', type: 'legal' }
     ]
   },
-  'france-far-right': {
-    name: 'France Far-Right Rise',
+  'eu-ppwr': {
+    name: 'EU Packaging & Packaging Waste Regulation',
     timeline: [
-      { year: 2022, type: 'BUILDUP', event: 'Le Pen reaches 41% in presidential runoff' },
-      { year: 2024, type: 'BUILDUP', event: 'RN wins European Parliament elections in France' },
-      { year: 2026, type: 'TIP', event: 'Record municipal gains for RN — March 15-22' }
+      { year: 2025, type: 'WIN', event: 'PPWR adopted by European Parliament' },
+      { year: 2026, type: 'BUILDUP', event: 'Application begins across 27 EU member states' },
+      { year: 2030, type: 'BUILDUP', event: 'First recycled content targets must be met' }
     ],
-    key_actors: ['La France Insoumise', 'Les Républicains (anti-RN faction)', 'Associations citoyennes', 'Trade unions'],
+    key_actors: ['European Commission', 'Zero Waste Europe', 'Ellen MacArthur Foundation', 'Rethink Plastic Alliance'],
     sources: [
-      { title: 'Le Monde political coverage', url: 'https://www.lemonde.fr', type: 'news' }
+      { title: 'EU PPWR Official Text', url: 'https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en', type: 'legal' }
     ]
   }
 };
@@ -1829,92 +1912,107 @@ const CANDIDATES=[
   {name: 'EU Packaging & Packaging Waste Regulation (PPWR)', score: 8, status: 'warm', desc: 'EU mandate for reuse targets and recycled content across all packaging.', ncrs: {tipping_threshold:6, conformity_trap_risk:5, benefit_visibility:8, penalty_reduction:7, broad_angle_potential:8, leader_persistence:8, overall_readiness:42}}
 ];
 
-const PRIORITY_MOVEMENTS = [
-  { name: 'AI Environmental Impact', score: 8, trajectory: '↑↑', ncrs:{tipping_threshold:8,conformity_trap_risk:7,benefit_visibility:9,penalty_reduction:6,broad_angle_potential:8,leader_persistence:7,overall_readiness:45},
-    situation: 'IEA projects data center electricity demand doubling by 2026. Microsoft water usage +34% YoY. Growing awareness gap between AI benefits and environmental costs.',
-    partner: 'AI Now Institute / Sierra Club', window: 'NOW — IEA report spring 2026',
-    patternMatch: { historical: 'Blood Diamond campaign 1998-2003', outcome: 'Created Kimberley Process certification', confidence: 'High' } },
-  { name: 'Meta Teen Mental Health: Big Tobacco Moment', score: 9, trajectory: '↑↑', ncrs:{tipping_threshold:9,conformity_trap_risk:8,benefit_visibility:9,penalty_reduction:8,broad_angle_potential:9,leader_persistence:8,overall_readiness:51},
-    situation: '42+ state AGs have sued. Internal documents show Meta knew Instagram harmed teenage girls. MDL trial dates in 2026 create pressure point.',
-    partner: 'Center for Humane Technology / State AGs', window: 'NOW — MDL trial dates 2026',
-    patternMatch: { historical: 'Big Tobacco litigation 1994-1998', outcome: 'Master Settlement Agreement, advertising bans', confidence: 'High' } },
-  { name: 'AI Ghost Workers: Global South Labor', score: 7, trajectory: '↑', ncrs:{tipping_threshold:6,conformity_trap_risk:5,benefit_visibility:8,penalty_reduction:5,broad_angle_potential:6,leader_persistence:6,overall_readiness:36},
-    situation: 'Content moderators in Kenya, Colombia, Uganda paid $2-3/hour to label traumatic content. Growing investigative journalism coverage.',
-    partner: 'DAIR Institute / Timnit Gebru', window: 'NOW — ongoing investigative journalism',
-    patternMatch: { historical: 'Nike sweatshop exposé 1996', outcome: 'Fair Labor Association, code of conduct', confidence: 'Medium' } },
-  { name: 'France Police Violence / Nahel', score: 8, trajectory: '↑', ncrs:{tipping_threshold:7,conformity_trap_risk:6,benefit_visibility:8,penalty_reduction:5,broad_angle_potential:8,leader_persistence:7,overall_readiness:41},
-    situation: 'Nahel Merzouk trial set for criminal court mid-2026. ECHR ruling provides international pressure. Same racial justice pattern as BLM.',
-    partner: 'SOS Racisme / Justice pour Nahel', window: 'NOW — Nahel trial mid-2026',
-    patternMatch: { historical: 'Say Their Names / BLM 2020', outcome: 'National conversation on police violence', confidence: 'Medium' } },
-  { name: 'Autonomous Weapons Governance', score: 8, trajectory: '↑↑', ncrs:{tipping_threshold:7,conformity_trap_risk:6,benefit_visibility:8,penalty_reduction:5,broad_angle_potential:8,leader_persistence:8,overall_readiness:42},
-    situation: 'Claude reportedly used in US military attack on Iran (Jan 3, 2026). Stop Killer Robots coalition provides international framework.',
-    partner: 'Stop Killer Robots', window: 'NOW — Claude used in Iran strike Jan 2026',
-    patternMatch: { historical: 'Landmine Ban Treaty 1997', outcome: 'Ottawa Treaty ratification', confidence: 'Medium' } },
-  { name: 'US Democracy Resistance', score: 10, trajectory: '↑↑', ncrs:{tipping_threshold:9,conformity_trap_risk:8,benefit_visibility:9,penalty_reduction:6,broad_angle_potential:9,leader_persistence:8,overall_readiness:49},
-    situation: '25M+ in streets. ACLU 400+ legal challenges. Courts as battleground. Midterms Nov 2026 create pressure point.',
-    partner: 'ACLU (aclu.org)', window: 'NOW — ongoing, midterms Nov 2026',
-    patternMatch: { historical: 'South Korea 2016-17', outcome: 'Sustained pressure → impeachment → accountability', confidence: 'High' } },
-  { name: 'Pacific ICJ Climate Opinion', score: 10, trajectory: '↑', ncrs:{tipping_threshold:9,conformity_trap_risk:8,benefit_visibility:9,penalty_reduction:8,broad_angle_potential:9,leader_persistence:9,overall_readiness:52},
-    situation: 'ICJ delivered advisory opinion July 2025. Pacific Islands coalition has moral authority. COP31 in Australia creates compound pressure.',
-    partner: 'Pacific Islands Forum (forumsec.org)', window: 'NOW — ICJ delivered July 2025, follow-on cases building',
-    patternMatch: { historical: 'Montreal Protocol science phase 1985', outcome: 'Legal consensus built the treaty', confidence: 'High' } }
+const PRIORITY_MOVEMENTS=[
+  { name: 'UN Global Plastics Treaty (INC)', score: 9, trajectory: '↑', ncrs:{tipping_threshold:8,conformity_trap_risk:6,benefit_visibility:9,penalty_reduction:7,broad_angle_potential:9,leader_persistence:8,overall_readiness:47},
+    situation: 'INC-5 and INC-5.2 both collapsed. Petrostate bloc blocks binding production limits. HAC coalition exploring alternative paths including Article 15 voting and regional treaties.',
+    partner: 'UNEP / High Ambition Coalition / CIEL', window: 'NOW — UNGA Sept 2026, alternative treaty paths',
+    patternMatch: { historical: 'Kyoto Protocol 1997-2015', outcome: 'Took 14 years of conditions-building to reach Paris Agreement', confidence: 'Medium' } },
+  { name: 'US EPR Packaging Laws — 7-State Wave', score: 9, trajectory: '↑↑', ncrs:{tipping_threshold:8,conformity_trap_risk:5,benefit_visibility:8,penalty_reduction:7,broad_angle_potential:8,leader_persistence:8,overall_readiness:44},
+    situation: 'Seven states collecting fees. Oregon operational first. Colorado activated Jan 2026. Maryland, Washington hitting deadlines. Massachusetts potential 8th state.',
+    partner: 'Beyond Plastics / Circular Action Alliance', window: 'NOW — compliance deadlines rolling through 2026',
+    patternMatch: { historical: 'EU SUP Directive cascade 2019', outcome: 'Single regulation triggered global corporate behavior change', confidence: 'High' } },
+  { name: 'NAW v. Oregon DEQ — EPR Constitutional Test', score: 10, trajectory: '↑↑', ncrs:{tipping_threshold:9,conformity_trap_risk:8,benefit_visibility:8,penalty_reduction:6,broad_angle_potential:9,leader_persistence:8,overall_readiness:48},
+    situation: 'Federal lawsuit challenges Oregon EPR as unconstitutional. If NAW wins, entire PRO-based model used by all 7 states could be invalidated.',
+    partner: 'Oregon DEQ / State AG offices', window: 'NOW — case progressing through federal court',
+    patternMatch: { historical: 'Tobacco MSA litigation 1994-1998', outcome: 'Industry legal challenge became industry accountability moment', confidence: 'Medium' } },
+  { name: 'EU PPWR Implementation', score: 8, trajectory: '↑', ncrs:{tipping_threshold:7,conformity_trap_risk:5,benefit_visibility:8,penalty_reduction:7,broad_angle_potential:8,leader_persistence:8,overall_readiness:43},
+    situation: 'PPWR adopted, application begins August 2026. Binding recyclability, recycled content, and reuse targets for all packaging in EU market.',
+    partner: 'Zero Waste Europe / Ellen MacArthur Foundation', window: 'NOW — compliance planning before Aug 2026',
+    patternMatch: { historical: 'EU SUP Directive 2019', outcome: 'Drove global corporate packaging redesign', confidence: 'High' } },
+  { name: 'Microplastics Health Crisis', score: 9, trajectory: '↑↑', ncrs:{tipping_threshold:9,conformity_trap_risk:3,benefit_visibility:10,penalty_reduction:7,broad_angle_potential:10,leader_persistence:7,overall_readiness:46},
+    situation: 'Microplastics found in human brain, blood, testicles, placentas. NEJM cardiovascular study. WHO review ongoing. EPA has no MCL for microplastics in drinking water.',
+    partner: '5 Gyres Institute / Plastic Health Coalition', window: 'NOW — health data accelerating, regulation lagging',
+    patternMatch: { historical: 'Lead paint/gasoline removal 1970s-1990s', outcome: 'Health data eventually forced regulatory action', confidence: 'High' } },
+  { name: 'PFAS in Plastics — EU REACH Restriction', score: 8, trajectory: '↑↑', ncrs:{tipping_threshold:8,conformity_trap_risk:4,benefit_visibility:9,penalty_reduction:7,broad_angle_potential:9,leader_persistence:8,overall_readiness:45},
+    situation: 'EU REACH Universal PFAS Restriction could be adopted in 2026 — largest single chemical regulation in history. 97% of humans have PFAS in blood.',
+    partner: 'ChemSec / CIEL / Defend Our Health', window: 'NOW — ECHA adoption process 2026',
+    patternMatch: { historical: 'CFC ban under Montreal Protocol 1987', outcome: 'Science consensus drove binding global regulation', confidence: 'High' } },
+  { name: 'Break Free From Plastic — 10th Anniversary', score: 7, trajectory: '↑', ncrs:{tipping_threshold:7,conformity_trap_risk:4,benefit_visibility:9,penalty_reduction:7,broad_angle_potential:9,leader_persistence:9,overall_readiness:45},
+    situation: '13,000+ member organizations. Brand audit names Coca-Cola #1 polluter for 6+ years. 10th anniversary in 2026 amplifies messaging.',
+    partner: 'BFFP / GAIA / Plastic Pollution Coalition', window: 'NOW — anniversary year 2026',
+    patternMatch: { historical: 'Anti-apartheid divestment campaign', outcome: 'Sustained corporate pressure eventually forced systemic change', confidence: 'Medium' } }
 ];
 
-const KEY_ACTORS = [
-  { name: 'Alphabet / Google', movements: ['AI Surveillance', 'AI Displacement', 'Digital Rights', 'AI Environment'],
-    harm: 'Facial recognition to police + replacing workers + lobbying against regulation + data center water use',
-    claim: '"Don\'t be evil" / "AI for everyone\'s benefit"',
-    leverage: 'Shareholder advocacy + regulatory pressure + antitrust momentum + water scarcity disclosure requirements' },
-  { name: 'Meta / Facebook', movements: ['Teen Mental Health', 'Democracy Erosion', 'Surveillance', 'Deepfakes'],
-    harm: 'Knew Instagram harmed teens + algorithmic amplification + facial recognition database + election manipulation',
-    claim: '"Connecting the world"',
-    leverage: 'State AG litigation (42+) + internal document discovery + advertiser pressure + FTC oversight' },
-  { name: 'Amazon', movements: ['AI Surveillance', 'Labor Displacement', 'Indigenous Land', 'E-waste'],
-    harm: 'Rekognition sold to ICE + warehouse algorithmic management + AWS on indigenous land',
-    claim: '"Earth\'s most customer-centric company"',
-    leverage: 'Labor organizing momentum + BIPA litigation + supply chain transparency requirements' },
-  { name: 'US Government (Current Admin)', movements: ['Democracy Rollback', 'Plastics Treaty', 'Loss & Damage', 'AI Weapons', 'ICE Surveillance'],
-    harm: 'Gutting democratic institutions + blocking climate finance + obstructing plastics treaty + AI weapons normalization',
-    claim: '"America First" / "Protecting freedom"',
-    leverage: 'State-level resistance + judicial challenges (ACLU) + international isolation + midterm accountability' },
-  { name: 'Clearview AI', movements: ['Facial Recognition', 'ICE Surveillance', 'Biometric Privacy', 'Authoritarian Export'],
-    harm: 'Facial recognition sold to ICE + sold to authoritarian governments + 50B faces scraped without consent',
-    claim: '"Making communities safer"',
-    leverage: 'BIPA litigation ($51.75M settlement) + ICE contract transparency + authoritarian customer exposure' },
-  { name: 'UnitedHealth / Health Insurance AI', movements: ['Healthcare AI', 'AI Surveillance', 'Labor Displacement'],
-    harm: 'Algorithm denying healthcare claims + AI insurance scoring + automated denials overriding medical judgment',
-    claim: '"Improving patient outcomes through technology"',
-    leverage: 'State insurance commissioner investigations + class action litigation + physician coalition advocacy' }
+const KEY_ACTORS=[
+  { name: 'American Chemistry Council (ACC)', movements: ['Plastics Treaty Blocking', 'Preemption Laws', 'Chemical Recycling', 'EPR Opposition'],
+    harm: 'Lobbies against plastics treaty + funds state preemption laws + promotes false chemical recycling solutions + funds EPR legal challenges',
+    claim: '"Plastics make it possible" / "Advanced recycling"',
+    leverage: 'Brand audit exposure + state-level EPR momentum + chemical recycling failure data + treaty negotiation transparency' },
+  { name: 'Coca-Cola / PepsiCo / Nestlé', movements: ['Plastic Pollution', 'Corporate Accountability', 'BFFP Brand Audit', 'Packaging Reform'],
+    harm: '#1, #2, #3 global plastic polluters (BFFP brand audit 6 years running) + lobbying against deposit return schemes + greenwashing recycling pledges',
+    claim: '"World Without Waste" / "Every bottle back"',
+    leverage: 'Brand audit naming + consumer pressure + EU PPWR compliance requirements + shareholder advocacy' },
+  { name: 'ExxonMobil / Shell / SABIC (Petrochemical)', movements: ['Plastic Production Expansion', 'Plastics Treaty Blocking', 'Climate', 'Fossil Fuels'],
+    harm: 'Planning to double plastic production by 2040 + funding LMG bloc at treaty negotiations + petrochemical expansion in Global South',
+    claim: '"Meeting growing demand" / "Advanced recycling solutions"',
+    leverage: 'Plastics-climate nexus data (3.4% of emissions) + treaty production cap proposals + stranded asset risk + investor pressure' },
+  { name: 'Like-Minded Group (Saudi Arabia, Russia, Iran)', movements: ['Plastics Treaty Blocking', 'Petrochemical Expansion', 'Production Limits Opposition'],
+    harm: 'Blocked binding treaty at INC-5 and INC-5.2 + oppose production caps + oppose polymer-specific restrictions + demand consensus rule to veto',
+    claim: '"National sovereignty" / "Consensus-based process"',
+    leverage: 'Article 15 voting (2/3 majority) bypasses consensus + HAC coalition building + public exposure of blocking tactics' },
+  { name: 'Plastic Packaging Manufacturers (Hilex Poly, Novolex)', movements: ['Bag Ban Opposition', 'Preemption Laws', 'EPR Legal Challenges'],
+    harm: 'Funded $6M California bag ban referendum + lobby for preemption laws blocking local plastic bans + support NAW lawsuit against Oregon EPR',
+    claim: '"Consumer choice" / "Recyclable packaging"',
+    leverage: 'Failed referendum history (CA Prop 67 lost) + growing state EPR momentum + public opinion shift on plastics' }
 ];
 
-const HISTORICAL_PATTERNS = [
-  { movement: 'US Democracy', pattern: 'Resembles South Korea 2016-17 → next 18mo: sustained pressure → impeachment → accountability', confidence: 'High' },
-  { movement: 'Fast Fashion', pattern: 'Resembles Plastic Straw Ban 2016 → next 18mo: one viral image triggered corporate cascade', confidence: 'High' },
+const HISTORICAL_PATTERNS=[
   { movement: 'Plastics Treaty stall', pattern: 'Resembles Kyoto 2001 → took 14 years, conditions built until Paris 2015', confidence: 'Medium' },
-  { movement: 'Pacific ICJ', pattern: 'Resembles Montreal Protocol science phase 1985 → legal consensus built the treaty', confidence: 'High' },
-  { movement: 'AI Surveillance', pattern: 'Resembles pre-GDPR 2013-2016 → Snowden + public outrage → regulation 4 years later', confidence: 'Medium' },
-  { movement: 'Meta Teen Mental Health', pattern: 'Resembles Big Tobacco 1994-1998 → internal documents → litigation → settlement + regulation', confidence: 'High' },
-  { movement: 'AI Ghost Workers', pattern: 'Resembles Nike sweatshop exposé 1996 → consumer pressure → code of conduct', confidence: 'Medium' }
+  { movement: 'US EPR wave', pattern: 'Resembles EU SUP Directive cascade 2019 → regulatory momentum in one jurisdiction triggers global corporate adaptation', confidence: 'High' },
+  { movement: 'Microplastics health', pattern: 'Resembles lead paint/gasoline science 1970s → health data accumulation eventually forced regulatory action', confidence: 'High' },
+  { movement: 'PFAS restriction', pattern: 'Resembles CFC/Montreal Protocol 1987 → scientific consensus drove binding global chemical regulation', confidence: 'High' },
+  { movement: 'BFFP brand audit', pattern: 'Resembles anti-apartheid divestment 1980s → sustained corporate pressure + naming creates accountability cascade', confidence: 'Medium' },
+  { movement: 'Oregon EPR lawsuit', pattern: 'Resembles Tobacco MSA litigation 1994-1998 → industry legal challenge became industry accountability moment', confidence: 'Medium' },
+  { movement: 'Plastic bag bans', pattern: 'Resembles smoking bans in restaurants 1990s-2000s → city-level bans cascaded to state then national norms', confidence: 'High' }
 ];
 
-const DEPLOY_BADGE_CONFIG = {
-  'US Democracy Resistance': 'act-now', 'US Anti-Authoritarianism': 'act-now', 'Pacific ICJ Climate Opinion': 'act-now',
-  'Pacific Islands ICJ Climate': 'act-now', 'Fast Fashion / Shein / Atacama': 'act-now', 'Fast Fashion / Atacama': 'act-now',
-  'AI Energy & Water Crisis — Data Centers': 'act-now', 'Meta Teen Mental Health — Big Tobacco Moment': 'act-now',
-  'France Far-Right Municipal Conquest': 'act-now', 'Marine Le Pen Appeal — Democracy on Trial': 'act-now',
-  'France Anti-Police Violence / Nahel Trial': 'act-now', 'AI Training Data Workers (Global South Ghost Workers)': 'act-now',
-  'Autonomous Weapons — Iran Strike': 'act-now', 'ICE Out of Our Faces Act': 'act-now',
-  'Anthropic vs. Pentagon AI Governance': 'act-now', 'NO FAKES Act / Deepfake Legislation': 'act-now',
-  'Kenya Gen Z Accountability': 'act-now', 'South Korea Democracy': 'act-now', 'Loss & Damage / Climate Finance': 'act-now'
+const DEPLOY_BADGE_CONFIG={
+  'UN Global Plastics Treaty (INC)': 'act-now', 'UN Global Plastics Treaty — INC Process Overview': 'act-now',
+  'INC-5 Busan Failure & The Like-Minded Group': 'act-now',
+  'US Break Free From Plastic Pollution Act': 'act-now', 'Break Free From Plastic Pollution Act (Federal)': 'act-now',
+  'EU Packaging & Packaging Waste Regulation (PPWR)': 'act-now', 'EU Packaging and Packaging Waste Regulation (PPWR)': 'act-now',
+  'California SB 54': 'act-now', 'Oregon Plastic Pollution and Recycling Modernization Act (SB 582)': 'act-now',
+  'NAW v. Oregon DEQ — Constitutional Challenge to EPR Model': 'act-now',
+  'PFAS Forever Chemicals in Plastics — International Regulatory Push': 'act-now', 'PFAS Plastics Contamination — Regulatory Gaps in 2026': 'act-now',
+  'Microplastics — WHO Review and Emerging Regulation': 'act-now', 'Microplastics in Drinking Water — EPA Action Gap': 'act-now',
+  'Ocean Plastics Crisis and Global Ghost Gear Initiative': 'act-now',
+  'Break Free From Plastic — Brand Audit Movement': 'act-now',
+  'High Ambition Coalition (HAC) to End Plastic Pollution': 'act-now',
+  'Fossil Fuel Industry Blocking of Plastics Treaty': 'act-now',
+  'Colorado Producer Responsibility Program for Statewide Recycling (HB 22-1355)': 'act-now',
+  'Maryland Packaging EPR Law (SB 901)': 'act-now',
+  'Washington Recycling Reform Act (Packaging EPR)': 'act-now',
+  'Massachusetts Packaging EPR Bill — Potential 2026 Victory': 'prepare',
+  'Deposit Return Systems (DRS) for Plastic Bottles — Global Expansion': 'prepare',
+  'Plastic Production Boom — Petrochemical Expansion Plans': 'act-now',
+  'Extended Producer Responsibility (EPR) — Global Expansion': 'act-now'
 };
-const TRAJECTORY_CONFIG = {
-  'US Democracy Resistance': '↑↑', 'Pacific ICJ Climate Opinion': '↑', 'Fast Fashion / Atacama': '↑',
-  'AI Energy & Water Crisis — Data Centers': '↑↑', 'Meta Teen Mental Health — Big Tobacco Moment': '↑↑',
-  'France Far-Right Municipal Conquest': '↑↑', 'France Anti-Police Violence / Nahel Trial': '↑',
-  'Autonomous Weapons — Iran Strike': '↑↑', 'Kenya Gen Z Accountability': '↑'
+const TRAJECTORY_CONFIG={
+  'UN Global Plastics Treaty (INC)': '↑', 'INC-5 Busan Failure & The Like-Minded Group': '↑↑',
+  'EU Packaging & Packaging Waste Regulation (PPWR)': '↑', 'EU Packaging and Packaging Waste Regulation (PPWR)': '↑',
+  'California SB 54': '↑', 'Oregon Plastic Pollution and Recycling Modernization Act (SB 582)': '↑↑',
+  'NAW v. Oregon DEQ — Constitutional Challenge to EPR Model': '↑↑',
+  'PFAS Forever Chemicals in Plastics — International Regulatory Push': '↑↑',
+  'Microplastics — WHO Review and Emerging Regulation': '↑↑',
+  'Ocean Plastics Crisis and Global Ghost Gear Initiative': '↑',
+  'Break Free From Plastic — Brand Audit Movement': '↑',
+  'Fossil Fuel Industry Blocking of Plastics Treaty': '↑↑',
+  'Colorado Producer Responsibility Program for Statewide Recycling (HB 22-1355)': '↑↑',
+  'Plastic Production Boom — Petrochemical Expansion Plans': '↑↑',
+  'High Ambition Coalition (HAC) to End Plastic Pollution': '↑'
 };
 
-const ECOSYSTEM_FALLBACK={domains:[{name:'Climate & Environment',orgs:[{name:'UNEP INC Plastics Treaty',url:'https://www.unep.org/inc-plastic-pollution',budget:'UN funded'},{name:'Loss and Damage Collaboration',url:'https://www.lossanddamagecollaboration.org',budget:'Coalition'},{name:'Ellen MacArthur Foundation',url:'https://www.ellenmacarthurfoundation.org/topics/fashion/overview',budget:'~$50M'}]},{name:'Democracy & Human Rights',orgs:[{name:'ACLU',url:'https://www.aclu.org',budget:'$1B+ raised since 2016'},{name:'Amnesty International',url:'https://www.amnesty.org/en/what-we-do/corporate-accountability/',budget:'~$300M'}]},{name:'Digital Rights',orgs:[{name:'Electronic Frontier Foundation',url:'https://www.eff.org',budget:'~$20M'},{name:'Fight for the Future',url:'https://www.fightforthefuture.org',budget:'~$5M'},{name:'Algorithmic Justice League',url:'https://www.ajl.org',budget:'~$3M'}]}],funders:[{name:'Open Society Foundations',url:'https://www.opensocietyfoundations.org',giving:'~$1.5B/year',focus:'Democracy, justice, rights',domains:['Democracy','Justice']},{name:'Ford Foundation',url:'https://www.fordfoundation.org',giving:'~$600M/year',focus:'Inequality, democracy, climate',domains:['Democracy','Climate','Labor']},{name:'Omidyar Network',url:'https://omidyar.com',giving:'~$300M/year',focus:'Tech accountability, democracy',domains:['Technology','Democracy']}]};
+const ECOSYSTEM_FALLBACK={domains:[{name:'Plastics Treaty & Policy',orgs:[{name:'UNEP INC Plastics Treaty',url:'https://www.unep.org/inc-plastic-pollution',budget:'UN funded'},{name:'High Ambition Coalition',url:'https://hactoendplasticpollution.org',budget:'Coalition'},{name:'CIEL — Plastics & Climate',url:'https://www.ciel.org/issue/plastics/',budget:'~$10M'}]},{name:'Packaging & EPR',orgs:[{name:'Ellen MacArthur Foundation',url:'https://www.ellenmacarthurfoundation.org',budget:'~$50M'},{name:'Beyond Plastics',url:'https://www.beyondplastics.org',budget:'~$5M'},{name:'Zero Waste Europe',url:'https://zerowasteeurope.eu',budget:'~$3M'}]},{name:'Health & Science',orgs:[{name:'5 Gyres Institute',url:'https://www.5gyres.org',budget:'~$3M'},{name:'Plastic Health Coalition',url:'https://www.plastichealthcoalition.org',budget:'Coalition'},{name:'Defend Our Health',url:'https://www.defendourhealth.org',budget:'~$2M'}]},{name:'Corporate Accountability',orgs:[{name:'Break Free From Plastic',url:'https://www.breakfreefromplastic.org',budget:'Coalition (13,000+ orgs)'},{name:'GAIA (Global Alliance for Incinerator Alternatives)',url:'https://www.no-burn.org',budget:'~$8M'},{name:'Plastic Pollution Coalition',url:'https://www.plasticpollutioncoalition.org',budget:'~$3M'}]}],funders:[{name:'Bloomberg Philanthropies — Plastics',url:'https://www.bloomberg.org/environment/reducing-plastic-waste/',giving:'~$50M+',focus:'Plastics, circular economy',domains:['Plastics','Environment']},{name:'Minderoo Foundation — Plastics',url:'https://www.minderoo.org/no-plastic-waste/',giving:'~$300M+',focus:'Plastic waste, ocean health',domains:['Plastics','Ocean']},{name:'Ellen MacArthur Foundation',url:'https://www.ellenmacarthurfoundation.org',giving:'~$50M/year',focus:'Circular economy, packaging',domains:['Plastics','Packaging']}]};
 
 // ===== HELPER FUNCTIONS =====
 function getRegionGroup(r){const x=(r||'').toLowerCase();if(x.includes('global'))return'Global';if(['nigeria','kenya','sudan','africa'].some(y=>x.includes(y)))return'Africa/MENA';if(['india','hong kong','asia','pacific'].some(y=>x.includes(y)))return'Asia/Pacific';if(['chile','brazil','united states','america'].some(y=>x.includes(y)))return'Americas';if(['uk','france','europe'].some(y=>x.includes(y)))return'Europe';return'Global';}
@@ -1963,6 +2061,77 @@ function getTrajectoryArrow(name, percentage) {
   return '<span class="trajectory-arrow stable">→</span>';
 }
 
+function getCategoryForCase(c) {
+  const tags = c.tags || [];
+  const name = (c.name || '').toLowerCase();
+  const issue = (c.issue || '').toLowerCase();
+  const text = name + ' ' + issue + ' ' + tags.join(' ');
+  if (tags.includes('epr') || tags.includes('EPR') || tags.includes('producer-responsibility') || text.includes('epr') || text.includes('producer responsibility')) return 'epr';
+  if (tags.includes('pfas') || tags.includes('PFAS') || text.includes('pfas') || text.includes('forever chemical')) return 'pfas';
+  if (tags.includes('microplastics') || tags.includes('microbeads') || tags.includes('nanoplastics') || text.includes('microplastic') || text.includes('health')) return 'microplastics-health';
+  if (tags.includes('treaty') || tags.includes('INC') || tags.includes('un') || text.includes('treaty') || text.includes('inc-') || text.includes('international')) return 'treaty-international';
+  if (tags.includes('ocean') || tags.includes('ocean-plastics') || tags.includes('ghost-gear') || tags.includes('marine-life') || text.includes('ocean') || text.includes('marine')) return 'ocean-marine';
+  if (tags.includes('bag-ban') || tags.includes('ban') || tags.includes('foam-ban') || tags.includes('plastic-bag-ban') || tags.includes('single-use') || text.includes(' ban')) return 'bans';
+  if (tags.includes('chemical-recycling') || tags.includes('false-solution') || tags.includes('false-solutions') || tags.includes('pyrolysis') || text.includes('chemical recycling')) return 'chemical-recycling';
+  if (tags.includes('deposit-return') || tags.includes('bottle-bill') || tags.includes('DRS') || text.includes('deposit') || text.includes('bottle bill')) return 'deposit-return';
+  if (tags.includes('recycling') || tags.includes('recycling-infrastructure') || tags.includes('infrastructure') || text.includes('recycling')) return 'recycling-infrastructure';
+  if (tags.includes('industry') || tags.includes('lobbying') || tags.includes('opposition') || tags.includes('preemption') || tags.includes('greenwashing') || text.includes('industry') || text.includes('lobby')) return 'industry-opposition';
+  return '';
+}
+
+function getRegionGroupEnhanced(r) {
+  const x = (r || '').toLowerCase();
+  if (x === 'united states (federal)' || x === 'us') return 'US Federal';
+  // US states
+  const usStates = ['california','colorado','hawaii','illinois','maine','maryland','massachusetts','minnesota','new jersey','new york','oregon','rhode island','washington'];
+  if (usStates.some(s => x === s)) return 'US States';
+  // International
+  if (['eu','uk','global','rwanda','kenya','south africa','india','china','japan','south korea','australia','chile','colombia'].some(s => x.includes(s))) return 'International';
+  // Canada
+  if (x.includes('canada') || x.includes('british columbia') || x.includes('ontario') || x.includes('quebec')) return 'International';
+  return 'International';
+}
+
+function updateActiveFilterCount() {
+  let count = 0;
+  if (document.getElementById('search-input').value) count++;
+  if (document.getElementById('filter-region').value) count++;
+  if (document.getElementById('filter-status').value) count++;
+  if (document.getElementById('filter-category').value) count++;
+  if (document.getElementById('filter-tag').value) count++;
+  if (parseInt(document.getElementById('filter-score').value) > 0) count++;
+  const badge = document.getElementById('active-filter-count');
+  if (count > 0) {
+    badge.textContent = count;
+    badge.style.display = 'inline';
+  } else {
+    badge.style.display = 'none';
+  }
+}
+
+function getStatusForCase(c) {
+  if (c.failed) return 'failed';
+  const tags = c.tags || [];
+  // Check tags for explicit status indicators
+  if (tags.includes('legal-challenge')) return 'legal-challenge';
+  if (tags.includes('delayed')) return 'delayed';
+  if (tags.includes('stalemate') || tags.includes('blocking')) return 'stalled';
+  if (tags.includes('proposed') || tags.includes('pending')) return 'proposed';
+  if (tags.includes('passed')) return 'passed';
+  if (tags.includes('active')) return 'active';
+  // Infer from enriched data
+  const enriched = ENRICHED_DATA && ENRICHED_DATA[String(c.id)];
+  const outcomeScore = enriched ? enriched.outcome_score : null;
+  const markers = enriched ? (enriched.progress_markers || []) : [];
+  const lastType = markers.length ? markers[markers.length-1].type : null;
+  if (outcomeScore === 5) return 'implemented';
+  if (lastType === 'REVERSAL') return 'stalled';
+  if (lastType === 'ONGOING' || outcomeScore >= 3) return 'active';
+  if (outcomeScore >= 2) return 'passed';
+  if (outcomeScore === 1) return 'proposed';
+  return 'active';
+}
+
 function renderStats() {
   const t = ALL_CASES.length;
   // Calculate average percentage
@@ -1976,7 +2145,7 @@ function renderStats() {
     <div class="stat-card"><div class="val" style="color:var(--warning);">${highNCRS}</div><div class="lbl">High NCRS (80%+)</div></div>
     <div class="stat-card"><div class="val" style="color:var(--success);">${wins}</div><div class="lbl">Full Wins (5)</div></div>
     <div class="stat-card"><div class="val" style="color:var(--danger);">${fail}</div><div class="lbl">Failed Tips</div></div>
-    <div class="stat-card"><div class="val">5</div><div class="lbl">WEF Categories</div><div class="sub">Risk Framework</div></div>`;
+`;
 }
 
 function renderCaseCard(c, isPast=true) {
@@ -2032,14 +2201,12 @@ function filterCases() {
   const s = document.getElementById('search-input').value.toLowerCase();
   const r = document.getElementById('filter-region').value;
   const statusFilter = document.getElementById('filter-status') ? document.getElementById('filter-status').value : '';
-  const catFilter = document.getElementById('filter-category') ? document.getElementById('filter-category').value : '';
   const tagFilter = document.getElementById('filter-tag') ? document.getElementById('filter-tag').value : '';
   const m = parseInt(document.getElementById('filter-score').value);
   filteredCases = ALL_CASES.filter(c => {
     if (s && !c.name.toLowerCase().includes(s) && !(c.issue || '').toLowerCase().includes(s)) return false;
     if (r && getRegionGroup(c.region) !== r) return false;
     if (statusFilter && getStatusForCase(c) !== statusFilter) return false;
-    if (catFilter && (c.wefCategory || '') !== catFilter) return false;
     if (tagFilter && !(c.tags || []).includes(tagFilter)) return false;
     const ncrsScore = calculateNCRSScore(c.ncrs);
     if (ncrsScore.percentage < m) return false;
@@ -2118,8 +2285,7 @@ function openCaseModal(id) {
     <div class="modal-nav-hint"><kbd>←</kbd><kbd>→</kbd> navigate · <kbd>Esc</kbd> close</div>
     <div class="modal-title">${c.name}</div>
     <div class="modal-meta">
-      <span style="color:${WEF_COLORS[c.wefCategory] || '#6b7280'};">● ${c.wefCategory || 'Other'}</span>
-      <span>·</span><span>${c.region}</span><span>·</span><span>${c.year}</span>
+      <span>${c.region}</span><span>·</span><span>${c.year}</span>
       ${c.failed ? '<span class="failed-badge">FAILED TIP</span>' : ''}
       ${c.outcome_score !== undefined ? `<span class="outcome-badge ob-${c.outcome_score}">${outcomeLabel(c.outcome_score)}</span>` : ''}
     </div>
@@ -2144,7 +2310,11 @@ function openCaseModal(id) {
     ${c.keyOrgs && c.keyOrgs.length ? `<div class="modal-section"><div class="modal-section-title">🏛️ Key Organizations</div><div style="display:flex;flex-wrap:wrap;gap:6px;">${c.keyOrgs.map(o => `<a href="${o.url}" target="_blank" style="background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:5px 10px;color:var(--accent);text-decoration:none;font-size:11px;font-weight:600;">${o.name} ↗</a>`).join('')}</div></div>` : ''}
     ${c.sources && c.sources.length ? `<div class="modal-section"><div class="modal-section-title">📚 Sources</div><div class="enriched-sources">${c.sources.map(s => `<div class="enriched-source-item"><a href="${s.url}" target="_blank" class="enriched-source-link">${s.title}</a></div>`).join('')}</div></div>` : ''}
     ${c.slogans && c.slogans.length ? `<div class="modal-section"><div class="modal-section-title">📣 Movement Language</div><div class="cultural-markers">${c.slogans.map(s => `<span class="cultural-marker ${s.startsWith('#') ? 'hashtag' : 'slogan'}">${s}</span>`).join('')}</div></div>` : ''}
-    ${enrichedHTML}`;
+    ${enrichedHTML}
+    <div class="modal-action-buttons">
+      <button class="modal-action-btn research" onclick="openResearchRequestModal(${c.id}, '${c.name.replace(/'/g, "\\'")}', 'research')">📚 Request Research</button>
+      <button class="modal-action-btn bug-report" onclick="openResearchRequestModal(${c.id}, '${c.name.replace(/'/g, "\\'")}', 'bug')">🐛 Report Issue</button>
+    </div>`;
   document.getElementById('modal-overlay').classList.add('open');
   document.body.style.overflow = 'hidden';
 }
@@ -2201,7 +2371,7 @@ function renderEmergingTrends() {
   el.innerHTML = emerging.map(c => renderCaseCard(c)).join('');
 }
 
-const STILL_ACTIVE_IDS = [1,18,31,38,43,49,57,63,64,67,69,72,77,80,84,94,95,100];
+const STILL_ACTIVE_IDS=[1,18,31,38,43,49,57,63,64,67,69,72,77,80,84,94,95,100];
 
 function renderStillActiveCases() {
   const el = document.getElementById('still-active-grid');
@@ -2830,7 +3000,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('search-input').addEventListener('input', filterCases);
   document.getElementById('filter-region').addEventListener('change', filterCases);
   if(document.getElementById('filter-status')) document.getElementById('filter-status').addEventListener('change', filterCases);
-  if(document.getElementById('filter-category')) document.getElementById('filter-category').addEventListener('change', filterCases);
+
   if(document.getElementById('filter-tag')) document.getElementById('filter-tag').addEventListener('change', filterCases);
   // filter-outcome element removed — status filter handles this now
   // document.getElementById('filter-outcome').addEventListener('change', filterCases);
@@ -2949,6 +3119,170 @@ document.addEventListener('keydown', (e) => {
 <button class="report-fab" id="report-fab" title="Suggest a correction">📝</button>
 
 <!-- Report Modal -->
+<!-- ===== RESEARCH REQUEST MODAL ===== -->
+<div class="research-modal-overlay" id="research-modal-overlay">
+  <div class="research-modal">
+    <button class="research-modal-close" id="research-modal-close">×</button>
+    <div class="research-modal-title" id="research-modal-title">📚 Request Additional Research</div>
+    <div class="research-modal-subtitle">Submit a request for deeper investigation on this case. Our research team will review and prioritize.</div>
+    
+    <div class="research-case-context">
+      📋 Case: <strong id="research-case-name"></strong>
+      <span style="color:var(--text-muted);font-size:10px;" id="research-case-id-display"></span>
+    </div>
+    
+    <div class="research-form-group">
+      <label class="research-form-label" for="research-type">Request Type</label>
+      <select class="research-form-select" id="research-type">
+        <option value="deep_research">Deep research</option>
+        <option value="source_verification">Source verification</option>
+        <option value="update_data">Update data</option>
+        <option value="add_missing_info">Add missing info</option>
+        <option value="bug_error_report">Bug/error report</option>
+      </select>
+    </div>
+    
+    <div class="research-form-group">
+      <label class="research-form-label" for="research-description">Description</label>
+      <textarea class="research-form-textarea" id="research-description" placeholder="What specifically would you like researched? Any particular questions, missing data, or errors you've noticed..."></textarea>
+    </div>
+    
+    <div class="research-form-group">
+      <label class="research-form-label">Priority</label>
+      <div class="research-priority-row">
+        <button class="research-priority-btn active" data-priority="normal" id="priority-normal">📋 Normal</button>
+        <button class="research-priority-btn urgent" data-priority="urgent" id="priority-urgent">🔥 Urgent</button>
+      </div>
+    </div>
+
+<script>
+// ===== RESEARCH REQUEST FUNCTIONALITY =====
+(function() {
+  const overlay = document.getElementById('research-modal-overlay');
+  const closeBtn = document.getElementById('research-modal-close');
+  const titleEl = document.getElementById('research-modal-title');
+  const caseNameEl = document.getElementById('research-case-name');
+  const caseIdDisplay = document.getElementById('research-case-id-display');
+  const typeSelect = document.getElementById('research-type');
+  const descEl = document.getElementById('research-description');
+  const submitBtn = document.getElementById('research-submit-btn');
+  const statusEl = document.getElementById('research-status');
+  const priorityNormal = document.getElementById('priority-normal');
+  const priorityUrgent = document.getElementById('priority-urgent');
+
+  let currentCaseId = null;
+  let currentCaseName = null;
+  let currentPriority = 'normal';
+
+  function openResearchRequestModal(caseId, caseName, mode) {
+    currentCaseId = caseId;
+    currentCaseName = caseName;
+    currentPriority = 'normal';
+
+    caseNameEl.textContent = caseName;
+    caseIdDisplay.textContent = `(ID: ${caseId})`;
+
+    if (mode === 'bug') {
+      titleEl.textContent = '🐛 Report Issue';
+      typeSelect.value = 'bug_error_report';
+      descEl.placeholder = 'Describe the issue: factual errors, broken links, outdated information...';
+    } else {
+      titleEl.textContent = '📚 Request Additional Research';
+      typeSelect.value = 'deep_research';
+      descEl.placeholder = 'What specifically would you like researched? Any particular questions, missing data, or errors you\'ve noticed...';
+    }
+
+    // Reset form
+    descEl.value = '';
+    statusEl.className = 'research-status';
+    statusEl.style.display = 'none';
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Submit Request';
+    priorityNormal.classList.add('active');
+    priorityUrgent.classList.remove('active');
+
+    overlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    descEl.focus();
+  }
+
+  function closeResearchModal() {
+    overlay.classList.remove('open');
+    const caseModal = document.getElementById('modal-overlay');
+    if (!caseModal || !caseModal.classList.contains('open')) {
+      document.body.style.overflow = '';
+    }
+  }
+
+  // Priority toggles
+  priorityNormal.addEventListener('click', () => {
+    currentPriority = 'normal';
+    priorityNormal.classList.add('active');
+    priorityUrgent.classList.remove('active');
+  });
+  priorityUrgent.addEventListener('click', () => {
+    currentPriority = 'urgent';
+    priorityUrgent.classList.add('active');
+    priorityNormal.classList.remove('active');
+  });
+
+  closeBtn.addEventListener('click', closeResearchModal);
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay) closeResearchModal();
+  });
+
+  submitBtn.addEventListener('click', async () => {
+    const description = descEl.value.trim();
+    if (!description) {
+      statusEl.textContent = 'Please enter a description.';
+      statusEl.className = 'research-status error';
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Submitting...';
+    statusEl.style.display = 'none';
+
+    try {
+      const response = await fetch('/api/requests', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          caseId: currentCaseId,
+          caseName: currentCaseName,
+          type: typeSelect.value,
+          description: description,
+          priority: currentPriority
+        })
+      });
+
+      if (response.ok) {
+        statusEl.textContent = '✓ Request submitted! Our research team will review it.';
+        statusEl.className = 'research-status success';
+        submitBtn.textContent = 'Submitted!';
+        setTimeout(() => closeResearchModal(), 2500);
+      } else {
+        const data = await response.json();
+        throw new Error(data.error || 'Server error');
+      }
+    } catch (err) {
+      statusEl.textContent = err.message || 'Something went wrong. Try again.';
+      statusEl.className = 'research-status error';
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Submit Request';
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && overlay.classList.contains('open')) {
+      closeResearchModal();
+    }
+  });
+
+  window.openResearchRequestModal = openResearchRequestModal;
+})();
+</script>
+
 <div class="report-modal-overlay" id="report-modal-overlay">
   <div class="report-modal">
     <button class="report-modal-close" id="report-modal-close">×</button>

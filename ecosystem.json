@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-03-16",
-    "version": "1.0",
+    "last_updated": "2026-03-17",
+    "version": "1.1",
     "description": "Plastics pollution movement ecosystem mapping"
   },
   "domains": [
@@ -9,149 +9,832 @@
       "id": "epr",
       "name": "Extended Producer Responsibility",
       "description": "Laws requiring producers to fund and manage packaging end-of-life",
-      "key_orgs": ["Circular Action Alliance", "CalRecycle", "Beyond Plastics"],
-      "movements_connected": [2, 3, 4, 5, 6, 7, 8]
+      "key_orgs": [
+        "Circular Action Alliance",
+        "CalRecycle",
+        "Beyond Plastics"
+      ],
+      "movements_connected": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "orgs": [
+        {
+          "name": "Beyond Plastics",
+          "type": "ngo",
+          "url": "https://www.beyondplastics.org",
+          "tactics": "US policy advocacy org led by former EPA Regional Administrator Judith Enck. Key voice pushing federal and state EPR legislation and opposing industry greenwashing.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Circular Action Alliance",
+          "type": "coalition",
+          "url": "https://circularactionalliance.org",
+          "tactics": "Producer Responsibility Organization managing EPR compliance for paper and packaging in multiple US states including California, Colorado, and Oregon.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "CalRecycle",
+          "type": "government",
+          "url": "https://www.calrecycle.ca.gov",
+          "tactics": "California's recycling and waste management agency implementing SB 54, the landmark EPR law requiring 65% plastic packaging reduction by 2032.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Oregon DEQ",
+          "type": "government",
+          "url": "https://www.oregon.gov/deq",
+          "tactics": "Oregon's environmental agency implementing the Plastic Pollution and Recycling Modernization Act, one of the first US state EPR laws for packaging.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Ellen MacArthur Foundation",
+          "type": "ngo",
+          "url": "https://www.ellenmacarthurfoundation.org",
+          "tactics": "Global leader in circular economy advocacy. Their New Plastics Economy initiative engages major brands in EPR commitments and Global Commitment targets.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "European Commission DG Environment",
+          "type": "government",
+          "url": "https://environment.ec.europa.eu",
+          "tactics": "EU body overseeing the Packaging and Packaging Waste Regulation (PPWR), the world's most comprehensive EPR framework for plastics.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "NRDC",
+          "type": "ngo",
+          "url": "https://www.nrdc.org",
+          "tactics": "Major US environmental law and policy organization advocating for EPR legislation at federal and state levels and opposing chemical recycling loopholes.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Upstream",
+          "type": "ngo",
+          "url": "https://upstreamsolutions.org",
+          "tactics": "Advocates for reuse-based EPR systems that shift from single-use to refillable packaging models, pushing EPR beyond just recycling.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Zero Waste Europe",
+          "type": "ngo",
+          "url": "https://zerowasteeurope.eu",
+          "tactics": "European network promoting zero waste strategies and advocating for strong EPR frameworks in EU packaging regulations.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Product Stewardship Institute",
+          "type": "ngo",
+          "url": "https://www.productstewardship.us",
+          "tactics": "US nonprofit that convenes government, industry, and NGOs to develop and implement EPR policies across product categories including packaging.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Pew Charitable Trusts",
+          "type": "ngo",
+          "url": "https://www.pewtrusts.org",
+          "tactics": "Major research and policy organization whose 'Breaking the Plastic Wave' analysis provides economic modeling for EPR systems globally.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "CITEO",
+          "type": "corporation",
+          "url": "https://www.citeo.com",
+          "tactics": "France's largest PRO (Producer Responsibility Organization), managing EPR compliance for household packaging and paper for 50,000+ companies.",
+          "budget": "Influence: medium"
+        }
+      ]
     },
     {
       "id": "ocean-marine",
       "name": "Ocean & Marine Plastics",
       "description": "Campaigns focused on ocean plastic pollution and marine wildlife impacts",
-      "key_orgs": ["Ocean Conservancy", "5 Gyres Institute", "Surfrider Foundation", "The Ocean Cleanup"],
-      "movements_connected": [21, 100, 102, 108, 109]
+      "key_orgs": [
+        "Ocean Conservancy",
+        "5 Gyres Institute",
+        "Surfrider Foundation",
+        "The Ocean Cleanup"
+      ],
+      "movements_connected": [
+        21,
+        100,
+        102,
+        108,
+        109
+      ],
+      "orgs": [
+        {
+          "name": "The Ocean Cleanup",
+          "type": "ngo",
+          "url": "https://theoceancleanup.com",
+          "tactics": "Dutch nonprofit founded by Boyan Slat developing large-scale ocean and river cleanup technologies. Has removed tens of millions of kilograms of plastic from oceans.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Ocean Conservancy",
+          "type": "ngo",
+          "url": "https://oceanconservancy.org",
+          "tactics": "Runs the International Coastal Cleanup, the world's largest volunteer cleanup effort. Over 400 million pounds of trash removed with 19 million volunteers across 53 years.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Surfrider Foundation",
+          "type": "ngo",
+          "url": "https://www.surfrider.org",
+          "tactics": "Grassroots ocean advocacy organization with 80+ US chapters. Beach cleanups, water testing, and campaigns against plastic pollution on coastlines.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "5 Gyres Institute",
+          "type": "ngo",
+          "url": "https://www.5gyres.org",
+          "tactics": "Research and advocacy org that conducts ocean plastic pollution expeditions and science. Led research establishing microplastic contamination in all five ocean gyres.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Oceana",
+          "type": "ngo",
+          "url": "https://oceana.org",
+          "tactics": "International ocean conservation organization campaigning to ban single-use plastics and protect marine biodiversity from plastic pollution.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Plastic Pollution Coalition",
+          "type": "coalition",
+          "url": "https://www.plasticpollutioncoalition.org",
+          "tactics": "Global alliance of 1,200+ organizations working toward a world free of plastic pollution. Convenes activists, artists, and scientists.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Parley for the Oceans",
+          "type": "ngo",
+          "url": "https://www.parley.tv",
+          "tactics": "Environmental organization collaborating with brands like Adidas to intercept ocean plastic and transform it into products, raising awareness through design.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Adrian Grenier",
+          "type": "celebrity",
+          "url": "https://www.adriangrenier.com",
+          "tactics": "Actor and co-founder of Lonely Whale Foundation. Major celebrity advocate for ocean plastic pollution awareness and single-use straw campaigns.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Lonely Whale",
+          "type": "ngo",
+          "url": "https://www.lonelywhale.org",
+          "tactics": "Founded by Adrian Grenier and Lucy Sumner. Created the #StopSucking campaign against plastic straws and drives corporate ocean plastic commitments.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "NOAA Marine Debris Program",
+          "type": "government",
+          "url": "https://marinedebris.noaa.gov",
+          "tactics": "US federal program researching and responding to marine debris including plastics. Funds cleanup, prevention, and monitoring nationwide.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Sea Shepherd Conservation Society",
+          "type": "ngo",
+          "url": "https://www.seashepherd.org",
+          "tactics": "Direct-action marine conservation organization that addresses ocean plastic pollution alongside anti-poaching and habitat protection campaigns.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Algalita Marine Research Foundation",
+          "type": "academic",
+          "url": "https://www.algalita.org",
+          "tactics": "Founded by Captain Charles Moore, who discovered the Great Pacific Garbage Patch. Conducts marine plastic pollution research and education.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Jeff Bridges",
+          "type": "celebrity",
+          "url": "https://www.jeffbridges.com",
+          "tactics": "Oscar-winning actor and ocean conservation advocate. Supports Plastic Pollution Coalition and raises awareness about single-use plastics and ocean health.",
+          "budget": "Influence: medium"
+        }
+      ]
     },
     {
       "id": "microplastics-health",
       "name": "Microplastics & Human Health",
       "description": "Research and advocacy on microplastics in food, water, and human bodies",
-      "key_orgs": ["Minderoo Foundation", "5 Gyres Institute", "WHO"],
-      "movements_connected": [11, 12, 14, 112]
+      "key_orgs": [
+        "Minderoo Foundation",
+        "5 Gyres Institute",
+        "WHO"
+      ],
+      "movements_connected": [
+        11,
+        12,
+        14,
+        112
+      ],
+      "orgs": [
+        {
+          "name": "Minderoo Foundation",
+          "type": "ngo",
+          "url": "https://www.minderoo.org",
+          "tactics": "Australian foundation funding major microplastics and human health research. Produced the Plastic Waste Makers Index tracking corporate plastic pollution.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "World Health Organization",
+          "type": "government",
+          "url": "https://www.who.int",
+          "tactics": "UN health agency that published landmark reports on microplastics in drinking water and is assessing health risks of plastic chemicals in food and environment.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "US Environmental Protection Agency",
+          "type": "government",
+          "url": "https://www.epa.gov",
+          "tactics": "US federal agency with regulatory authority over plastic chemicals, PFAS, and microplastic contamination in water systems and consumer products.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "IPEN",
+          "type": "ngo",
+          "url": "https://ipen.org",
+          "tactics": "International Pollutants Elimination Network campaigning against toxic chemicals in plastics. Key voice on plastics treaty provisions addressing hazardous additives.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Endocrine Society",
+          "type": "academic",
+          "url": "https://www.endocrine.org",
+          "tactics": "Leading medical society whose research links endocrine-disrupting chemicals in plastics (BPA, phthalates) to reproductive health issues and developmental disorders.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Columbia University Mailman School of Public Health",
+          "type": "academic",
+          "url": "https://www.publichealth.columbia.edu",
+          "tactics": "Research institution that published groundbreaking 2024 study finding 240,000 nanoplastic particles per liter of bottled water using new detection methods.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "University of Portsmouth Global Plastics Policy Centre",
+          "type": "academic",
+          "url": "https://www.port.ac.uk/research/themes/sustainability-and-the-environment/global-plastics-policy-centre",
+          "tactics": "UK research center providing policy-relevant science on plastic pollution, microplastics, and their environmental and health impacts.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Plastic Health Coalition",
+          "type": "coalition",
+          "url": "https://www.plastichealthcoalition.org",
+          "tactics": "Alliance of scientists, health professionals, and advocates raising awareness about the health impacts of plastics and microplastics on human bodies.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "European Food Safety Authority (EFSA)",
+          "type": "government",
+          "url": "https://www.efsa.europa.eu",
+          "tactics": "EU agency assessing risks of microplastics and plastic chemicals in food contact materials and the food chain.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Shanna Swan",
+          "type": "academic",
+          "url": "https://www.shannaswan.com",
+          "tactics": "Reproductive epidemiologist and author of 'Count Down'. Leading researcher on phthalates and plastic chemicals' impact on fertility and reproductive health.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Leonardo DiCaprio Foundation",
+          "type": "celebrity",
+          "url": "https://www.leonardodicaprio.org",
+          "tactics": "Oscar-winning actor and environmental advocate. Funds ocean conservation and raises awareness about plastic pollution and microplastics through his foundation.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "ECHA (European Chemicals Agency)",
+          "type": "government",
+          "url": "https://echa.europa.eu",
+          "tactics": "EU regulatory agency that proposed the landmark restriction on intentionally added microplastics, the broadest microplastics ban globally.",
+          "budget": "Influence: high"
+        }
+      ]
     },
     {
       "id": "chemical-recycling",
       "name": "Chemical Recycling & Greenwashing",
       "description": "Contested 'advanced recycling' promoted by industry, critiqued as false solution",
-      "key_orgs": ["American Chemistry Council (pro)", "Beyond Plastics (anti)", "GAIA (anti)"],
-      "movements_connected": [19, 20]
+      "key_orgs": [
+        "American Chemistry Council (pro)",
+        "Beyond Plastics (anti)",
+        "GAIA (anti)"
+      ],
+      "movements_connected": [
+        19,
+        20
+      ],
+      "orgs": [
+        {
+          "name": "American Chemistry Council",
+          "type": "corporation",
+          "url": "https://www.americanchemistry.com",
+          "tactics": "Primary US chemical industry lobbying group promoting 'advanced recycling' (chemical recycling) as a solution and pushing legislation to deregulate it in 30+ states.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "GAIA (Global Alliance for Incinerator Alternatives)",
+          "type": "ngo",
+          "url": "https://www.no-burn.org",
+          "tactics": "Global network opposing chemical recycling and incineration as false solutions. Publishes research showing chemical recycling converts plastic to fuel, not new plastic.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Beyond Plastics",
+          "type": "ngo",
+          "url": "https://www.beyondplastics.org",
+          "tactics": "Leading US watchdog exposing chemical recycling as 'dangerous deception'. Co-publishes reports with IPEN documenting plant failures and environmental harms.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "NRDC",
+          "type": "ngo",
+          "url": "https://www.nrdc.org",
+          "tactics": "Published 'Recycling Lies' reports exposing chemical recycling as greenwashing incineration. Major legal and policy voice against deregulation of these technologies.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Center for Climate Integrity",
+          "type": "ngo",
+          "url": "https://climateintegrity.org",
+          "tactics": "Fossil fuel accountability organization documenting how plastic producers promoted 'advanced recycling' despite knowing its limitations. Building legal cases.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Clean Water Action",
+          "type": "ngo",
+          "url": "https://cleanwater.org",
+          "tactics": "Environmental advocacy org identifying chemical recycling as 'toxic greenwashing' and campaigning against state-level deregulation bills.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Rethink Plastic Alliance",
+          "type": "coalition",
+          "url": "https://rethinkplasticalliance.eu",
+          "tactics": "European NGO alliance opposing EU decisions to count chemical recycling toward recycling targets. Watchdog on mass balance accounting loopholes.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Eastman Chemical Company",
+          "type": "corporation",
+          "url": "https://www.eastman.com",
+          "tactics": "Major chemical company operating molecular recycling facilities. Faced greenwashing complaints for 'recycled' claims on products made from chemical recycling.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Brightmark",
+          "type": "corporation",
+          "url": "https://www.brightmark.com",
+          "tactics": "Plastics-to-fuel company that received major investment but whose flagship Indiana plant failed to deliver on recycling promises, becoming a cautionary case study.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "PlasticsEurope",
+          "type": "corporation",
+          "url": "https://plasticseurope.org",
+          "tactics": "European plastics industry trade association promoting chemical recycling as key to circular economy targets while lobbying for favorable EU regulations.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "IPEN",
+          "type": "ngo",
+          "url": "https://ipen.org",
+          "tactics": "International network documenting toxic outputs from chemical recycling and advocating for their exclusion from the global plastics treaty.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Changing Markets Foundation",
+          "type": "ngo",
+          "url": "https://changingmarkets.org",
+          "tactics": "Investigative NGO that published expos\u00e9s on fashion and plastics industry greenwashing, including chemical recycling claims and false recyclability labels.",
+          "budget": "Influence: medium"
+        }
+      ]
     },
     {
       "id": "single-use-campaigns",
       "name": "Single-Use Plastics Campaigns",
       "description": "Bans and restrictions on bags, straws, utensils, and other single-use items",
-      "key_orgs": ["Plastic Free July", "Surfrider Foundation", "Beyond Plastics"],
-      "movements_connected": [9, 10, 22, 108, 109, 110]
+      "key_orgs": [
+        "Plastic Free July",
+        "Surfrider Foundation",
+        "Beyond Plastics"
+      ],
+      "movements_connected": [
+        9,
+        10,
+        22,
+        108,
+        109,
+        110
+      ],
+      "orgs": [
+        {
+          "name": "Plastic Free July",
+          "type": "ngo",
+          "url": "https://www.plasticfreejuly.org",
+          "tactics": "Australian-founded global campaign engaging millions of people in 190+ countries to refuse single-use plastics every July and build lasting habits.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Surfrider Foundation",
+          "type": "ngo",
+          "url": "https://www.surfrider.org",
+          "tactics": "Grassroots campaigner for local and state plastic bag bans, polystyrene bans, and ocean-friendly restaurant programs across 80+ US chapters.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Greenpeace",
+          "type": "ngo",
+          "url": "https://www.greenpeace.org",
+          "tactics": "Global environmental organization running major campaigns against single-use plastics. Brand audits exposing top corporate plastic polluters worldwide.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Break Free From Plastic",
+          "type": "coalition",
+          "url": "https://www.breakfreefromplastic.org",
+          "tactics": "Global movement of 13,000+ organizations conducting annual brand audits identifying the worst corporate plastic polluters (Coca-Cola, PepsiCo, Nestl\u00e9).",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Plastic Pollution Coalition",
+          "type": "coalition",
+          "url": "https://www.plasticpollutioncoalition.org",
+          "tactics": "Global alliance working to stop plastic pollution. Runs awareness campaigns, Plastic Free Dining program, and engages businesses in reuse commitments.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Lonely Whale",
+          "type": "ngo",
+          "url": "https://www.lonelywhale.org",
+          "tactics": "Created the viral #StopSucking campaign against plastic straws. Drives corporate pledges and consumer behavior change on single-use plastics.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "UNEP",
+          "type": "government",
+          "url": "https://www.unep.org",
+          "tactics": "UN Environment Programme that supports national single-use plastics bans. Published the Single-Use Plastics Roadmap used by 120+ countries.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "EU Commission",
+          "type": "government",
+          "url": "https://environment.ec.europa.eu",
+          "tactics": "Enacted the EU Single-Use Plastics Directive (2019) banning top 10 beach litter items \u2014 the most comprehensive single-use plastics ban globally.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Upstream",
+          "type": "ngo",
+          "url": "https://upstreamsolutions.org",
+          "tactics": "Advocates for reuse systems as alternatives to single-use packaging. Helps cities and businesses transition to refillable and returnable container models.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Story of Stuff Project",
+          "type": "ngo",
+          "url": "https://www.storyofstuff.org",
+          "tactics": "Environmental advocacy org using storytelling and media to campaign against single-use plastics and corporate pollution. Known for viral documentary content.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "As You Sow",
+          "type": "ngo",
+          "url": "https://www.asyousow.org",
+          "tactics": "Shareholder advocacy organization filing resolutions with major corporations (Coca-Cola, Nestl\u00e9, Amazon) demanding reduction in single-use plastic packaging.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Ban SUP (Ban Single-Use Plastics)",
+          "type": "coalition",
+          "url": "https://www.ban-sup.com",
+          "tactics": "Global campaign coordinating single-use plastic ban advocacy across countries, providing policy templates and community organizing resources.",
+          "budget": "Influence: low"
+        }
+      ]
     },
     {
       "id": "industry-opposition",
       "name": "Industry Opposition",
       "description": "Plastic and petrochemical industry lobbying and counter-campaigns",
-      "key_orgs": ["American Chemistry Council", "PLASTICS Industry Association", "PlasticsEurope"],
-      "movements_connected": [20, 101]
+      "key_orgs": [
+        "American Chemistry Council",
+        "PLASTICS Industry Association",
+        "PlasticsEurope"
+      ],
+      "movements_connected": [
+        20,
+        101
+      ],
+      "orgs": [
+        {
+          "name": "American Chemistry Council",
+          "type": "corporation",
+          "url": "https://www.americanchemistry.com",
+          "tactics": "Primary US chemical industry lobby spending tens of millions annually fighting plastic bans, EPR laws, and the global plastics treaty. Promotes 'advanced recycling'.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "PLASTICS Industry Association",
+          "type": "corporation",
+          "url": "https://www.plasticsindustry.org",
+          "tactics": "US plastics manufacturers trade association lobbying against bag bans, EPR laws, and regulations. Organizes the industry's political engagement.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "PlasticsEurope",
+          "type": "corporation",
+          "url": "https://plasticseurope.org",
+          "tactics": "European plastics industry trade association lobbying EU institutions against strict packaging regulations and production caps in the global treaty.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "ExxonMobil",
+          "type": "corporation",
+          "url": "https://corporate.exxonmobil.com",
+          "tactics": "World's largest producer of virgin plastic polymers. Aggressively expanding petrochemical capacity while promoting chemical recycling as a deflection strategy.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Dow Chemical",
+          "type": "corporation",
+          "url": "https://www.dow.com",
+          "tactics": "Major plastic resin producer and ACC member. Expanding polyethylene production capacity while positioning itself as a 'circular economy' leader.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Saudi Aramco / SABIC",
+          "type": "corporation",
+          "url": "https://www.sabic.com",
+          "tactics": "Saudi state oil company and subsidiary SABIC are among the world's largest petrochemical producers, blocking strong global treaty provisions on production caps.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Coca-Cola Company",
+          "type": "corporation",
+          "url": "https://www.coca-colacompany.com",
+          "tactics": "Named world's #1 corporate plastic polluter by Break Free From Plastic for five years. Lobbies against bottle deposit laws while promoting voluntary commitments.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "PepsiCo",
+          "type": "corporation",
+          "url": "https://www.pepsico.com",
+          "tactics": "Consistently ranked among top 3 corporate plastic polluters globally. Has opposed mandatory DRS and EPR while announcing voluntary recycling targets.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Nestl\u00e9",
+          "type": "corporation",
+          "url": "https://www.nestle.com",
+          "tactics": "World's largest food company and top 3 corporate plastic polluter. Invests in chemical recycling while opposing binding treaty production reduction targets.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Consumer Goods Forum",
+          "type": "coalition",
+          "url": "https://www.theconsumergoodsforum.com",
+          "tactics": "Industry coalition of 400+ major consumer brands that sets voluntary plastic targets while lobbying against mandatory regulations in treaty negotiations.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "World Plastics Council",
+          "type": "coalition",
+          "url": "https://www.worldplasticscouncil.org",
+          "tactics": "Global umbrella for plastics industry associations coordinating opposition to production caps and promoting industry-preferred voluntary approaches.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "INEOS",
+          "type": "corporation",
+          "url": "https://www.ineos.com",
+          "tactics": "UK-based petrochemical giant and major European plastics producer. Building new ethane crackers to expand virgin plastic production despite overcapacity.",
+          "budget": "Influence: medium"
+        }
+      ]
     },
     {
       "id": "global-treaty",
       "name": "Global Treaty Negotiations",
       "description": "UN INC process toward a legally binding global plastics treaty",
-      "key_orgs": ["UNEP", "High Ambition Coalition", "CIEL", "WWF"],
-      "movements_connected": [100, 101, 102, 103]
+      "key_orgs": [
+        "UNEP",
+        "High Ambition Coalition",
+        "CIEL",
+        "WWF"
+      ],
+      "movements_connected": [
+        100,
+        101,
+        102,
+        103
+      ],
+      "orgs": [
+        {
+          "name": "UNEP",
+          "type": "government",
+          "url": "https://www.unep.org",
+          "tactics": "UN Environment Programme hosting the Intergovernmental Negotiating Committee (INC) process for a legally binding global plastics treaty.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "High Ambition Coalition to End Plastic Pollution",
+          "type": "coalition",
+          "url": "https://hactoendplasticpollution.org",
+          "tactics": "Coalition of 75+ countries co-chaired by Norway and Rwanda pushing for ambitious treaty with binding production reduction targets and chemical restrictions.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Center for International Environmental Law (CIEL)",
+          "type": "ngo",
+          "url": "https://www.ciel.org",
+          "tactics": "Legal advocacy organization providing critical legal analysis on plastics treaty negotiations. Documents petrochemical industry influence on treaty process.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "WWF",
+          "type": "ngo",
+          "url": "https://www.worldwildlife.org",
+          "tactics": "Global conservation organization running major campaign for an ambitious global plastics treaty with legally binding targets on production and pollution.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Greenpeace",
+          "type": "ngo",
+          "url": "https://www.greenpeace.org",
+          "tactics": "Campaigning for treaty provisions that include production caps, toxic chemical phase-outs, and just transition for waste workers globally.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Break Free From Plastic",
+          "type": "coalition",
+          "url": "https://www.breakfreefromplastic.org",
+          "tactics": "Global movement of 13,000+ orgs coordinating civil society advocacy at INC sessions. Demands corporate accountability and production reduction in the treaty.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Norway (Government)",
+          "type": "government",
+          "url": "https://www.regjeringen.no/en",
+          "tactics": "Co-chair of the High Ambition Coalition and key diplomatic leader pushing for the strongest possible global plastics treaty with binding obligations.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Rwanda (Government)",
+          "type": "government",
+          "url": "https://www.environment.gov.rw",
+          "tactics": "Co-chair of the High Ambition Coalition. Pioneer in plastic bag bans (since 2008) and champion for developing nations' voice in treaty negotiations.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Saudi Arabia (Government)",
+          "type": "government",
+          "url": "https://www.moenr.gov.sa",
+          "tactics": "Leading petrostate blocking ambitious treaty provisions, opposing production caps and binding polymer restrictions to protect its petrochemical industry.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Scientists' Coalition for an Effective Plastics Treaty",
+          "type": "academic",
+          "url": "https://www.scientistscoalitionplastics.org",
+          "tactics": "Coalition of 300+ scientists providing evidence-based input to INC negotiations on the full lifecycle impacts of plastics and needed treaty provisions.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Ellen MacArthur Foundation",
+          "type": "ngo",
+          "url": "https://www.ellenmacarthurfoundation.org",
+          "tactics": "Influential foundation advocating for treaty provisions on circular economy, design standards, and corporate commitments through the Global Commitment.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Pew Charitable Trusts",
+          "type": "ngo",
+          "url": "https://www.pewtrusts.org",
+          "tactics": "Provides critical economic analysis ('Breaking the Plastic Wave') showing treaty with production reduction could cut ocean plastic by 80% and save $70B.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Environmental Investigation Agency",
+          "type": "ngo",
+          "url": "https://eia-international.org",
+          "tactics": "Investigative NGO documenting plastics trade and dumping. Advocates for waste trade provisions and environmental justice in the global treaty.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "IUCN (International Union for Conservation of Nature)",
+          "type": "coalition",
+          "url": "https://www.iucn.org",
+          "tactics": "Global conservation authority providing scientific assessments on plastic pollution impacts on biodiversity to inform treaty negotiations.",
+          "budget": "Influence: medium"
+        }
+      ]
     },
     {
       "id": "deposit-return",
       "name": "Deposit Return Schemes",
       "description": "Bottle bills and container deposit systems for high recycling rates",
-      "key_orgs": ["Container Recycling Institute", "Reloop Platform"],
-      "movements_connected": [22, 106]
-    }
-  ],
-  "power_funders": [
-    {
-      "name": "Minderoo Foundation",
-      "type": "philanthropic",
-      "description": "Australian billionaire Andrew Forrest's foundation, major funder of plastics-human health research",
-      "url": "https://www.minderoo.org",
-      "focus": ["microplastics", "human-health", "research"],
-      "movements_connected": [12, 14, 112],
-      "verified": true
-    },
-    {
-      "name": "Bloomberg Philanthropies",
-      "type": "philanthropic",
-      "description": "Michael Bloomberg's philanthropy with major ocean plastics and Vibrant Oceans programs",
-      "url": "https://www.bloomberg.org",
-      "focus": ["ocean-plastics", "marine-conservation"],
-      "movements_connected": [21, 100],
-      "verified": true
-    },
-    {
-      "name": "11th Hour Project",
-      "type": "philanthropic",
-      "description": "Schmidt Family Foundation program funding plastics and ocean conservation",
-      "url": "https://11thhourproject.org",
-      "focus": ["ocean-plastics", "sustainability"],
-      "movements_connected": [21, 13],
-      "verified": true
-    },
-    {
-      "name": "David and Lucile Packard Foundation",
-      "type": "philanthropic",
-      "description": "Major ocean conservation funder including plastics pollution work",
-      "url": "https://www.packard.org",
-      "focus": ["ocean-conservation", "environmental"],
-      "movements_connected": [21],
-      "verified": true
-    },
-    {
-      "name": "Marisla Foundation",
-      "type": "philanthropic",
-      "description": "Environmental funder with marine and coastal focus",
-      "url": "https://www.marislafoundation.org",
-      "focus": ["marine", "coastal", "environmental"],
-      "movements_connected": [21],
-      "verified": true
-    },
-    {
-      "name": "Schmidt Family Foundation / Wendy Schmidt",
-      "type": "philanthropic",
-      "description": "Ocean health and plastics innovation funder, sponsored Ocean Cleanup prize",
-      "url": "https://www.schmidtfamilyfoundation.org",
-      "focus": ["ocean-health", "innovation"],
-      "movements_connected": [21, 100],
-      "verified": true
-    },
-    {
-      "name": "Oak Foundation",
-      "type": "philanthropic",
-      "description": "Swiss foundation with major ocean program including plastics pollution",
-      "url": "https://www.oakfnd.org",
-      "focus": ["ocean", "environment", "climate"],
-      "movements_connected": [21, 100],
-      "verified": true
-    },
-    {
-      "name": "Environmental Funders Network",
-      "type": "network",
-      "description": "UK-based network coordinating environmental philanthropic giving",
-      "url": "https://www.greenfunders.org",
-      "focus": ["coordination", "environmental"],
-      "movements_connected": [],
-      "verified": true
-    },
-    {
-      "name": "Pew Charitable Trusts",
-      "type": "philanthropic",
-      "description": "Major ocean plastics policy funder, partners with Ocean Conservancy",
-      "url": "https://www.pewtrusts.org",
-      "focus": ["ocean-plastics", "policy", "research"],
-      "movements_connected": [21, 100, 102],
-      "verified": true
-    },
-    {
-      "name": "Ellen MacArthur Foundation",
-      "type": "operating-foundation",
-      "description": "Circular economy foundation with major plastics initiative engaging brands",
-      "url": "https://www.ellenmacarthurfoundation.org",
-      "focus": ["circular-economy", "brand-engagement", "new-plastics-economy"],
-      "movements_connected": [103],
-      "verified": true
+      "key_orgs": [
+        "Container Recycling Institute",
+        "Reloop Platform"
+      ],
+      "movements_connected": [
+        22,
+        106
+      ],
+      "orgs": [
+        {
+          "name": "Container Recycling Institute",
+          "type": "ngo",
+          "url": "https://www.container-recycling.org",
+          "tactics": "Leading US research and advocacy organization for beverage container deposit programs. Maintains the Bottle Bill Resource Guide and publishes redemption rate data.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Reloop Platform",
+          "type": "ngo",
+          "url": "https://www.reloopplatform.org",
+          "tactics": "International platform working with governments and industry to implement deposit return schemes. Provides DRS data dashboards and policy expertise globally.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Bottle Bill Resource Guide",
+          "type": "ngo",
+          "url": "https://www.bottlebill.org",
+          "tactics": "Comprehensive resource tracking bottle bill legislation across US states and internationally. Provides data on deposit systems' effectiveness and redemption rates.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "TOMRA",
+          "type": "corporation",
+          "url": "https://www.tomra.com",
+          "tactics": "Norwegian company and world leader in reverse vending machine technology. Their infrastructure enables deposit return schemes in 60+ markets globally.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Zero Waste Scotland",
+          "type": "government",
+          "url": "https://www.zerowastescotland.org.uk",
+          "tactics": "Scottish government body that developed Scotland's deposit return scheme, providing a model for DRS implementation across the UK and internationally.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "CalRecycle",
+          "type": "government",
+          "url": "https://www.calrecycle.ca.gov",
+          "tactics": "Administers California's Beverage Container Recycling Program (CRV), the largest US deposit system handling billions of containers annually.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Oregon Beverage Recycling Cooperative",
+          "type": "coalition",
+          "url": "https://www.obrc.com",
+          "tactics": "Industry cooperative managing Oregon's bottle deposit system, achieving 80%+ redemption rates \u2014 one of the highest in the US.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Surfrider Foundation",
+          "type": "ngo",
+          "url": "https://www.surfrider.org",
+          "tactics": "Advocates for bottle deposit legislation in US coastal states as a proven tool to reduce beach and ocean plastic litter.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Natural Resources Defense Council",
+          "type": "ngo",
+          "url": "https://www.nrdc.org",
+          "tactics": "Major environmental law organization supporting bottle bill expansion in US states and opposing industry efforts to weaken existing deposit programs.",
+          "budget": "Influence: medium"
+        },
+        {
+          "name": "Deutsche Pfandsystem GmbH (DPG)",
+          "type": "coalition",
+          "url": "https://dpg-pfandsystem.de",
+          "tactics": "Operator of Germany's national deposit return system \u2014 one of the world's most successful DRS programs with 98%+ return rates for PET bottles.",
+          "budget": "Influence: high"
+        },
+        {
+          "name": "Have You Got the Bottle?",
+          "type": "coalition",
+          "url": "https://www.haveyougotthebottle.org.uk",
+          "tactics": "UK campaign coalition of environmental groups, local authorities, and businesses advocating for an effective deposit return scheme across England.",
+          "budget": "Influence: medium"
+        }
+      ]
     }
   ],
   "key_organizations": [
@@ -161,7 +844,13 @@
       "description": "Global movement of 3,000+ orgs demanding corporate and system change on plastics",
       "url": "https://www.breakfreefromplastic.org",
       "role": "movement-coordinator",
-      "movements_connected": [1, 13, 100, 101, 102]
+      "movements_connected": [
+        1,
+        13,
+        100,
+        101,
+        102
+      ]
     },
     {
       "name": "Beyond Plastics",
@@ -169,7 +858,12 @@
       "description": "US policy advocacy org led by former EPA Regional Administrator Judith Enck",
       "url": "https://www.beyondplastics.org",
       "role": "policy-advocacy",
-      "movements_connected": [1, 2, 19, 20]
+      "movements_connected": [
+        1,
+        2,
+        19,
+        20
+      ]
     },
     {
       "name": "5 Gyres Institute",
@@ -177,7 +871,11 @@
       "description": "Research and advocacy org focused on plastic pollution science and solutions",
       "url": "https://www.5gyres.org",
       "role": "research-advocacy",
-      "movements_connected": [1, 2, 14]
+      "movements_connected": [
+        1,
+        2,
+        14
+      ]
     },
     {
       "name": "Ocean Conservancy",
@@ -185,7 +883,10 @@
       "description": "40-year ocean conservation org running International Coastal Cleanup",
       "url": "https://oceanconservancy.org",
       "role": "cleanup-advocacy-research",
-      "movements_connected": [21, 22]
+      "movements_connected": [
+        21,
+        22
+      ]
     },
     {
       "name": "Surfrider Foundation",
@@ -193,7 +894,11 @@
       "description": "Grassroots ocean advocacy with 80+ US chapters focused on plastics",
       "url": "https://www.surfrider.org",
       "role": "grassroots-advocacy",
-      "movements_connected": [1, 9, 10]
+      "movements_connected": [
+        1,
+        9,
+        10
+      ]
     },
     {
       "name": "Plastic Pollution Coalition",
@@ -201,7 +906,10 @@
       "description": "Global alliance working toward a world free of plastic pollution",
       "url": "https://www.plasticpollutioncoalition.org",
       "role": "coalition-coordination",
-      "movements_connected": [1, 13]
+      "movements_connected": [
+        1,
+        13
+      ]
     },
     {
       "name": "GAIA (Global Alliance for Incinerator Alternatives)",
@@ -209,7 +917,10 @@
       "description": "Global network opposing incineration and chemical recycling",
       "url": "https://www.no-burn.org",
       "role": "anti-false-solutions",
-      "movements_connected": [19, 111]
+      "movements_connected": [
+        19,
+        111
+      ]
     },
     {
       "name": "Center for International Environmental Law (CIEL)",
@@ -217,7 +928,11 @@
       "description": "Legal advocacy org active in UN plastics treaty negotiations",
       "url": "https://www.ciel.org",
       "role": "legal-advocacy",
-      "movements_connected": [100, 101, 102]
+      "movements_connected": [
+        100,
+        101,
+        102
+      ]
     },
     {
       "name": "WWF",
@@ -225,7 +940,10 @@
       "description": "Global conservation org with major plastics treaty campaign",
       "url": "https://www.worldwildlife.org",
       "role": "conservation-advocacy",
-      "movements_connected": [100, 102]
+      "movements_connected": [
+        100,
+        102
+      ]
     },
     {
       "name": "Circular Action Alliance",
@@ -233,7 +951,15 @@
       "description": "Producer Responsibility Organization managing EPR compliance in multiple US states",
       "url": "https://circularactionalliance.org",
       "role": "epr-implementation",
-      "movements_connected": [2, 3, 4, 5, 6, 7, 8]
+      "movements_connected": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
     },
     {
       "name": "High Ambition Coalition to End Plastic Pollution",
@@ -241,7 +967,10 @@
       "description": "75+ nation coalition co-chaired by Norway and Rwanda pushing for ambitious global treaty",
       "url": "https://hactoendplasticpollution.org",
       "role": "diplomatic-leadership",
-      "movements_connected": [100, 102]
+      "movements_connected": [
+        100,
+        102
+      ]
     },
     {
       "name": "Zero Waste Europe",
@@ -249,7 +978,9 @@
       "description": "European network promoting zero waste strategies and circular economy",
       "url": "https://zerowasteeurope.eu",
       "role": "policy-advocacy",
-      "movements_connected": [103]
+      "movements_connected": [
+        103
+      ]
     },
     {
       "name": "American Chemistry Council",
@@ -257,7 +988,9 @@
       "description": "Primary US plastics/chemical industry lobbying group opposing regulation",
       "url": "https://www.americanchemistry.com",
       "role": "industry-opposition",
-      "movements_connected": [20]
+      "movements_connected": [
+        20
+      ]
     },
     {
       "name": "PLASTICS Industry Association",
@@ -265,7 +998,748 @@
       "description": "US plastics manufacturers trade association",
       "url": "https://www.plasticsindustry.org",
       "role": "industry-opposition",
-      "movements_connected": [20]
+      "movements_connected": [
+        20
+      ]
+    }
+  ],
+  "funders": [
+    {
+      "name": "Minderoo Foundation",
+      "type": "philanthropic",
+      "description": "Australian billionaire Andrew Forrest's foundation. Largest single private funder of plastics-human health research globally. Produced landmark Plastic Waste Makers Index identifying top polymer producers.",
+      "url": "https://www.minderoo.org",
+      "focus": [
+        "microplastics-health-research",
+        "plastic-waste-tracking",
+        "treaty-advocacy",
+        "producer-accountability"
+      ],
+      "grantees": [
+        "University of Portsmouth",
+        "CSIRO",
+        "Plastic Pollution Coalition",
+        "World Economic Forum",
+        "Ocean Conservancy"
+      ],
+      "recentGrants": [
+        "Plastic Waste Makers Index \u2014 ongoing research tracking 100 polymer producers responsible for single-use plastics",
+        "Plastics and Human Health research program \u2014 multi-year funding for microplastics health impacts",
+        "The Plastic Detox documentary (2026) \u2014 film on hidden dangers of plastic in homes"
+      ],
+      "movements_connected": [
+        12,
+        14,
+        100,
+        101,
+        102,
+        112
+      ],
+      "verified": true,
+      "giving": "$300M+ pledged to plastics and ocean health"
+    },
+    {
+      "name": "Bloomberg Philanthropies",
+      "type": "philanthropic",
+      "description": "Michael Bloomberg's philanthropy. Bloomberg Ocean Initiative launched 2014 \u2014 partners with coastal communities, nonprofits, governments to advance data-driven marine conservation. Vibrant Oceans program is flagship.",
+      "url": "https://www.bloomberg.org",
+      "focus": [
+        "ocean-plastics",
+        "marine-ecosystem-protection",
+        "data-driven-conservation",
+        "coastal-communities"
+      ],
+      "grantees": [
+        "Oceana",
+        "Rare",
+        "Ocean Conservancy",
+        "Coral Triangle Initiative",
+        "Bloomberg Ocean Initiative partners"
+      ],
+      "recentGrants": [
+        "Vibrant Oceans Initiative \u2014 $86M over multiple phases for sustainable fisheries and ocean protection",
+        "Bloomberg Ocean Initiative \u2014 ongoing partnerships for marine data and policy"
+      ],
+      "movements_connected": [
+        21,
+        100,
+        102
+      ],
+      "verified": true,
+      "giving": "$350M+ to ocean/environment programs (Bloomberg Ocean Initiative)"
+    },
+    {
+      "name": "Pew Charitable Trusts",
+      "type": "philanthropic",
+      "description": "Major ocean plastics policy funder. Authored landmark 'Breaking the Plastic Wave' report (2020) with SYSTEMIQ. Active in EU microplastics policy and global treaty support. Works on plastic disclosure systems for private sector.",
+      "url": "https://www.pewtrusts.org",
+      "focus": [
+        "ocean-plastics-policy",
+        "breaking-the-plastic-wave",
+        "microplastics-regulation",
+        "corporate-disclosure",
+        "treaty-advocacy"
+      ],
+      "grantees": [
+        "SYSTEMIQ (research partner)",
+        "Ocean Conservancy",
+        "various government advisory roles"
+      ],
+      "recentGrants": [
+        "Breaking the Plastic Wave update \u2014 refreshing 2020 analysis to assess global progress",
+        "EU microplastics policy \u2014 collaborating on measures for tires, pellets, and textiles",
+        "US plastics policy research program \u2014 identifying viable and impactful policies",
+        "Global partner support \u2014 local partners in developing countries for enforceable plastics policies"
+      ],
+      "movements_connected": [
+        21,
+        100,
+        102,
+        103
+      ],
+      "verified": true,
+      "annual_grants": "$50M+ annually to ocean and environment programs"
+    },
+    {
+      "name": "Ellen MacArthur Foundation",
+      "type": "operating-foundation",
+      "description": "World's leading circular economy foundation. New Plastics Economy initiative (launched 2016) engages 500+ organizations including major brands. Global Commitment has 500+ signatories. Funded by GEF to launch global plastics value chain alliance.",
+      "url": "https://www.ellenmacarthurfoundation.org",
+      "focus": [
+        "circular-economy",
+        "new-plastics-economy",
+        "brand-engagement",
+        "packaging-redesign",
+        "reuse-systems"
+      ],
+      "grantees": [
+        "Not a traditional grantmaker \u2014 convenes Unilever, Nestl\u00e9, PepsiCo, Coca-Cola, Danone, etc."
+      ],
+      "recentGrants": [
+        "New Plastics Economy Global Commitment \u2014 500+ signatories committing to packaging targets",
+        "Plastics Pact Network \u2014 national/regional pacts in 13+ countries",
+        "Global Commitment Progress Report (annual) \u2014 tracking corporate packaging pledges"
+      ],
+      "movements_connected": [
+        103,
+        100
+      ],
+      "verified": true,
+      "giving": "Operating foundation \u2014 mobilizes $billions in corporate commitments rather than direct grants"
+    },
+    {
+      "name": "11th Hour Project",
+      "type": "philanthropic",
+      "description": "Program of the Schmidt Family Foundation (Eric and Wendy Schmidt). Funds ocean conservation, sustainable food systems, and clean energy. Significant plastics/ocean health portfolio.",
+      "url": "https://11thhourproject.org",
+      "focus": [
+        "ocean-plastics",
+        "sustainable-materials",
+        "marine-conservation",
+        "food-systems"
+      ],
+      "grantees": [
+        "5 Gyres Institute",
+        "Ocean Conservancy",
+        "Surfrider Foundation",
+        "Oceana",
+        "Plastic Pollution Coalition"
+      ],
+      "recentGrants": [
+        "Marine plastics reduction program \u2014 multi-year support for ocean plastic research and advocacy",
+        "Sustainable ocean economy initiatives"
+      ],
+      "movements_connected": [
+        21,
+        13,
+        100
+      ],
+      "verified": true,
+      "annual_grants": "$20M+ annually across programs (est. $5-8M to ocean/plastics)"
+    },
+    {
+      "name": "Schmidt Family Foundation / Wendy Schmidt",
+      "type": "philanthropic",
+      "description": "Eric and Wendy Schmidt's foundation. Wendy Schmidt personally champions ocean health \u2014 funded the $1M Wendy Schmidt Ocean Health XPRIZE for ocean acidification sensors. Major plastics innovation supporter.",
+      "url": "https://www.schmidtfamilyfoundation.org",
+      "focus": [
+        "ocean-health",
+        "plastics-innovation",
+        "ocean-acidification",
+        "marine-technology"
+      ],
+      "grantees": [
+        "XPRIZE Foundation",
+        "Schmidt Ocean Institute",
+        "11th Hour Project (their own program)"
+      ],
+      "recentGrants": [
+        "Wendy Schmidt Ocean Health XPRIZE \u2014 $2M total in prizes for ocean pH sensor innovation",
+        "Ongoing support via 11th Hour Project for marine plastics work"
+      ],
+      "movements_connected": [
+        21,
+        100
+      ],
+      "verified": true,
+      "giving": "$100M+ to environment/ocean programs"
+    },
+    {
+      "name": "David and Lucile Packard Foundation",
+      "type": "philanthropic",
+      "description": "One of the largest US foundations ($8B+ endowment). Ocean Initiative funds marine conservation, sustainable fisheries, and offshore wind. Indirect plastics impact through ocean health work.",
+      "url": "https://www.packard.org",
+      "focus": [
+        "ocean-conservation",
+        "sustainable-fisheries",
+        "marine-habitat-protection",
+        "illegal-fishing"
+      ],
+      "grantees": [
+        "Monterey Bay Aquarium",
+        "Oceana",
+        "Environmental Defense Fund",
+        "Ocean Conservancy",
+        "various fisheries orgs"
+      ],
+      "recentGrants": [
+        "Ocean Initiative \u2014 conserving ocean areas in US, Indonesia, and Chile",
+        "Sustainable fisheries and human rights in seafood supply chains",
+        "Responsible floating offshore wind energy in California"
+      ],
+      "movements_connected": [
+        21
+      ],
+      "verified": true,
+      "annual_grants": "$300M+ total annual grantmaking; ocean program est. $40-50M/year"
+    },
+    {
+      "name": "Oak Foundation",
+      "type": "philanthropic",
+      "description": "Swiss foundation with $4.6B in assets. Environment Programme focuses on marine food systems, nature/people coexistence, and regenerative landscapes. Long-term supporter of Oceana (since 2001).",
+      "url": "https://oakfnd.org",
+      "focus": [
+        "marine-food-systems",
+        "ocean-conservation",
+        "coastal-communities",
+        "regenerative-landscapes"
+      ],
+      "grantees": [
+        "Oceana (since 2001)",
+        "various African conservation orgs",
+        "small-scale fisheries groups",
+        "Gorongosa Restoration Project"
+      ],
+      "recentGrants": [
+        "Oceana \u2014 ongoing multi-year support for ocean conservation campaigns",
+        "Marine food systems and livelihoods program in Africa, Asia, Latin America",
+        "Regenerative landscapes in Southern Africa"
+      ],
+      "movements_connected": [
+        21,
+        100
+      ],
+      "verified": true,
+      "annual_grants": "$250M+ total annual grantmaking; environment program est. $40-60M/year"
+    },
+    {
+      "name": "Marisla Foundation",
+      "type": "philanthropic",
+      "description": "Environmental funder focused on marine and coastal conservation. Part of the Wyss/Swiss philanthropic network. Supports grassroots marine conservation organizations.",
+      "url": "https://www.marislafoundation.org",
+      "focus": [
+        "marine-conservation",
+        "coastal-ecosystems",
+        "ocean-plastics",
+        "environmental-justice"
+      ],
+      "grantees": [
+        "Surfrider Foundation",
+        "Heal the Bay",
+        "Ocean Conservancy",
+        "various coastal conservation groups"
+      ],
+      "recentGrants": [
+        "Marine and coastal conservation grants to grassroots organizations",
+        "Ocean plastics reduction advocacy support"
+      ],
+      "movements_connected": [
+        21
+      ],
+      "verified": true,
+      "annual_grants": "$10-15M annually (estimated)"
+    },
+    {
+      "name": "Bezos Earth Fund",
+      "type": "philanthropic",
+      "description": "Jeff Bezos's $10B climate and nature fund. Has funded plastics and ocean work as part of broader nature conservation and pollution reduction priorities. Wrapping up by 2030.",
+      "url": "https://www.bezosearthfund.org",
+      "focus": [
+        "nature-conservation",
+        "ocean-protection",
+        "pollution-reduction",
+        "systems-change",
+        "clean-energy"
+      ],
+      "grantees": [
+        "WWF",
+        "The Nature Conservancy",
+        "World Resources Institute",
+        "Ocean Conservancy",
+        "Environmental Defense Fund"
+      ],
+      "recentGrants": [
+        "$100M to WWF for nature conservation including ocean programs",
+        "$100M to World Resources Institute for environmental programs",
+        "Multiple grants to ocean conservation organizations"
+      ],
+      "movements_connected": [
+        21,
+        100,
+        102
+      ],
+      "verified": true,
+      "giving": "$10B total commitment (2020-2030); plastics portion est. $100-200M+"
+    },
+    {
+      "name": "Global Environment Facility (GEF)",
+      "type": "multilateral",
+      "description": "Multilateral fund supporting country-driven environmental action. $1B channeled into plastics-related projects over the past decade, generating $8B in co-financing. Active in 122 countries on plastics. Funded launch of New Plastics Economy Global Commitment.",
+      "url": "https://www.thegef.org",
+      "focus": [
+        "waste-management",
+        "circular-economy",
+        "marine-debris",
+        "policy-support",
+        "informal-sector-livelihoods",
+        "private-sector-engagement"
+      ],
+      "grantees": [
+        "Ellen MacArthur Foundation (New Plastics Economy launch)",
+        "UNEP",
+        "UNDP",
+        "World Bank (as implementing agency)",
+        "various national governments"
+      ],
+      "recentGrants": [
+        "New Plastic Economy Global Commitment \u2014 seed funding for the 2018 launch",
+        "GEF-8 integrated programs \u2014 plastics and circular economy components",
+        "Country-level waste management and marine debris projects across 122 countries",
+        "Startup incubator/accelerator for reuse programs and alternative materials",
+        "Prevented ~25M metric tons of plastics from entering waste stream"
+      ],
+      "movements_connected": [
+        100,
+        102,
+        103,
+        111
+      ],
+      "verified": true,
+      "giving": "$1B in plastics-related projects (past decade), with $8B co-financing leveraged"
+    },
+    {
+      "name": "Norwegian Agency for Development Cooperation (NORAD)",
+      "type": "bilateral-government",
+      "description": "Norway's development aid agency. Norway co-chairs the High Ambition Coalition to End Plastic Pollution. Major funder of ocean/plastics programs in developing countries. Funds UN plastics treaty process.",
+      "url": "https://www.norad.no/en",
+      "focus": [
+        "global-treaty-support",
+        "ocean-plastics-developing-countries",
+        "waste-management-capacity",
+        "marine-litter"
+      ],
+      "grantees": [
+        "UNEP",
+        "WWF Norway",
+        "GRID-Arendal",
+        "NIVA (Norwegian Institute for Water Research)",
+        "various developing country partners"
+      ],
+      "recentGrants": [
+        "Development Programme to Combat Marine Litter and Microplastics \u2014 multi-year program",
+        "Support for High Ambition Coalition to End Plastic Pollution",
+        "Funding for INC (Intergovernmental Negotiating Committee) plastics treaty process",
+        "Marine litter programs in Southeast Asia and East Africa"
+      ],
+      "movements_connected": [
+        100,
+        102,
+        103
+      ],
+      "verified": true,
+      "giving": "$200M+ to ocean and plastics programs (est. cumulative)"
+    },
+    {
+      "name": "World Bank",
+      "type": "multilateral",
+      "description": "Multilateral development bank. PROBLUE trust fund dedicated to ocean health including marine plastics. Funds solid waste management in developing countries. Major funder of national plastic action plans.",
+      "url": "https://www.worldbank.org",
+      "focus": [
+        "solid-waste-management",
+        "marine-plastics",
+        "circular-economy-policy",
+        "developing-country-capacity"
+      ],
+      "grantees": [
+        "National governments (lending)",
+        "PROBLUE partners",
+        "CIEL",
+        "various implementing agencies"
+      ],
+      "recentGrants": [
+        "PROBLUE trust fund \u2014 multi-donor fund for sustainable ocean economy including plastics",
+        "'What a Waste 2.0' global database on solid waste management",
+        "National plastic action plans in Indonesia, Philippines, Vietnam, and others",
+        "Market Study for Plastics \u2014 analyzing plastics value chains in emerging economies"
+      ],
+      "movements_connected": [
+        100,
+        102,
+        103,
+        111
+      ],
+      "verified": true,
+      "giving": "$350M+ through PROBLUE and related plastics/waste programs"
+    },
+    {
+      "name": "IKEA Foundation",
+      "type": "philanthropic",
+      "description": "One of the world's largest foundations (\u20ac200M+ annually). Primarily funds climate, renewable energy, and livelihoods. Some plastics-adjacent work through circular economy and waste picker livelihoods programs.",
+      "url": "https://ikeafoundation.org",
+      "focus": [
+        "climate-change",
+        "circular-economy",
+        "livelihoods",
+        "waste-picker-support"
+      ],
+      "grantees": [
+        "WIEGO (waste picker livelihoods)",
+        "various climate and energy partners"
+      ],
+      "recentGrants": [
+        "Support for informal waste sector worker livelihoods",
+        "Circular economy advocacy in developing countries"
+      ],
+      "movements_connected": [
+        103,
+        111
+      ],
+      "verified": true,
+      "annual_grants": "\u20ac200M+ annually total; plastics-specific portion is modest"
+    },
+    {
+      "name": "Rockefeller Foundation",
+      "type": "philanthropic",
+      "description": "Historic US foundation ($6B+ endowment). Funds plastics work primarily through food systems and waste/health nexus. Co-funder of Pew's ocean plastics research.",
+      "url": "https://www.rockefellerfoundation.org",
+      "focus": [
+        "food-systems",
+        "health-impacts",
+        "waste-and-recycling-innovation",
+        "climate"
+      ],
+      "grantees": [
+        "Pew Charitable Trusts (co-funder)",
+        "various food system and environmental health orgs"
+      ],
+      "recentGrants": [
+        "Food system plastics contamination research",
+        "Co-funding of global plastic pollution policy work"
+      ],
+      "movements_connected": [
+        12,
+        103
+      ],
+      "verified": true,
+      "annual_grants": "$200M+ annually total; plastics-specific portion est. $5-10M"
+    },
+    {
+      "name": "Plastic Solutions Fund",
+      "type": "donor-collaborative",
+      "description": "Dedicated donor collaborative specifically focused on plastics pollution. Pools funding from multiple foundations to coordinate and amplify impact on plastics policy and advocacy.",
+      "url": "https://www.plasticsolutionfund.org",
+      "focus": [
+        "plastics-policy-advocacy",
+        "break-free-from-plastic-movement",
+        "corporate-accountability",
+        "treaty-support"
+      ],
+      "grantees": [
+        "Break Free From Plastic",
+        "GAIA",
+        "CIEL",
+        "Beyond Plastics",
+        "Upstream Solutions",
+        "5 Gyres Institute",
+        "Story of Stuff"
+      ],
+      "recentGrants": [
+        "Core support for Break Free From Plastic global movement coordination",
+        "Treaty advocacy support \u2014 funding NGO participation in INC negotiations",
+        "US EPR and plastics policy campaigns",
+        "Corporate accountability and brand audit programs"
+      ],
+      "movements_connected": [
+        1,
+        13,
+        100,
+        101,
+        102
+      ],
+      "verified": true,
+      "giving": "$30M+ disbursed since founding"
+    },
+    {
+      "name": "Waitt Foundation",
+      "type": "philanthropic",
+      "description": "Ted Waitt's foundation focused on ocean conservation. Funds marine protected areas and ocean health research. Supports organizations working on plastic pollution in marine environments.",
+      "url": "https://www.waittfoundation.org",
+      "focus": [
+        "marine-protected-areas",
+        "ocean-health",
+        "sustainable-fisheries",
+        "ocean-plastics"
+      ],
+      "grantees": [
+        "Blue Nature Alliance",
+        "Waitt Institute",
+        "National Geographic Ocean Initiative",
+        "various MPA partners"
+      ],
+      "recentGrants": [
+        "Blue Nature Alliance \u2014 multi-year commitment to marine protected areas",
+        "Ocean conservation and plastics in Caribbean and Pacific islands"
+      ],
+      "movements_connected": [
+        21
+      ],
+      "verified": true,
+      "giving": "$100M+ to ocean programs (est. cumulative)"
+    },
+    {
+      "name": "Gordon and Betty Moore Foundation",
+      "type": "philanthropic",
+      "description": "Major US science and environment foundation ($8B+ endowment). Funds marine conservation and science, including plastics-related ocean research.",
+      "url": "https://www.moore.org",
+      "focus": [
+        "marine-science",
+        "ocean-conservation",
+        "environmental-research",
+        "data-driven-solutions"
+      ],
+      "grantees": [
+        "Conservation International",
+        "Monterey Bay Aquarium Research Institute",
+        "various marine science institutions"
+      ],
+      "recentGrants": [
+        "Marine Conservation Initiative \u2014 multi-year ocean health program",
+        "Ocean science and monitoring programs"
+      ],
+      "movements_connected": [
+        21
+      ],
+      "verified": true,
+      "annual_grants": "$300M+ annually total; marine/ocean est. $30-40M/year"
+    },
+    {
+      "name": "Patagonia Environmental Grants / 1% for the Planet",
+      "type": "corporate-philanthropic",
+      "description": "Patagonia donates 1% of sales to environmental orgs. Strong focus on plastics pollution, ocean health, and corporate accountability. Now owned by Holdfast Collective purpose trust dedicated to fighting climate crisis.",
+      "url": "https://www.patagonia.com/actionworks/",
+      "focus": [
+        "ocean-plastics",
+        "corporate-accountability",
+        "grassroots-activism",
+        "microplastics",
+        "single-use-bans"
+      ],
+      "grantees": [
+        "Surfrider Foundation",
+        "5 Gyres Institute",
+        "Plastic Pollution Coalition",
+        "Break Free From Plastic",
+        "various grassroots ocean groups"
+      ],
+      "recentGrants": [
+        "Ongoing grassroots environmental grants via Patagonia Action Works",
+        "Microfiber/microplastics research and advocacy",
+        "Support for single-use plastics ban campaigns"
+      ],
+      "movements_connected": [
+        1,
+        9,
+        10,
+        13,
+        21
+      ],
+      "verified": true,
+      "annual_grants": "$140M+ annually (post-ownership transfer to Holdfast Collective)"
+    },
+    {
+      "name": "Tides Foundation",
+      "type": "philanthropic",
+      "description": "US fiscal sponsor and grantmaker that channels donor funds to environmental and social causes. Hosts several plastics-focused donor-advised funds and fiscal sponsorships.",
+      "url": "https://www.tides.org",
+      "focus": [
+        "fiscal-sponsorship",
+        "environmental-justice",
+        "plastics-policy",
+        "community-organizing"
+      ],
+      "grantees": [
+        "Various plastics advocacy organizations (as fiscal sponsor)",
+        "Story of Stuff Project (formerly)",
+        "grassroots environmental justice orgs"
+      ],
+      "recentGrants": [
+        "Fiscal sponsorship of plastics reduction campaigns",
+        "Environmental justice and frontline community support near petrochemical facilities"
+      ],
+      "movements_connected": [
+        1,
+        13,
+        111
+      ],
+      "verified": true,
+      "annual_grants": "$500M+ annually total; plastics-specific portion channeled through donor-advised funds"
+    },
+    {
+      "name": "Environmental Funders Network",
+      "type": "network",
+      "description": "UK-based network of 200+ environmental funders coordinating philanthropic giving. Publishes annual 'Where the Green Grants Went' tracking reports. Key coordination role in European plastics philanthropy.",
+      "url": "https://www.greenfunders.org",
+      "focus": [
+        "funder-coordination",
+        "grant-tracking",
+        "environmental-philanthropy-strategy"
+      ],
+      "grantees": [
+        "Not a direct grantmaker \u2014 coordinates funders"
+      ],
+      "recentGrants": [
+        "'Where the Green Grants Went' annual reports tracking environmental philanthropy",
+        "Plastics funder coordination convenings"
+      ],
+      "movements_connected": [],
+      "verified": true
+    },
+    {
+      "name": "Paul G. Allen Family Foundation / Vulcan Inc.",
+      "type": "philanthropic",
+      "description": "Late Microsoft co-founder Paul Allen's foundation. Funded ocean health research, AI for ocean monitoring, and marine conservation including plastics tracking technology.",
+      "url": "https://pgafamilyfoundation.org",
+      "focus": [
+        "ocean-technology",
+        "marine-monitoring",
+        "ai-for-ocean-health",
+        "coral-reef-conservation"
+      ],
+      "grantees": [
+        "Allen Coral Atlas",
+        "Global Fishing Watch",
+        "various ocean technology initiatives"
+      ],
+      "recentGrants": [
+        "Allen Coral Atlas \u2014 AI-powered global coral reef mapping",
+        "Global Fishing Watch \u2014 transparency in global fishing and ocean use",
+        "Ocean monitoring and pollution tracking technology"
+      ],
+      "movements_connected": [
+        21
+      ],
+      "verified": true,
+      "giving": "$2B+ total philanthropic giving; ocean/environment est. $100M+"
+    },
+    {
+      "name": "MAVA Foundation",
+      "type": "philanthropic",
+      "description": "Swiss foundation focused on Mediterranean and West African conservation. Closed in 2023 after 'spend-down' strategy but left lasting plastics programs. Major funder of Mediterranean plastic pollution work.",
+      "url": "https://mfranceandfamily.org",
+      "focus": [
+        "mediterranean-plastics",
+        "west-africa-marine",
+        "circular-economy-europe",
+        "conservation-capacity"
+      ],
+      "grantees": [
+        "WWF Mediterranean",
+        "IUCN",
+        "BirdLife International",
+        "Zero Waste Europe",
+        "Surfrider Foundation Europe"
+      ],
+      "recentGrants": [
+        "Mediterranean marine plastics reduction program (final grants 2022-2023)",
+        "Capacity building for conservation organizations before wind-down"
+      ],
+      "movements_connected": [
+        21,
+        103
+      ],
+      "verified": true,
+      "note": "Closed in 2023 after planned spend-down \u2014 legacy programs continue through grantees",
+      "giving": "~$500M disbursed before planned closure in 2023"
+    },
+    {
+      "name": "Oceans 5",
+      "type": "donor-collaborative",
+      "description": "Collaborative of major ocean philanthropists pooling resources for high-impact ocean conservation. Members include Bloomberg, Packard, Marisla, Waitt, and others. Funds strategic ocean campaigns including plastics.",
+      "url": "https://www.oceans5.org",
+      "focus": [
+        "marine-protected-areas",
+        "sustainable-fisheries",
+        "ocean-plastics",
+        "high-ambition-campaigns"
+      ],
+      "grantees": [
+        "Oceana",
+        "Pew",
+        "WWF",
+        "various ocean conservation campaigns"
+      ],
+      "recentGrants": [
+        "Strategic ocean conservation campaigns",
+        "Coordination of major ocean funders for maximum impact"
+      ],
+      "movements_connected": [
+        21,
+        100
+      ],
+      "verified": true,
+      "giving": "$100M+ disbursed through collaborative"
+    },
+    {
+      "name": "European Commission (LIFE Programme & Horizon Europe)",
+      "type": "government-multilateral",
+      "description": "EU funding instruments supporting circular economy, waste reduction, and plastics policy. LIFE programme funds environmental/climate projects; Horizon Europe funds plastics research and innovation.",
+      "url": "https://cinea.ec.europa.eu/programmes/life_en",
+      "focus": [
+        "circular-economy-regulation",
+        "single-use-plastics-directive",
+        "microplastics-research",
+        "packaging-innovation"
+      ],
+      "grantees": [
+        "Various European research consortia",
+        "Zero Waste Europe",
+        "European Environmental Bureau",
+        "national government agencies"
+      ],
+      "recentGrants": [
+        "EU Single-Use Plastics Directive implementation funding",
+        "Horizon Europe circular economy research calls",
+        "LIFE programme grants for waste reduction pilots across EU",
+        "EU Packaging and Packaging Waste Regulation development"
+      ],
+      "movements_connected": [
+        9,
+        10,
+        103,
+        106
+      ],
+      "verified": true,
+      "giving": "\u20ac500M+ for plastics/circular economy projects (est. 2021-2027 cycle)"
     }
   ]
 }
