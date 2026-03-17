@@ -12,7 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const PORT = 4242;
+const PORT = 4243;
 const REPORTS_DIR = path.join(__dirname, 'reports');
 
 // Ensure reports directory exists

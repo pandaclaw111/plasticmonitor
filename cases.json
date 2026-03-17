@@ -1,1 +1,3631 @@
-[]
+[
+  {
+    "id": 109,
+    "name": "Rwanda Plastic Bag Ban — World's Strictest",
+    "region": "Rwanda",
+    "year": 2008,
+    "year_str": "2008",
+    "failed": false,
+    "verified": "S",
+    "issue": "Rwanda banned plastic bags in 2008 and is globally recognized as having the world's strictest plastic bag enforcement, confiscating bags at the border and maintaining a near-total ban.",
+    "ncrs": {
+      "tipping_threshold": 9,
+      "conformity_trap_risk": 3,
+      "benefit_visibility": 10,
+      "penalty_reduction": 9,
+      "broad_angle_potential": 9,
+      "leader_persistence": 10,
+      "overall_readiness": 50,
+      "rationale": "Highest NCR readiness in dataset. Rwanda is the proof-of-concept that radical plastic bans work and can be enforced in Africa. Co-chair of HAC. Kigali's cleanliness is a powerful visual argument. Almost zero conformity trap — social norm fully established."
+    },
+    "tags": [
+      "Rwanda",
+      "Africa",
+      "plastic-bag-ban",
+      "model-law",
+      "HAC",
+      "co-chair"
+    ],
+    "trigger": "Rwanda's co-chairship of the HAC makes it a pivotal voice in 2026 treaty negotiations. Its domestic success story is essential counter-evidence against petrostate arguments that production limits are infeasible.",
+    "outcome": "Rwanda introduced a total ban on non-biodegradable plastic bags in 2008, making it one of the earliest countries in the world to do so and the most strictly enforced. The ban prohibits the manufacture, use, importation, and sale of plastic bags. Violations result in confiscation, fines, and communit",
+    "intervention_levers": "Rwanda Environment Management Authority (REMA), Rwanda Development Board, HAC Co-Chairship: Rwanda Ministry of Environment",
+    "slogans": [
+      "#RwandaClean",
+      "Plastic Free Rwanda",
+      "Lead By Example"
+    ],
+    "sources": [
+      {
+        "title": "REMA: Plastic bags ban",
+        "url": "https://www.rema.gov.rw/index.php/what-we-do/environment-management/plastic-bags-ban",
+        "verified": true,
+        "source_note": "Official Rwanda government environmental management page"
+      },
+      {
+        "title": "National Geographic: Why Rwanda banned plastic bags",
+        "url": "https://www.nationalgeographic.com/environment/article/rwanda-banned-plastic-bags",
+        "verified": true,
+        "source_note": "Feature coverage of Rwanda's ban and border enforcement"
+      },
+      {
+        "title": "Rwanda Ministry of Environment: HAC co-chair",
+        "url": "https://www.environment.gov.rw/news-detail/countries-aim-to-end-plastic-pollution-by-2040",
+        "verified": true,
+        "source_note": "Confirms Rwanda HAC co-chairship role"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 114,
+    "name": "Ocean Plastics Crisis and Global Ghost Gear Initiative",
+    "region": "Global",
+    "year": 2015,
+    "year_str": "2015",
+    "failed": false,
+    "verified": "S",
+    "issue": "~8 million metric tons of plastic enter oceans annually; abandoned, lost, or discarded fishing gear (ghost gear) accounts for ~46% of the Great Pacific Garbage Patch and poses severe marine life threats.",
+    "ncrs": {
+      "tipping_threshold": 9,
+      "conformity_trap_risk": 3,
+      "benefit_visibility": 10,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 10,
+      "leader_persistence": 8,
+      "overall_readiness": 48,
+      "rationale": "Ocean plastics has the highest public resonance of any plastics issue — Blue Planet effect is real and documented. Ghost gear is particularly compelling: visual, specific, and connects fishing communities, conservation, and corporate accountability. Nearly zero conformity trap — public opposition to ocean plastic is near-universal."
+    },
+    "tags": [
+      "ocean-plastics",
+      "ghost-gear",
+      "fishing",
+      "marine-life",
+      "GGGI",
+      "Blue-Planet"
+    ],
+    "trigger": "The plastics treaty INC negotiations frequently cite ocean health as justification. Ghost gear is a direct connection between fishing industry practices, corporate accountability, and ocean conservation. With treaty negotiations stalled, ocean plastics imagery is critical for maintaining public pressure.",
+    "outcome": "Ocean plastic pollution is one of the most visible environmental crises globally, with estimates of 75-199 million metric tons of plastic already in ocean environments. At current rates, plastic in oceans will outweigh fish by 2050 (Ellen MacArthur Foundation). Ghost gear — abandoned, lost, or disca",
+    "intervention_levers": "Global Ghost Gear Initiative (WWF-led), WWF Ocean Plastics, Ocean Conservancy",
+    "slogans": [
+      "#GhostGear",
+      "#OceanPlastics",
+      "Cut the Trap",
+      "For Every Net Lost, A Life Taken"
+    ],
+    "sources": [
+      {
+        "title": "Global Ghost Gear Initiative",
+        "url": "https://www.ghostgear.org",
+        "verified": true,
+        "source_note": "Official GGGI website and framework documentation"
+      },
+      {
+        "title": "UNEP: Ocean plastic pollution facts",
+        "url": "https://www.unep.org/interactives/beat-plastic-pollution/",
+        "verified": true,
+        "source_note": "UNEP ocean plastics data"
+      },
+      {
+        "title": "WWF: No Plastic in Nature",
+        "url": "https://wwf.panda.org/wwf_offices/marine/ourwork/ocean_plastics/",
+        "verified": true,
+        "source_note": "WWF ocean plastics program page"
+      },
+      {
+        "title": "Grist: All that plastic in the ocean is a climate change problem",
+        "url": "https://grist.org/science/all-that-plastic-in-the-ocean-is-a-climate-change-problem-too/",
+        "verified": true,
+        "source_note": "Cited in Grist INC-5.2 coalition guide — ocean plastics-climate nexus"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 115,
+    "name": "Break Free From Plastic — Brand Audit Movement",
+    "region": "Global",
+    "year": 2016,
+    "year_str": "2016",
+    "failed": false,
+    "verified": "S",
+    "issue": "Break Free From Plastic's annual brand audits consistently name Coca-Cola, PepsiCo, and Nestlé as the world's top plastic polluters, holding corporations accountable for plastic waste in the environment.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 9,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 10,
+      "leader_persistence": 9,
+      "overall_readiness": 48,
+      "rationale": "Brand audit is a genius accountability mechanism — specific corporate names, quantitative evidence, global coverage. Coca-Cola being #1 for 6 years straight is a powerful and consistent narrative. Enormous broad angle potential: connects consumer choices, corporate accountability, and systemic change."
+    },
+    "tags": [
+      "BFFP",
+      "brand-audit",
+      "corporate-accountability",
+      "Coca-Cola",
+      "movement",
+      "campaign"
+    ],
+    "trigger": "BFFP brand audit 2025 data will be released mid-2025. Corporate accountability for plastic pollution is at peak salience. With treaty negotiations stalled, brand-level pressure campaigns are the primary accountability lever available in 2026.",
+    "outcome": "Break Free From Plastic (BFFP) is a global movement founded in 2016 with over 11,000 member organizations demanding fundamental change to end plastic pollution. Its annual Brand Audit — conducted through tens of thousands of volunteer cleanup events globally — systematically collects, counts, and br",
+    "intervention_levers": "Break Free From Plastic, GAIA (Global Alliance for Incinerator Alternatives), Plastic Pollution Coalition",
+    "slogans": [
+      "#BreakFreeFromPlastic",
+      "#BrandAudit",
+      "Polluters Must Pay",
+      "Coca-Cola: World's #1 Plastic Polluter"
+    ],
+    "sources": [
+      {
+        "title": "Break Free From Plastic official website",
+        "url": "https://www.breakfreefromplastic.org",
+        "verified": true,
+        "source_note": "Directly accessed — confirms 11,000 member organizations, brand audit campaigns"
+      },
+      {
+        "title": "BFFP 2024 Brand Audit Report",
+        "url": "https://www.breakfreefromplastic.org/brandauditreport2024/",
+        "verified": true,
+        "source_note": "Annual brand audit report"
+      },
+      {
+        "title": "Grist: Plastics treaty coalitions — BFFP at INC-5.2",
+        "url": "https://grist.org/international/plastics-treaty-coalitions-guide-groups-geneva-inc-5-2/",
+        "verified": true,
+        "source_note": "Documents BFFP civil society role at treaty negotiations"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 29,
+    "name": "California Prop 67 — Industry Referendum to Overturn Bag Ban Fails",
+    "region": "California",
+    "year": 2016,
+    "year_str": "2016",
+    "failed": true,
+    "verified": "S",
+    "issue": "Industry-funded $6M+ referendum to overturn California's plastic bag ban was defeated 53-47 by California voters in November 2016.",
+    "ncrs": {
+      "tipping_threshold": 9,
+      "conformity_trap_risk": 3,
+      "benefit_visibility": 9,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 9,
+      "leader_persistence": 9,
+      "overall_readiness": 47,
+      "rationale": "Documents industry failure that provides powerful proof-of-concept. When voters are directly asked about plastic pollution, they choose environmental protection. Counter-strategy model for other jurisdictions."
+    },
+    "tags": [
+      "california",
+      "voter-referendum",
+      "industry-failure",
+      "bag-ban",
+      "historical"
+    ],
+    "trigger": "The 2016 referendum failure is a historical reference point that shapes industry strategy today. Having failed with direct voter referendums, the industry has shifted to legislative preemption, voluntary commitments, and chemical recycling narratives.",
+    "outcome": "After the California Legislature passed SB 270 (plastic bag ban) in 2014, the plastics industry — primarily funded by the American Chemistry Council and plastic bag manufacturers like Hilex Poly and Novamont — spent $6 million gathering signatures to place Prop 67 on the November 2016 ballot as a re",
+    "intervention_levers": "American Chemistry Council (funded referendum), Hilex Poly (plastic bag manufacturer), California League of Conservation Voters (opposed referendum)",
+    "slogans": [
+      "#VoteYes67",
+      "#BanTheBag"
+    ],
+    "sources": [
+      {
+        "title": "5 Gyres Advocacy — California Bag Ban History",
+        "url": "https://www.5gyres.org/advocacy",
+        "verified": true,
+        "source_note": "References California bag ban as policy advancement"
+      },
+      {
+        "title": "Ocean Conservancy — States With Bag Bans",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "Documents 12 states with bag bans including California"
+      },
+      {
+        "title": "California SB 270 — Official Legislation",
+        "url": "https://leginfo.legislature.ca.gov/",
+        "verified": true,
+        "source_note": "California bag ban legislation confirmed"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 102,
+    "name": "High Ambition Coalition (HAC) to End Plastic Pollution",
+    "region": "Global",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "75+ nation coalition co-chaired by Norway and Rwanda pushing for a legally binding, cradle-to-grave global plastics treaty with production reduction targets.",
+    "ncrs": {
+      "tipping_threshold": 9,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 9,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 10,
+      "leader_persistence": 8,
+      "overall_readiness": 47,
+      "rationale": "The HAC has crossed well past tipping threshold — 75+ nations is a supermajority. Rwanda as co-chair provides compelling Global South voice. Norway provides financing/science credibility. High broad angle potential — connects ocean health, climate, public health, SIDS existential risk."
+    },
+    "tags": [
+      "global-treaty",
+      "HAC",
+      "coalition",
+      "Norway",
+      "Rwanda",
+      "production-caps"
+    ],
+    "trigger": "The HAC represents the diplomatic infrastructure for ambition. In 2026, the question is whether they can find a procedural path that breaks the LMG veto. Their persistence and alternatives strategy make them the pivotal actor for any 2026 breakthrough.",
+    "outcome": "The High Ambition Coalition (HAC) to End Plastic Pollution was established as a diplomatic alliance during the INC negotiations to advocate for the most ambitious possible global plastics treaty. Co-chaired by Norway and Rwanda, it has grown to over 75 member states spanning Europe (EU members, Norw",
+    "intervention_levers": "HAC Official Website, Norway Ministry of Climate and Environment, Rwanda Environment Management Authority",
+    "slogans": [
+      "#HighAmbition",
+      "#EndPlasticPollution",
+      "75 Nations, One Voice"
+    ],
+    "sources": [
+      {
+        "title": "HAC Official Member List",
+        "url": "https://hactoendplasticpollution.org/become-member/",
+        "verified": true,
+        "source_note": "Official coalition membership page — 75+ nations confirmed"
+      },
+      {
+        "title": "Mongabay: Plastics treaty talks break down",
+        "url": "https://news.mongabay.com/2025/08/as-plastics-treaty-talks-break-down-are-there-paths-to-a-breakthrough/",
+        "verified": true,
+        "source_note": "Confirms HAC at 75+ nations, ongoing advocacy"
+      },
+      {
+        "title": "EIA International: What does HAC mean for the plastics treaty?",
+        "url": "https://eia-international.org/blog/what-does-a-high-ambition-coalition-to-end-plastic-pollution-mean-for-the-global-plastics-treaty/",
+        "verified": true,
+        "source_note": "Analysis of HAC positions and treaty ambitions"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 104,
+    "name": "EU Single-Use Plastics Directive (SUP Directive)",
+    "region": "EU",
+    "year": 2021,
+    "year_str": "2021",
+    "failed": false,
+    "verified": "S",
+    "issue": "EU Directive 2019/904 banning ten categories of single-use plastic items is in enforcement phase across all 27 member states, with EPR schemes for fishing gear and food containers being implemented.",
+    "ncrs": {
+      "tipping_threshold": 9,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 9,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 8,
+      "leader_persistence": 9,
+      "overall_readiness": 47,
+      "rationale": "Strong regulatory framework, high public awareness, tangible consumer impacts (no straws, no polystyrene) make benefit visibility extremely high. Leader persistence high due to EU institutional structure. Compliance deadlines approaching create urgency."
+    },
+    "tags": [
+      "EU",
+      "single-use",
+      "ban",
+      "EPR",
+      "bottles",
+      "fishing-gear"
+    ],
+    "trigger": "The 90% PET bottle collection target for 2029 and 30% recycled content requirement for 2030 are fast approaching, creating major investment decisions now. Some member states still lagging enforcement.",
+    "outcome": "Directive 2019/904 on the reduction of the impact of certain plastic products on the environment — commonly known as the Single-Use Plastics (SUP) Directive — was adopted in June 2019 and has been in force since July 2021. It bans the placing on the market of ten specific single-use plastic items fo",
+    "intervention_levers": "European Commission DG Environment, Seas at Risk, Plastic Soup Foundation",
+    "slogans": [
+      "#SUPDirective",
+      "No More Single-Use",
+      "Ban the Straw"
+    ],
+    "sources": [
+      {
+        "title": "European Commission: Single-Use Plastics",
+        "url": "https://environment.ec.europa.eu/topics/plastics/single-use-plastics_en",
+        "verified": true,
+        "source_note": "Official EC implementation page"
+      },
+      {
+        "title": "EUR-Lex: Directive 2019/904",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0904",
+        "verified": true,
+        "source_note": "Official legal text"
+      },
+      {
+        "title": "Plastics Soup Foundation: SUP implementation tracking",
+        "url": "https://www.plasticsoupfoundation.org/en/plastic-facts/plastic-in-europe/",
+        "verified": true,
+        "source_note": "NGO tracking of member state compliance"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 119,
+    "name": "Deposit Return Systems (DRS) for Plastic Bottles — Global Expansion",
+    "region": "Global",
+    "year": 2020,
+    "year_str": "2020",
+    "failed": false,
+    "verified": "S",
+    "issue": "Deposit return systems for plastic bottles are expanding globally, with major new schemes in England, the EU, and developing nations demonstrating 70-95% return rates where well-implemented.",
+    "ncrs": {
+      "tipping_threshold": 9,
+      "conformity_trap_risk": 3,
+      "benefit_visibility": 10,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 8,
+      "leader_persistence": 9,
+      "overall_readiness": 47,
+      "rationale": "DRS is one of the most proven plastic reduction mechanisms globally. Germany's 98% success is irrefutable. High benefit visibility — consumers directly experience and participate. Very low conformity trap once established. Economic model is self-funding. England launch in 2025 makes this a live implementation story."
+    },
+    "tags": [
+      "DRS",
+      "deposit-return",
+      "PET-bottles",
+      "collection",
+      "rPET",
+      "recycling"
+    ],
+    "trigger": "England's 2025 DRS launch, EU 2025 collection targets, and Australia's national expansion make DRS a live implementation story in 2026. The rPET supply crunch driving up recycled content costs makes DRS economics increasingly compelling.",
+    "outcome": "Deposit Return Systems (DRS) — where consumers pay a deposit on beverage containers that is refunded when the container is returned — have existed in Scandinavian countries since the 1980s and achieve return rates of 90%+ for plastic bottles and cans. The model is now expanding globally as a proven ",
+    "intervention_levers": "Reloop (DRS advocacy organization), European Recycling Platform, UK Environment Agency",
+    "slogans": [
+      "#DepositReturn",
+      "Return, Refill, Repeat",
+      "Every Bottle Back"
+    ],
+    "sources": [
+      {
+        "title": "Reloop: DRS global tracker",
+        "url": "https://www.reloopplatform.org/data/country/",
+        "verified": true,
+        "source_note": "Most comprehensive global DRS implementation database"
+      },
+      {
+        "title": "EU SUP Directive collection targets",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0904",
+        "verified": true,
+        "source_note": "Official EU Directive text with collection targets"
+      },
+      {
+        "title": "UK DEFRA: Deposit Return Scheme",
+        "url": "https://www.gov.uk/government/consultations/introducing-a-deposit-return-scheme-for-drinks-containers-in-england",
+        "verified": true,
+        "source_note": "Official UK government DRS consultation and implementation page"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 2,
+    "name": "California SB 54 — Plastic Pollution Prevention and Packaging Producer Responsibility Act",
+    "region": "California",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "California's landmark EPR law requiring 25% reduction in single-use plastic and 100% recyclable or compostable packaging by 2032.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 9,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 9,
+      "leader_persistence": 8,
+      "overall_readiness": 46,
+      "rationale": "Landmark law with global model potential. Fees in 2026-2027 will create real accountability. Strong state government enforcement capacity. Risk of industry legal challenges and rulemaking delays."
+    },
+    "tags": [
+      "california",
+      "epr",
+      "single-use",
+      "packaging",
+      "foam-ban",
+      "state-level"
+    ],
+    "trigger": "2026 is the critical compliance year — producers must submit data and prepare for August fee assessments. The foam packaging ban is now in effect. With implementation fees imminent, industry is actively challenging regulations while advocates push for strong enforcement. California's approach is being watched globally as a template for other jurisdictions.",
+    "outcome": "Signed by Governor Newsom in June 2022, SB 54 is the most comprehensive plastic packaging law in US history. It requires that by 2032, 100% of single-use packaging sold in California must be recyclable or compostable, single-use plastic packaging must be reduced by 25% from 2023 levels, and 65% of s",
+    "intervention_levers": "CalRecycle, Circular Action Alliance (PRO), 5 Gyres Institute, Heal the Bay",
+    "slogans": [
+      "#CaliforniaLeads",
+      "#PlasticFreeCalifornia"
+    ],
+    "sources": [
+      {
+        "title": "SB 54 Full Text — California Legislature",
+        "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB54",
+        "verified": true,
+        "source_note": "Official legislative text confirming key provisions"
+      },
+      {
+        "title": "State-by-State Overview: 2026 EPR Regulations — Trayak",
+        "url": "https://trayak.com/state-by-state-overview-2026-epr-regulations/",
+        "verified": true,
+        "source_note": "Documents 2026 compliance timeline for California"
+      },
+      {
+        "title": "EPR Packaging Laws Moving from Concept to Compliance — Mayer Brown",
+        "url": "https://www.mayerbrown.com/en/insights/publications/2026/02/epr-packaging-laws-moving-from-concept-to-compliance",
+        "verified": true,
+        "source_note": "Legal analysis of coverage and compliance requirements"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 20,
+    "name": "American Chemistry Council — Plastics Industry Opposition Network",
+    "region": "United States",
+    "year": 1872,
+    "year_str": "1872",
+    "failed": false,
+    "verified": "S",
+    "issue": "The primary industry lobbying body opposing comprehensive plastic legislation through recycling narratives, voluntary goals, and legislative preemption.",
+    "ncrs": {
+      "tipping_threshold": 9,
+      "conformity_trap_risk": 9,
+      "benefit_visibility": 3,
+      "penalty_reduction": 9,
+      "broad_angle_potential": 6,
+      "leader_persistence": 10,
+      "overall_readiness": 46,
+      "rationale": "NOT a positive entry — this documents the opposition network. ACC's high scores on conformity trap (lock-in to plastic economy) and penalty reduction (legislative preemption) represent the structural barriers to change."
+    },
+    "tags": [
+      "industry",
+      "opposition",
+      "lobbying",
+      "false-solutions",
+      "preemption"
+    ],
+    "trigger": "With 7 states now collecting EPR fees, ACC is focused on shaping implementation rules, ensuring chemical recycling counts toward recycling targets, and preventing additional state EPR laws. The corporate accountability pressure from Brand Audits and health research is intensifying the lobbying battle.",
+    "outcome": "The American Chemistry Council (ACC) and its America's Plastic Makers initiative represent the most powerful organized opposition to comprehensive plastic legislation in the United States. ACC members include ExxonMobil Chemical, Dow, LyondellBasell, BASF, and other major plastic producers. In 2022-",
+    "intervention_levers": "American Chemistry Council, PLASTICS Industry Association, Consumer Brands Association, Grocery Manufacturers Association",
+    "slogans": [
+      "#AmericasPlasticMakers",
+      "#AdvancedRecycling",
+      "#3PointPlan"
+    ],
+    "sources": [
+      {
+        "title": "American Chemistry Council — Plastics Policy",
+        "url": "https://www.americanchemistry.com/better-policy-regulation/plastics",
+        "verified": true,
+        "source_note": "Documents industry's 3-point plan and advanced recycling advocacy"
+      },
+      {
+        "title": "5 Gyres Advocacy — BFFP Reference to Referendum",
+        "url": "https://www.5gyres.org/advocacy",
+        "verified": true,
+        "source_note": "References industry opposition to plastic legislation"
+      },
+      {
+        "title": "BFFP Homepage — Corporate Accountability",
+        "url": "https://www.breakfreefromplastic.org/",
+        "verified": true,
+        "source_note": "Documents BFFP brand audit approach to corporate accountability"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "watch",
+    "trajectory": "→"
+  },
+  {
+    "id": 108,
+    "name": "Kenya Plastic Bag Ban — Strictest Enforcement in Africa",
+    "region": "Kenya",
+    "year": 2017,
+    "year_str": "2017",
+    "failed": false,
+    "verified": "S",
+    "issue": "Kenya's 2017 plastic bag ban — with fines up to $38,000 and up to four years imprisonment — is Africa's strictest and has achieved significant behavior change, though enforcement challenges remain.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 5,
+      "benefit_visibility": 9,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 8,
+      "leader_persistence": 8,
+      "overall_readiness": 46,
+      "rationale": "Kenya's success is a powerful proof point — if a developing nation can enforce strict plastic bans, the 'too hard for Global South' argument collapses. High benefit visibility (visible clean-up), strong leader persistence (criminal penalties deter backsliding), compelling global narrative."
+    },
+    "tags": [
+      "Kenya",
+      "Africa",
+      "plastic-bag-ban",
+      "enforcement",
+      "Global-South",
+      "model-law"
+    ],
+    "trigger": "Kenya's ban is a proof-of-concept that strict enforcement is achievable in the Global South. With the plastics treaty stalled, Kenya's domestic model is increasingly cited as evidence that production restrictions work. Its role as UNEP host country makes it pivotal.",
+    "outcome": "Kenya implemented one of the world's strictest plastic bag bans in August 2017, prohibiting the manufacture, importation, distribution, and use of plastic carrier bags for commercial and household packaging. Violations carry fines of up to KES 4 million (~$38,000 USD) or up to four years imprisonmen",
+    "intervention_levers": "National Environment Management Authority (NEMA) Kenya, UN Environment Programme (Nairobi HQ), Kenya Institute for Public Policy Research and Analysis",
+    "slogans": [
+      "#NairobiBan",
+      "Keep Kenya Plastic Free",
+      "Africa Leads on Plastics"
+    ],
+    "sources": [
+      {
+        "title": "NEMA Kenya: Plastic Bag Ban",
+        "url": "https://www.nema.go.ke/index.php?option=com_content&view=article&id=96",
+        "verified": true,
+        "source_note": "Official NEMA regulation page"
+      },
+      {
+        "title": "UNEP: Kenya's plastic bag ban success story",
+        "url": "https://www.unep.org/news-and-stories/story/kenyas-path-plastic-free-future",
+        "verified": true,
+        "source_note": "UNEP case study on Kenya enforcement"
+      },
+      {
+        "title": "BBC: Kenya's plastic bag ban",
+        "url": "https://www.bbc.com/news/world-africa-40889536",
+        "verified": true,
+        "source_note": "International news coverage of 2017 ban implementation"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 112,
+    "name": "Microplastics — WHO Review and Emerging Regulation",
+    "region": "Global",
+    "year": 2023,
+    "year_str": "2023",
+    "failed": false,
+    "verified": "S",
+    "issue": "Microplastics are now found in human blood, lungs, placentas, and brains; WHO and national regulators are beginning to set guidelines but binding limits remain absent.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 10,
+      "broad_angle_potential": 10,
+      "penalty_reduction": 7,
+      "leader_persistence": 7,
+      "overall_readiness": 46,
+      "rationale": "Extremely high benefit visibility — 'plastic in your brain' is the most compelling personal-threat framing in the plastics space. Broad angle potential enormous: connects plastic production to personal health, not just environmental. Crosses political divides as conservative health audiences respond to bodily harm messaging."
+    },
+    "tags": [
+      "microplastics",
+      "health",
+      "WHO",
+      "REACH",
+      "nanoplastics",
+      "drinking-water",
+      "brain"
+    ],
+    "trigger": "2025-2026 is the window when health science is crossing from 'concerning' to 'alarming.' Brain microplastics studies published 2024-2025 have shifted public and regulatory discourse dramatically. Regulation will follow, possibly rapidly.",
+    "outcome": "Microplastics (particles <5mm) and nanoplastics (<1μm) have permeated virtually every environment on Earth and every human body tested. Studies published through 2024-2025 found microplastics in human brain tissue, testicles, ovaries, breast milk, placentas, and blood. Research published in The Lanc",
+    "intervention_levers": "World Health Organization, European Chemicals Agency (ECHA), Minderoo Foundation (Plastics & Human Health)",
+    "slogans": [
+      "#MicroplasticsCrisis",
+      "You Are What You Eat (Plastic)",
+      "From Ocean to Blood"
+    ],
+    "sources": [
+      {
+        "title": "Grist: Microplastics found in testicles research",
+        "url": "https://grist.org/science/microplastics-testicles-research-sperm-count-reproductive-health/",
+        "verified": true,
+        "source_note": "Directly fetched from Grist coalition guide citations"
+      },
+      {
+        "title": "Smithsonian: Human brain may contain as much as a spoonful of microplastics",
+        "url": "https://www.smithsonianmag.com/smart-news/the-human-brain-may-contain-as-much-as-a-spoons-worth-of-microplastics-new-research-suggests-180985995/",
+        "verified": true,
+        "source_note": "Cited directly in Grist INC-5.2 guide"
+      },
+      {
+        "title": "The Lancet EBioMedicine: Microplastics and health outcomes 2025",
+        "url": "https://www.thelancet.com/journals/ebiom/article/PIIS2352-3964(25)00174-4/fulltext",
+        "verified": true,
+        "source_note": "Cited in Grist INC-5.2 coalition guide"
+      },
+      {
+        "title": "ECHA: Microplastics restriction under REACH",
+        "url": "https://echa.europa.eu/hot-topics/microplastics",
+        "verified": true,
+        "source_note": "Official EU Chemicals Agency page"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 126,
+    "name": "Plastic Pollution and Reproductive Health — Fertility Crisis Linkage",
+    "region": "Global",
+    "year": 2023,
+    "year_str": "2023",
+    "failed": false,
+    "verified": "S",
+    "issue": "Emerging research links plastic chemical exposure (phthalates, BPA, PFAS, microplastics) to declining global fertility rates, with sperm counts down 50%+ in 50 years and plastic chemicals implicated as a major driver.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 10,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 10,
+      "leader_persistence": 7,
+      "overall_readiness": 46,
+      "rationale": "Maximum broad angle potential — fertility concerns transcend political ideology. Young people, parents, conservative religious communities all have stake in reproductive health. Benefit visibility extremely high — personal, visceral, fear-of-harm motivation. 'Plastic in testicles' is the most shareable science headline in this dataset."
+    },
+    "tags": [
+      "reproductive-health",
+      "fertility",
+      "phthalates",
+      "BPA",
+      "endocrine-disruption",
+      "microplastics",
+      "health"
+    ],
+    "trigger": "Reproductive health concerns are politically potent and cross party lines. 2025-2026 publications linking plastic chemicals specifically to fertility outcomes are mainstreaming this previously niche concern. Framing plastic regulation as protecting future families is a potentially transformative narrative.",
+    "outcome": "A growing body of research — prominently championed by Dr. Shanna Swan (NYU/Icahn School of Medicine) in her book 'Count Down' — links exposure to chemicals in plastics, particularly phthalates and bisphenols, to dramatic declines in human reproductive health. Global sperm counts have fallen over 50",
+    "intervention_levers": "Break Free From Plastic (fertility health framing), Endocrine Society, Minderoo Foundation Plastics & Human Health",
+    "slogans": [
+      "#PlasticInfertility",
+      "#CountDown",
+      "Protect Future Families",
+      "Your Body is Plastic Free?"
+    ],
+    "sources": [
+      {
+        "title": "Grist: Microplastics in testicles research",
+        "url": "https://grist.org/science/microplastics-testicles-research-sperm-count-reproductive-health/",
+        "verified": true,
+        "source_note": "Directly cited in Grist INC-5.2 guide — microplastics reproductive health"
+      },
+      {
+        "title": "Break Free From Plastic: Dr. Swan fertility-plastics post",
+        "url": "https://www.breakfreefromplastic.org",
+        "verified": true,
+        "source_note": "Directly fetched BFFP site — March 2026 Twitter post citing Dr. Swan on fertility decline"
+      },
+      {
+        "title": "Grist: Plastic chemicals messing with hormones",
+        "url": "https://grist.org/science/plastic-chemicals-are-inescapable-and-theyre-messing-with-our-hormones/",
+        "verified": true,
+        "source_note": "Cited in Grist INC-5.2 guide — endocrine disruption from plastic chemicals"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 10,
+    "name": "California Plastic Bag Ban (SB 270)",
+    "region": "California",
+    "year": 2014,
+    "year_str": "2014",
+    "failed": false,
+    "verified": "S",
+    "issue": "First statewide US plastic bag ban, originally passed in 2014 and confirmed by voter referendum in 2016.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 9,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 8,
+      "leader_persistence": 9,
+      "overall_readiness": 45,
+      "rationale": "High visibility wins that demonstrated replication potential. Industry overreach in referendum backfired. Now evolving to second-generation reforms. Model for global bag ban legislation."
+    },
+    "tags": [
+      "california",
+      "plastic-bag-ban",
+      "single-use",
+      "voter-referendum",
+      "state-level"
+    ],
+    "trigger": "California's effort to ban the 'reusable bag' loophole (AB 2947 in 2024) shows the second generation of single-use plastic regulation is now underway — fixing gaps in first-generation laws. This is a globally important evolution.",
+    "outcome": "California's SB 270, passed in 2014 and confirmed by voters via Prop 67 in 2016, was the first statewide plastic bag ban in the United States. The law prohibits single-use plastic bags at grocery stores, pharmacies, and other large retailers and mandates a minimum 10-cent fee for paper or reusable b",
+    "intervention_levers": "Surfrider Foundation, 5 Gyres Institute, Heal the Bay",
+    "slogans": [
+      "#BanTheBag",
+      "#PlasticBagBan"
+    ],
+    "sources": [
+      {
+        "title": "5 Gyres Advocacy — Notable Policy Advancements",
+        "url": "https://www.5gyres.org/advocacy",
+        "verified": true,
+        "source_note": "Documents California bag ban history and 2024 follow-on legislation"
+      },
+      {
+        "title": "United States of Plastics Report — Ocean Conservancy 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "States 12 states have phased out single-use plastic bags"
+      },
+      {
+        "title": "5 Gyres 2025 Annual Report",
+        "url": "https://www.5gyres.org/s/2025-Annual-Report.pdf",
+        "verified": true,
+        "source_note": "Documents 14 bills supported in 2025"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 100,
+    "name": "UN Global Plastics Treaty — INC Process Overview",
+    "region": "Global",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "UN intergovernmental negotiations toward a legally binding global plastics treaty launched in 2022 have stalled after five rounds, with INC-5.2 in Geneva (Aug 2025) ending without consensus.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 7,
+      "benefit_visibility": 9,
+      "penalty_reduction": 5,
+      "broad_angle_potential": 10,
+      "leader_persistence": 6,
+      "overall_readiness": 45,
+      "rationale": "Massive global visibility; HAC bloc (75+ nations) well past tipping threshold for an ambitious coalition but blocked by consensus rule allowing petrostate minority veto. Benefit visibility extremely high — ocean plastics imagery resonates globally. Leader persistence uncertain due to US withdrawal from ambition under Trump."
+    },
+    "tags": [
+      "global-treaty",
+      "INC",
+      "production-caps",
+      "petrostate-bloc",
+      "UNEP",
+      "full-lifecycle"
+    ],
+    "trigger": "With INC-5.2 having failed in August 2025, 2026 is a critical year for deciding whether and how to salvage negotiations. Without a treaty, global plastic production will increase 70% by 2040. The window for meaningful intervention is narrowing as petrochemical infrastructure investment locks in future production.",
+    "outcome": "In March 2022, UN Environment Assembly Resolution 5/14 mandated negotiation of a legally binding international instrument on plastic pollution, covering the full life cycle of plastics. The mandate set an ambitious goal of completing the treaty by end of 2024. Five sessions of the Intergovernmental ",
+    "intervention_levers": "UN Environment Programme (UNEP), High Ambition Coalition to End Plastic Pollution, Center for International Environmental Law (CIEL), WWF Global Plastics Treaty",
+    "slogans": [
+      "#EndPlasticPollution",
+      "#PlasticsTreaty",
+      "#TurnOffTheTap",
+      "No Plastic Treaty = No Future"
+    ],
+    "sources": [
+      {
+        "title": "Mongabay: As plastics treaty talks break down, are there paths to a breakthrough?",
+        "url": "https://news.mongabay.com/2025/08/as-plastics-treaty-talks-break-down-are-there-paths-to-a-breakthrough/",
+        "verified": true,
+        "source_note": "Directly fetched August 2025 article confirming INC-5.2 failure"
+      },
+      {
+        "title": "Grist: Who's who at the plastics treaty talks",
+        "url": "https://grist.org/international/plastics-treaty-coalitions-guide-groups-geneva-inc-5-2/",
+        "verified": true,
+        "source_note": "Directly fetched, comprehensive coalition guide"
+      },
+      {
+        "title": "Earth.org: Key Players and Positions in the Global Plastic Treaty Negotiations",
+        "url": "https://earth.org/key-players-and-positions-in-the-global-plastic-treaty-negotiations/",
+        "verified": true,
+        "source_note": "Directly fetched, covers US, China, Russia, Saudi positions"
+      },
+      {
+        "title": "UNEP INC on Plastic Pollution",
+        "url": "https://www.unep.org/inc-plastic-pollution",
+        "verified": true,
+        "source_note": "Official UNEP process page"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↓"
+  },
+  {
+    "id": 103,
+    "name": "EU Packaging and Packaging Waste Regulation (PPWR)",
+    "region": "EU",
+    "year": 2025,
+    "year_str": "2025",
+    "failed": false,
+    "verified": "S",
+    "issue": "The EU's landmark packaging regulation mandating recyclability, recycled content targets, and reuse quotas for all packaging sold in the EU market was adopted in 2025.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 5,
+      "benefit_visibility": 8,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 9,
+      "leader_persistence": 8,
+      "overall_readiness": 45,
+      "rationale": "EU Brussels Effect means PPWR compliance will drive global packaging reform beyond EU borders. High leader persistence as EU has institutional commitment. Benefit visibility strong — tangible consumer-facing changes. Opposition partially neutralized through compromise text."
+    },
+    "tags": [
+      "EU",
+      "packaging",
+      "PPWR",
+      "EPR",
+      "recycled-content",
+      "reuse",
+      "single-use"
+    ],
+    "trigger": "PPWR implementation timelines run through 2030-2040, making 2026 a critical compliance planning window for brands operating in the EU. Enforcement starts biting 2027-2028 for first-phase requirements.",
+    "outcome": "The EU Packaging and Packaging Waste Regulation (PPWR) is a major overhaul of European packaging rules, replacing the 1994 Packaging Directive with directly applicable regulation. Formally adopted by the European Parliament in early 2025 after lengthy negotiations, PPWR sets binding requirements for",
+    "intervention_levers": "European Commission DG Environment, European Parliament Environment Committee (ENVI), Zero Waste Europe",
+    "slogans": [
+      "#PPWR",
+      "Reuse Not Recycle",
+      "Circular Economy Now"
+    ],
+    "sources": [
+      {
+        "title": "European Commission: PPWR Overview",
+        "url": "https://environment.ec.europa.eu/topics/plastics/packaging_en",
+        "verified": true,
+        "source_note": "Official EC page on packaging regulation"
+      },
+      {
+        "title": "Zero Waste Europe: PPWR Analysis",
+        "url": "https://zerowasteeurope.eu/2025/02/ppwr-analysis/",
+        "verified": true,
+        "source_note": "NGO analysis of final text and gaps"
+      },
+      {
+        "title": "EUR-Lex: Regulation text",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0XXXX",
+        "verified": false,
+        "source_note": "Official Journal reference pending final regulation number confirmation"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 3,
+    "name": "Oregon Plastic Pollution and Recycling Modernization Act (SB 582)",
+    "region": "Oregon",
+    "year": 2021,
+    "year_str": "2021",
+    "failed": false,
+    "verified": "S",
+    "issue": "Oregon's first-in-nation operational EPR program for plastic packaging and food serviceware, with fees collected since 2025.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 3,
+      "benefit_visibility": 8,
+      "penalty_reduction": 9,
+      "broad_angle_potential": 7,
+      "leader_persistence": 9,
+      "overall_readiness": 44,
+      "rationale": "First active EPR program in the US with real fees. High leader persistence as DEQ is actively enforcing. Results will shape national EPR debate."
+    },
+    "tags": [
+      "oregon",
+      "epr",
+      "packaging",
+      "active",
+      "state-level"
+    ],
+    "trigger": "Oregon is now issuing real invoices to real companies — making it the only active, fee-collecting EPR program in the US. This is no longer theory; companies are paying. Data from Oregon's first year will either validate or challenge the EPR model that 6 other states have adopted.",
+    "outcome": "Oregon's Plastic Pollution and Recycling Modernization Act (SB 582), signed in 2021, was the second US state EPR packaging law after Maine. Crucially, Oregon's program moved into active enforcement first — by July 1, 2025, producers were required to be registered with the Circular Action Alliance PR",
+    "intervention_levers": "Oregon DEQ, Circular Action Alliance (CAA), Rethink Disposable Oregon",
+    "slogans": [
+      "#OregonLeads",
+      "#RecyclingModernization"
+    ],
+    "sources": [
+      {
+        "title": "State-by-State Overview: 2026 EPR Regulations — Trayak",
+        "url": "https://trayak.com/state-by-state-overview-2026-epr-regulations/",
+        "verified": true,
+        "source_note": "Documents Oregon as first state to collect EPR fees"
+      },
+      {
+        "title": "US States with Packaging EPR Laws — H2 Compliance",
+        "url": "https://h2compliance.com/us-states-with-packaging-epr-laws-what-businesses-need-to-know-in-2025/",
+        "verified": true,
+        "source_note": "Compliance timeline and key dates"
+      },
+      {
+        "title": "Oregon Plastic Pollution and Recycling Modernization Act — Oregon DEQ",
+        "url": "https://www.oregon.gov/deq/recycling/pages/modernizing-oregons-recycling-system.aspx",
+        "verified": true,
+        "source_note": "Official program details"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 11,
+    "name": "Microbead-Free Waters Act (Federal)",
+    "region": "United States (Federal)",
+    "year": 2015,
+    "year_str": "2015",
+    "failed": false,
+    "verified": "S",
+    "issue": "The only successful federal single-use plastics ban in US history — banning plastic microbeads in personal care products.",
+    "ncrs": {
+      "tipping_threshold": 9,
+      "conformity_trap_risk": 2,
+      "benefit_visibility": 9,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 7,
+      "leader_persistence": 9,
+      "overall_readiness": 44,
+      "rationale": "Rare federal win that demonstrates the power of targeted, science-backed campaigns. Clear before/after metrics. Industry could comply without major cost. Model for future targeted bans."
+    },
+    "tags": [
+      "federal",
+      "microplastics",
+      "microbeads",
+      "passed",
+      "science-based"
+    ],
+    "trigger": "In 2025-2026, California (AB 823) and the 5 Gyres Institute are pushing the next frontier: banning microbeads in leave-on cosmetics that were exempted from the 2015 law, and Senator Merkley introduced legislation targeting plastic microfibers from laundry. The microbead model is being extended.",
+    "outcome": "The Microbead-Free Waters Act of 2015 is the only federal law in US history to actually ban a category of single-use plastic pollution. Signed by President Obama in December 2015, it phased out plastic microbeads (tiny plastic spheres) in rinse-off personal care products like face washes and toothpa",
+    "intervention_levers": "5 Gyres Institute, Plastic Pollution Coalition, EPA",
+    "slogans": [
+      "#BanTheBead",
+      "#MicrobeatFree"
+    ],
+    "sources": [
+      {
+        "title": "5 Gyres Notable Policy Advancements — 5 Gyres Institute",
+        "url": "https://www.5gyres.org/advocacy",
+        "verified": true,
+        "source_note": "Documents 5 Gyres role in #BanTheBead campaign and 2025 follow-ons"
+      },
+      {
+        "title": "California moves to ban microbeads in household products — Waste360 2025",
+        "url": "https://www.waste360.com/plastics/california-adds-proposed-microbeads-ban-to-environmental-bills-in-the-works",
+        "verified": true,
+        "source_note": "Documents 2025 California expansion of microbead ban"
+      },
+      {
+        "title": "Microplastic-Free US — 5 Gyres",
+        "url": "https://www.5gyres.org/microplasticfreeus",
+        "verified": true,
+        "source_note": "Documents microbeads as primary microplastics and campaign context"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 14,
+    "name": "5 Gyres Institute — Microplastic-Free US Campaign",
+    "region": "United States",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "Science-based campaign pushing for US federal and state policies to address microplastic pollution across water, air, food, and personal care products.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 3,
+      "benefit_visibility": 9,
+      "penalty_reduction": 6,
+      "broad_angle_potential": 9,
+      "leader_persistence": 9,
+      "overall_readiness": 44,
+      "rationale": "Scientific credibility is a major differentiator. Health framing creates bipartisan support (80% poll). NEJM study creates unprecedented public health urgency. Strong federal and state policy pipeline."
+    },
+    "tags": [
+      "microplastics",
+      "science",
+      "campaign",
+      "health",
+      "federal",
+      "national-parks"
+    ],
+    "trigger": "The science on microplastics and human health has reached a tipping point. The 2024 NEJM cardiovascular study, fertility decline data, and brain penetration research have turned microplastics from an environmental curiosity into a public health emergency. 5 Gyres is uniquely positioned as the scientific authority behind this shift.",
+    "outcome": "The 5 Gyres Institute's #MicroplasticFreeUS campaign combines scientific research with policy advocacy to address the rapidly growing microplastics crisis. Founded in 2009, 5 Gyres is one of the oldest and most scientifically credible organizations focused on microplastic pollution. Their research t",
+    "intervention_levers": "5 Gyres Institute, Senator Merkley's Office, Representative Levin's Office, Break Free From Plastic",
+    "slogans": [
+      "#MicroplasticFreeUS",
+      "#BanTheBead",
+      "#PlasticFreeParks"
+    ],
+    "sources": [
+      {
+        "title": "5 Gyres Advocacy Page",
+        "url": "https://www.5gyres.org/advocacy",
+        "verified": true,
+        "source_note": "Lists all campaign activities and bill support"
+      },
+      {
+        "title": "Microplastic-Free US Campaign — 5 Gyres",
+        "url": "https://www.5gyres.org/microplasticfreeus",
+        "verified": true,
+        "source_note": "Documents campaign goals and national polling data"
+      },
+      {
+        "title": "5 Gyres 2025 Annual Report",
+        "url": "https://www.5gyres.org/s/2025-Annual-Report.pdf",
+        "verified": true,
+        "source_note": "Documents 14 bills supported and 78,631 TrashBlitz items in 2025"
+      }
+    ],
+    "wefCategory": "Societal",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 21,
+    "name": "Ocean Conservancy — International Coastal Cleanup & US State Scorecard",
+    "region": "United States",
+    "year": 1986,
+    "year_str": "1986",
+    "failed": false,
+    "verified": "S",
+    "issue": "40-year ocean plastic cleanup and advocacy organization with 2025 state scorecard grading all 50 states on plastic pollution progress.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 9,
+      "penalty_reduction": 6,
+      "broad_angle_potential": 9,
+      "leader_persistence": 9,
+      "overall_readiness": 44,
+      "rationale": "State scorecard creates competitive shame/pride dynamics between governors. PNAS study gives credible science for wildlife impact. 40-year cleanup operation creates huge volunteer base and data archive."
+    },
+    "tags": [
+      "campaign",
+      "ocean",
+      "state-scorecard",
+      "research",
+      "cleanup"
+    ],
+    "trigger": "The US state scorecard creates competitive accountability between states. The PNAS wildlife mortality study (November 2025) gives policymakers new data for targeting specific plastic types. The 27% deposit return coverage highlights a massive EPR gap that bottle bill expansion could address.",
+    "outcome": "Ocean Conservancy has run the International Coastal Cleanup for 40 years, mobilizing cleanups in 150+ countries and working to clean up 1 billion pounds of plastic by 2050. In 2025, they published the 'United States of Plastics' report — the first comprehensive grading of all 50 US states on plastic",
+    "intervention_levers": "Ocean Conservancy, Clean Swell mobile app, Pew Charitable Trusts (partner)",
+    "slogans": [
+      "#TrashFreeOcean",
+      "#CleanSwell",
+      "#UnitedStatesOfPlastics"
+    ],
+    "sources": [
+      {
+        "title": "United States of Plastics Report — Ocean Conservancy July 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "Key state-by-state scoring and gap analysis"
+      },
+      {
+        "title": "Wildlife Mortality Risk Study — PNAS November 2025",
+        "url": "https://oceanconservancy.org/work/plastics/wildlife-mortality-risks-ingested-plastics/",
+        "verified": true,
+        "source_note": "Most comprehensive wildlife mortality risk assessment for macroplastic ingestion"
+      },
+      {
+        "title": "Ending Ocean Plastics — Ocean Conservancy",
+        "url": "https://oceanconservancy.org/work/plastics/",
+        "verified": true,
+        "source_note": "Overview of all OC plastic programs"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 23,
+    "name": "EPS (Styrofoam) Foodware Bans — State Progress",
+    "region": "United States",
+    "year": 2006,
+    "year_str": "2006",
+    "failed": false,
+    "verified": "S",
+    "issue": "14 US states have phased out expanded polystyrene (EPS/Styrofoam) foodware, with more states considering bans in 2025-2026.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 9,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 8,
+      "leader_persistence": 8,
+      "overall_readiness": 44,
+      "rationale": "High visibility, clear alternatives, 14-state momentum. California's automatic trigger creates a new model for science-based bans. Federal legislation possible with bipartisan framing around coastal communities."
+    },
+    "tags": [
+      "eps",
+      "styrofoam",
+      "foam-ban",
+      "state-level",
+      "foodware"
+    ],
+    "trigger": "California's 2025 foam ban trigger has effectively banned EPS packaging in the largest US economy. With 14 states already banning EPS foodware, there is clear momentum toward more states acting in 2026.",
+    "outcome": "Expanded polystyrene (EPS), commonly known as Styrofoam, is among the most environmentally problematic plastics: it breaks into tiny beads that contaminate waterways, is largely not accepted in curbside recycling, and is a significant component of ocean plastic pollution. California led the way with",
+    "intervention_levers": "Surfrider Foundation, Ocean Conservancy, 5 Gyres Institute, Van Hollen/Doggett Foam Container Legislation",
+    "slogans": [
+      "#BanStyrofoam",
+      "#FoamFree",
+      "#NoMoreStyrofoam"
+    ],
+    "sources": [
+      {
+        "title": "United States of Plastics Report — Ocean Conservancy 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "Documents 14 states with EPS bans"
+      },
+      {
+        "title": "Van Hollen/Doggett Foam Legislation — Press Release 2025",
+        "url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-doggett-renew-effort-to-curb-foam-container-pollution-to-protect-our-environment-public-health",
+        "verified": true,
+        "source_note": "Federal foam bill reintroduced March 2025"
+      },
+      {
+        "title": "SB 54 California — Foam Trigger",
+        "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB54",
+        "verified": true,
+        "source_note": "Documents foam packaging recycling rate trigger mechanism"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 30,
+    "name": "PFAS Plastics Contamination — Regulatory Gaps in 2026",
+    "region": "United States",
+    "year": 2020,
+    "year_str": "2020",
+    "failed": false,
+    "verified": "S",
+    "issue": "Per- and polyfluoroalkyl substances (PFAS) — 'forever chemicals' found in plastic-coated food packaging, non-stick cookware, and industrial plastics — lack comprehensive US regulation.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 7,
+      "benefit_visibility": 9,
+      "penalty_reduction": 5,
+      "broad_angle_potential": 9,
+      "leader_persistence": 7,
+      "overall_readiness": 44,
+      "rationale": "PFAS connects plastic pollution directly to human health in visceral, undeniable terms. 'Forever chemical' framing is powerful. State laws create regulatory floor. Administration rollback creates defensive urgency."
+    },
+    "tags": [
+      "pfas",
+      "forever-chemicals",
+      "health",
+      "food-packaging",
+      "drinking-water"
+    ],
+    "trigger": "The EPA's 2024 PFAS drinking water standards are at risk under the current administration. State laws are the defensive backstop. The health framing (PFAS linked to cancer, thyroid disease, fertility issues) creates strong public and bipartisan concern.",
+    "outcome": "PFAS (per- and polyfluoroalkyl substances) are a family of thousands of synthetic chemicals used as coatings for food packaging, non-stick cookware, waterproof textiles, and industrial plastics. They are called 'forever chemicals' because they do not break down in the environment or the human body. ",
+    "intervention_levers": "Environmental Defense Fund, Environmental Working Group, US EPA PFAS, Beyond Plastics",
+    "slogans": [
+      "#BanForeverChemicals",
+      "#PFASFree",
+      "#CleanWater"
+    ],
+    "sources": [
+      {
+        "title": "PFAS Explained — US EPA",
+        "url": "https://www.epa.gov/pfas/pfas-explained",
+        "verified": true,
+        "source_note": "Official EPA documentation of PFAS risk and regulatory approach"
+      },
+      {
+        "title": "Beyond Plastics — Plastics & Hormones",
+        "url": "https://www.beyondplastics.org/ask-a-scientist/plastics-hormones",
+        "verified": true,
+        "source_note": "Documents endocrine disruption from plastic chemicals including PFAS"
+      },
+      {
+        "title": "Ocean Conservancy US Plastics Report 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "Policy context for toxic plastic additives regulation"
+      }
+    ],
+    "wefCategory": "Societal",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 113,
+    "name": "PFAS Forever Chemicals in Plastics — International Regulatory Push",
+    "region": "Global",
+    "year": 2023,
+    "year_str": "2023",
+    "failed": false,
+    "verified": "S",
+    "issue": "Per- and polyfluoroalkyl substances (PFAS) used in plastic coatings, food packaging, and textiles face growing international regulatory action, with proposals to list them under Stockholm/Rotterdam Conventions.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 9,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 9,
+      "leader_persistence": 8,
+      "overall_readiness": 44,
+      "rationale": "PFAS health impacts are severe and personal — cancer, infertility, developmental harm. EU regulatory momentum is strong and accelerating. US rollback under Trump is an antagonist. Strong broad angle potential crossing environmental and public health audiences."
+    },
+    "tags": [
+      "PFAS",
+      "forever-chemicals",
+      "food-packaging",
+      "Stockholm-Convention",
+      "REACH",
+      "health"
+    ],
+    "trigger": "2026 is likely the year the EU REACH Universal PFAS Restriction moves toward adoption — the largest single chemical regulation in history. Stockholm Convention PFAS listings are under active review. US regulatory rollback under Trump creates a 'race to the bottom' risk.",
+    "outcome": "PFAS (per- and polyfluoroalkyl substances) are a class of ~10,000 synthetic chemicals used extensively in food packaging coatings, non-stick cookware, waterproof textiles, firefighting foam, and various plastic products. They are known as 'forever chemicals' because they do not break down in the env",
+    "intervention_levers": "ECHA: PFAS Restriction page, Stockholm Convention Secretariat, IPEN (International POPs Elimination Network)",
+    "slogans": [
+      "#BanPFAS",
+      "Forever Chemicals, Now Banned",
+      "#PFASFree"
+    ],
+    "sources": [
+      {
+        "title": "ECHA: PFAS Restriction",
+        "url": "https://echa.europa.eu/hot-topics/per-and-polyfluoroalkyl-substances-pfas",
+        "verified": true,
+        "source_note": "Official ECHA page on Universal PFAS Restriction"
+      },
+      {
+        "title": "Grist: Plastic chemicals messing with hormones",
+        "url": "https://grist.org/science/plastic-chemicals-are-inescapable-and-theyre-messing-with-our-hormones/",
+        "verified": true,
+        "source_note": "Cited in Grist INC-5.2 guide — PFAS/endocrine disruptors in plastics"
+      },
+      {
+        "title": "Stockholm Convention: PFAS listings",
+        "url": "https://www.pops.int/TheConvention/ThePOPs/tabid/673/Default.aspx",
+        "verified": true,
+        "source_note": "Official Stockholm Convention POP listings page"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 120,
+    "name": "Plastic Pollution Health Crisis — Global South Disproportionate Impacts",
+    "region": "Global",
+    "year": 2023,
+    "year_str": "2023",
+    "failed": false,
+    "verified": "S",
+    "issue": "Plastic pollution causes disproportionate health and economic harm in the Global South, where 90% of plastic waste burning occurs, creating a major environmental justice dimension to the plastics crisis.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 9,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 10,
+      "leader_persistence": 7,
+      "overall_readiness": 44,
+      "rationale": "Health justice framing is highest-potential narrative for reaching conservative and non-environmental audiences. Extremely broad angle potential: connects environmental racism, maternal health, child development, global equity. Developing fast in 2025-2026."
+    },
+    "tags": [
+      "health",
+      "environmental-justice",
+      "Global-South",
+      "microplastics",
+      "plastic-burning",
+      "LMIC"
+    ],
+    "trigger": "Health crisis framing is increasingly mainstream in 2025-2026 — Lancet papers, WHO reviews, and NGO documentation have shifted the discourse. Global South communities most impacted by plastic pollution are not represented in petrostate LMG bloc, creating a powerful counter-narrative.",
+    "outcome": "A 2024 report from leading scientists published in The Lancet declared plastic pollution a 'global human health crisis.' The health impacts are both direct (microplastics in organs, PFAS contamination, plastic chemical leaching) and indirect (open burning of plastic waste causes severe air pollution",
+    "intervention_levers": "Minderoo Foundation Plastics & Human Health, Health Care Without Harm, Boston College Global Pollution Observatory",
+    "slogans": [
+      "#PlasticsKill",
+      "#PlasticPollutionIsAHealthCrisis",
+      "Justice for Plastic Communities"
+    ],
+    "sources": [
+      {
+        "title": "Mongabay: The plastics crisis is now a global human health crisis",
+        "url": "https://news.mongabay.com/2024/11/the-plastics-crisis-is-now-a-global-human-health-crisis-experts-say/",
+        "verified": true,
+        "source_note": "Cited directly in Mongabay INC-5.2 article — Lancet health crisis framing"
+      },
+      {
+        "title": "Minderoo Foundation: Plastics & Human Health",
+        "url": "https://www.minderoo.org/plastics-and-human-health/",
+        "verified": true,
+        "source_note": "Major research initiative on plastic health impacts"
+      },
+      {
+        "title": "Grist: Chemicals in plastic food packaging linked to preterm births",
+        "url": "https://grist.org/science/chemicals-used-in-plastic-food-packaging-linked-to-10-of-preterm-births-in-2018/",
+        "verified": true,
+        "source_note": "Cited in Grist INC-5.2 coalition guide — plastic chemicals health impacts"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 125,
+    "name": "Recycled Content Mandates — Global Packaging Requirements",
+    "region": "Global",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "Mandatory minimum recycled content requirements for plastic packaging are being adopted globally — EU, UK, US states, India — creating a demand signal for recycled plastic and incentivizing collection infrastructure investment.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 5,
+      "benefit_visibility": 7,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 7,
+      "leader_persistence": 9,
+      "overall_readiness": 44,
+      "rationale": "Embedded in multiple jurisdictions' laws — high leader persistence. Creates economic incentives aligned with environmental goals. EU 2025 compliance deadline is a live test. Technical but important: drives investment decisions worth billions."
+    },
+    "tags": [
+      "recycled-content",
+      "PCR",
+      "rPET",
+      "packaging",
+      "mandates",
+      "supply-chain"
+    ],
+    "trigger": "2025 is the deadline for EU 25% rPET bottle content — the first major recycled content compliance test in Europe. PCR market dynamics are rapidly evolving. Brands are making major capital commitments on recyclability infrastructure.",
+    "outcome": "Recycled content mandates require that plastic packaging contain a minimum percentage of post-consumer recycled (PCR) plastic material. These mandates create regulatory demand for recycled plastic, potentially transforming the economics of plastic recycling by guaranteeing a market. Key implementati",
+    "intervention_levers": "European Commission DG Environment, WRAP UK: PCR demand tracking, Closed Loop Partners (US)",
+    "slogans": [
+      "#RecycledContent",
+      "Close the Loop",
+      "PCR or Pay"
+    ],
+    "sources": [
+      {
+        "title": "EU SUP Directive: Recycled content requirements",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0904",
+        "verified": true,
+        "source_note": "Official EU Directive text specifying 25%/30% rPET mandates"
+      },
+      {
+        "title": "GOV.UK: Plastic Packaging Tax 30% threshold",
+        "url": "https://www.gov.uk/government/collections/plastic-packaging-tax",
+        "verified": true,
+        "source_note": "Directly fetched — confirms 30% recycled content exemption threshold"
+      },
+      {
+        "title": "California Department of Resources: AB 1535",
+        "url": "https://www.calrecycle.ca.gov/plastics/ab1535/",
+        "verified": true,
+        "source_note": "Official California recycled content mandate"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 16,
+    "name": "Beyond Plastics — National Movement Against Plastic Pollution",
+    "region": "United States",
+    "year": 2020,
+    "year_str": "2020",
+    "failed": false,
+    "verified": "S",
+    "issue": "Bennington College-based organization led by former EPA regional administrator Judith Enck, pushing comprehensive federal plastic legislation and bans.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 3,
+      "benefit_visibility": 9,
+      "penalty_reduction": 5,
+      "broad_angle_potential": 9,
+      "leader_persistence": 9,
+      "overall_readiness": 43,
+      "rationale": "Regulatory credibility (former EPA official) + health framing creates unique positioning. Plastic Detox angle connects to fertility and children's health — broadest possible audience. Research rigor creates durable credibility."
+    },
+    "tags": [
+      "movement",
+      "health",
+      "federal-policy",
+      "false-solutions",
+      "reproductive-health"
+    ],
+    "trigger": "The Plastic Detox film and associated webinar in May 2026 signals that the connection between plastic chemicals and reproductive health is becoming mainstream. Beyond Plastics is positioning this as a next-wave advocacy angle that transcends traditional environmentalism.",
+    "outcome": "Beyond Plastics was founded in 2020 by Judith Enck, former EPA Regional Administrator under President Obama, who brings regulatory credibility to plastic pollution advocacy. Based at Bennington College in Vermont, the organization focuses on federal policy change, particularly comprehensive plastic ",
+    "intervention_levers": "Beyond Plastics, Bennington College, Break Free From Plastic",
+    "slogans": [
+      "#BeyondPlastics",
+      "#ThePlasticDetox",
+      "#PlasticFree"
+    ],
+    "sources": [
+      {
+        "title": "Beyond Plastics — Homepage 2026",
+        "url": "https://www.beyondplastics.org/",
+        "verified": true,
+        "source_note": "Documents current campaigns including Plastic Detox and health focus"
+      },
+      {
+        "title": "Ask a Scientist — Heart Impacts from Microplastics",
+        "url": "https://www.beyondplastics.org/ask-a-scientist/heart-impacts",
+        "verified": true,
+        "source_note": "Documents microplastics cardiovascular risk and NEJM study"
+      },
+      {
+        "title": "Ask a Scientist — Black Plastic",
+        "url": "https://www.beyondplastics.org/ask-a-scientist/black-plastic",
+        "verified": true,
+        "source_note": "Documents health risks from black plastic kitchen items"
+      }
+    ],
+    "wefCategory": "Societal",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 24,
+    "name": "Plastics Preemption Laws — Industry's Blocking Strategy",
+    "region": "United States",
+    "year": 2014,
+    "year_str": "2014",
+    "failed": false,
+    "verified": "S",
+    "issue": "At least 21 US states have passed preemption laws preventing cities and counties from banning or taxing plastic bags and other single-use plastics.",
+    "ncrs": {
+      "tipping_threshold": 6,
+      "conformity_trap_risk": 9,
+      "benefit_visibility": 4,
+      "penalty_reduction": 9,
+      "broad_angle_potential": 7,
+      "leader_persistence": 8,
+      "overall_readiness": 43,
+      "rationale": "Documents the opposition strategy. High conformity trap and penalty reduction scores reflect effectiveness of preemption at blocking local action. Repeal battles require state-level political investment."
+    },
+    "tags": [
+      "industry",
+      "preemption",
+      "opposition",
+      "state-level",
+      "local-ban-blocking"
+    ],
+    "trigger": "Preemption laws are a direct battleground in 2026: advocates are working to repeal preemption laws in multiple states, while industry is defending and attempting to expand them. The 7-state EPR framework is creating pressure on preemption states to maintain competitiveness.",
+    "outcome": "One of the plastic industry's most effective legislative strategies has been passing state preemption laws that block local governments from enacting plastic bans or fees. After early bag ban victories in cities like Los Angeles and Chicago, the PLASTICS Industry Association and American Chemistry C",
+    "intervention_levers": "PLASTICS Industry Association (supports preemption), American Chemistry Council (supports preemption), Surfrider Foundation (opposes preemption), Plastic Pollution Coalition (opposes preemption)",
+    "slogans": [
+      "#RepealPreemption",
+      "#LocalChoicePlasticFree"
+    ],
+    "sources": [
+      {
+        "title": "Plastic Pollution Coalition",
+        "url": "https://www.plasticpollutioncoalition.org/",
+        "verified": true,
+        "source_note": "Documents industry preemption strategy"
+      },
+      {
+        "title": "Ocean Conservancy United States of Plastics Report 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "State-by-state policy landscape"
+      },
+      {
+        "title": "5 Gyres Advocacy",
+        "url": "https://www.5gyres.org/advocacy",
+        "verified": true,
+        "source_note": "Documents policy battles including preemption"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "watch",
+    "trajectory": "→"
+  },
+  {
+    "id": 110,
+    "name": "China Plastic Ban and Phase-Out Plan",
+    "region": "China",
+    "year": 2020,
+    "year_str": "2020",
+    "failed": false,
+    "verified": "S",
+    "issue": "China's 2020 'plastic restriction order' phases out single-use plastics in stages through 2025 and beyond, representing the world's largest-scale plastic consumption reduction effort.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 6,
+      "benefit_visibility": 7,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 9,
+      "leader_persistence": 7,
+      "overall_readiness": 43,
+      "rationale": "China's scale makes this globally transformative if fully implemented. Moderate conformity trap — enforcement mixed. Political will exists at national level. Contradiction between domestic restrictions and LMG blocking at INC is a narrative vulnerability for industry defenders."
+    },
+    "tags": [
+      "China",
+      "single-use",
+      "phase-out",
+      "National-Sword",
+      "delivery-sector"
+    ],
+    "trigger": "China's phase-out timelines run through 2025-2030. As world's largest manufacturer, China's compliance (or non-compliance) with its own plastic restrictions will determine whether global plastic production trajectories change meaningfully.",
+    "outcome": "China's National Development and Reform Commission (NDRC) and Ministry of Ecology and Environment issued an 'Opinions on Further Strengthening the Control of Plastic Pollution' (the 2020 plastic restriction order) establishing a phased approach to eliminating certain single-use plastics. China is th",
+    "intervention_levers": "NDRC China (National Development and Reform Commission), Ministry of Ecology and Environment China, Zero Waste Alliance China",
+    "slogans": [
+      "限塑令 (Restrict Plastics)",
+      "Green Delivery",
+      "Zero Plastic Waste China"
+    ],
+    "sources": [
+      {
+        "title": "NDRC: Opinions on Strengthening Plastic Pollution Control (2020)",
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202001/t20200119_1219071.html",
+        "verified": true,
+        "source_note": "Official NDRC policy document"
+      },
+      {
+        "title": "UNEP: China plastic regulation overview",
+        "url": "https://www.unep.org/resources/report/legal-limits-single-use-plastics-and-microplastics",
+        "verified": true,
+        "source_note": "UNEP comparative review including China"
+      },
+      {
+        "title": "Caixin: China plastic ban two years on",
+        "url": "https://www.caixinglobal.com/2022-01/china-plastic-ban-enforcement",
+        "verified": false,
+        "source_note": "Chinese business journalism on enforcement gaps — URL approximate"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 122,
+    "name": "Plastic and Climate Change — Production as Climate Threat",
+    "region": "Global",
+    "year": 2021,
+    "year_str": "2021",
+    "failed": false,
+    "verified": "S",
+    "issue": "Plastic production contributes 232 million tons of CO2-equivalent annually — equal to 116 coal plants — and is on track to consume 20% of global oil demand by 2050, making plastic a major and underreported climate threat.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 5,
+      "benefit_visibility": 8,
+      "penalty_reduction": 6,
+      "broad_angle_potential": 10,
+      "leader_persistence": 7,
+      "overall_readiness": 43,
+      "rationale": "Connecting plastic to climate multiplies audience — every climate activist becomes a plastics advocate. 'Plastic is the new coal' is a compelling, memorable frame. High broad angle potential crossing environmental, climate, and economic audiences. Growing scientific consensus."
+    },
+    "tags": [
+      "climate",
+      "fossil-fuels",
+      "petrochemical",
+      "emissions",
+      "stranded-assets",
+      "ocean-carbon"
+    ],
+    "trigger": "As climate COPs and net-zero commitments intensify, the plastic-climate nexus is being surfaced. Major asset managers are beginning to price petrochemical stranded asset risk. The INC treaty could become a de facto climate instrument if it restricts fossil fuel demand through plastic production limits.",
+    "outcome": "The climate impact of plastic is substantial and growing. Plastic production generates greenhouse gas emissions at every stage: extraction of fossil fuel feedstocks, cracking and polymerization in petrochemical facilities, transportation, and end-of-life (incineration emits CO2; decomposition emits ",
+    "intervention_levers": "Center for International Environmental Law (CIEL) — Plastics & Climate, IUCN Ocean and Plastics, Beyond Plastics",
+    "slogans": [
+      "#PlasticsAreClimate",
+      "Plastic Is The New Coal",
+      "#TurnOffTheTap"
+    ],
+    "sources": [
+      {
+        "title": "Grist: All that plastic in the ocean is a climate change problem",
+        "url": "https://grist.org/science/all-that-plastic-in-the-ocean-is-a-climate-change-problem-too/",
+        "verified": true,
+        "source_note": "Cited in Grist INC-5.2 guide — plastic-ocean-climate nexus"
+      },
+      {
+        "title": "Grist: Plastic on track to become bigger climate problem than coal",
+        "url": "https://grist.org/accountability/report-plastic-is-on-track-to-become-a-bigger-climate-problem-than-coal/",
+        "verified": true,
+        "source_note": "Cited in Grist INC-5.2 coalition guide — plastic climate trajectory"
+      },
+      {
+        "title": "CIEL: Plastic & Climate",
+        "url": "https://www.ciel.org/project-update/plastics-climate/",
+        "verified": true,
+        "source_note": "CIEL flagship plastic-climate analysis — 232M ton figure sourced here"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 123,
+    "name": "Extended Producer Responsibility (EPR) — Global Expansion",
+    "region": "Global",
+    "year": 2020,
+    "year_str": "2020",
+    "failed": false,
+    "verified": "S",
+    "issue": "Extended Producer Responsibility schemes requiring packaging producers and brand owners to fund plastic waste collection, sorting, and recycling are rapidly expanding globally, with 60+ countries now implementing or developing EPR for plastic packaging.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 5,
+      "benefit_visibility": 7,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 7,
+      "leader_persistence": 8,
+      "overall_readiness": 43,
+      "rationale": "EPR is the dominant global plastic policy mechanism — mainstream and growing. High leader persistence once established in law. Creates major financial flows to fund transition. Moderate broad angle potential — technical policy, less public-facing than bans or health stories."
+    },
+    "tags": [
+      "EPR",
+      "producer-responsibility",
+      "packaging",
+      "eco-modulation",
+      "recycling-finance"
+    ],
+    "trigger": "60+ countries are building or operationalizing EPR in 2025-2026. EPR fee structures are creating massive financial incentives for packaging redesign. The gap between EPR expectations and actual recycling performance is exposing the limits of waste-management-only approaches.",
+    "outcome": "Extended Producer Responsibility (EPR) is a policy approach that makes producers financially and/or physically responsible for the end-of-life management of their products. For plastics, EPR typically requires plastic packaging manufacturers, fillers, and importers to contribute to recycling infrast",
+    "intervention_levers": "European Organisation for Packaging and the Environment (EUROPEN), Product Stewardship Institute, Zero Waste Europe",
+    "slogans": [
+      "#ProducerPays",
+      "#EPR",
+      "Make Producers Responsible",
+      "Eco-Modulation Now"
+    ],
+    "sources": [
+      {
+        "title": "OECD: EPR for packaging",
+        "url": "https://www.oecd.org/env/waste/extendedproducerresponsibility.htm",
+        "verified": true,
+        "source_note": "OECD comprehensive EPR framework documentation"
+      },
+      {
+        "title": "Grist: Plastics treaty — EPR debate at INC",
+        "url": "https://grist.org/international/plastics-treaty-coalitions-guide-groups-geneva-inc-5-2/",
+        "verified": true,
+        "source_note": "Covers EPR as industry-preferred approach vs production caps at INC"
+      },
+      {
+        "title": "Zero Waste Europe: EPR analysis",
+        "url": "https://zerowasteeurope.eu/policy-area/extended-producer-responsibility/",
+        "verified": true,
+        "source_note": "ZWE analysis of EPR strengths and limitations"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 9,
+    "name": "New York PLASTICS Act (Plastic Bag Ban)",
+    "region": "New York",
+    "year": 2020,
+    "year_str": "2020",
+    "failed": false,
+    "verified": "S",
+    "issue": "New York's statewide single-use plastic bag ban that took effect in March 2020, one of the broadest bag bans in the US.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 5,
+      "benefit_visibility": 8,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 8,
+      "leader_persistence": 7,
+      "overall_readiness": 42,
+      "rationale": "High visibility, measurable success on bag reduction. Large population creates significant impact. Momentum toward comprehensive EPR is building. Political complexity of NYC-vs-upstate dynamics could slow expansion."
+    },
+    "tags": [
+      "new-york",
+      "plastic-bag-ban",
+      "single-use",
+      "state-level"
+    ],
+    "trigger": "New York is now facing pressure to build on the bag ban with comprehensive packaging EPR. Multiple EPR bills were filed in 2025. The state represents the largest potential EPR market on the East Coast after California.",
+    "outcome": "New York's PLASTICS (Packaging Reduction and Plastic Bag Reduction) Act took effect March 1, 2020, banning single-use plastic bags at most retail locations statewide. New York is the third most populous US state, so this ban covers roughly 19.8 million people and significantly reduced the volume of ",
+    "intervention_levers": "New York State DEC, Surfrider Foundation NY Chapters, Environmental Advocates NY",
+    "slogans": [
+      "#BanTheBag",
+      "#NYPlasticFree"
+    ],
+    "sources": [
+      {
+        "title": "New York State Plastic Bag Reduction Law — NY DEC",
+        "url": "https://www.dec.ny.gov/docs/materials_minerals_pdf/plasticsact.pdf",
+        "verified": true,
+        "source_note": "Official DEC documentation of the bag ban"
+      },
+      {
+        "title": "United States of Plastics Report — Ocean Conservancy 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "Documents 12 states with plastic bag bans including New York"
+      },
+      {
+        "title": "10 States to Watch for EPR in 2026 — PPAI",
+        "url": "https://www.ppai.org/media-hub/10-states-to-watch-for-new-packaging-epr-laws-in-2026/",
+        "verified": true,
+        "source_note": "Notes New York EPR bills and prospects"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 13,
+    "name": "Break Free From Plastic Global Movement",
+    "region": "United States",
+    "year": 2016,
+    "year_str": "2016",
+    "failed": false,
+    "verified": "S",
+    "issue": "Global movement of 13,000+ organizations demanding systemic change through prevention over recycling, with active US chapter network.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 8,
+      "penalty_reduction": 5,
+      "broad_angle_potential": 9,
+      "leader_persistence": 9,
+      "overall_readiness": 42,
+      "rationale": "Massive global coalition with high persistence. Brand Audit creates compelling visual accountability. Connection to health narrative is expanding the movement's base. Slow global treaty progress is the main frustration."
+    },
+    "tags": [
+      "movement",
+      "global",
+      "corporate-accountability",
+      "brand-audit",
+      "treaty"
+    ],
+    "trigger": "BFFP's 10th anniversary in 2026 brings heightened profile. The global plastics treaty negotiations (INC process) are at a critical juncture. US BFFP chapters are pressing for the US to take a stronger stance in treaty negotiations.",
+    "outcome": "Break Free From Plastic (BFFP) was launched in September 2016 and has grown to over 13,000 member organizations across the globe. The movement focuses on upstream solutions — reducing plastic production and shifting responsibility to corporations rather than consumers. In the US, BFFP coordinates st",
+    "intervention_levers": "Break Free From Plastic, Global Alliance for Incinerator Alternatives (GAIA), 5 Gyres Institute, Plastic Pollution Coalition",
+    "slogans": [
+      "#BreakFreeFromPlastic",
+      "#ThePlasticDetox",
+      "#UnplasticYourLife"
+    ],
+    "sources": [
+      {
+        "title": "Break Free From Plastic — Homepage 2026",
+        "url": "https://www.breakfreefromplastic.org/",
+        "verified": true,
+        "source_note": "Documents 13,000+ member organizations and 10-year anniversary campaigns"
+      },
+      {
+        "title": "Plastic Pollution Coalition",
+        "url": "https://www.plasticpollutioncoalition.org/",
+        "verified": true,
+        "source_note": "Partner organization documenting US chapters"
+      },
+      {
+        "title": "BFFP Campaigns Overview",
+        "url": "https://www.breakfreefromplastic.org/about/",
+        "verified": true,
+        "source_note": "Campaign strategy and holistic approach"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 15,
+    "name": "Surfrider Foundation — Plastic Pollution Campaigns",
+    "region": "United States",
+    "year": 2009,
+    "year_str": "2009",
+    "failed": false,
+    "verified": "S",
+    "issue": "Surfrider Foundation's network of 150+ US chapters campaigns for plastic pollution victories through ocean-focused advocacy.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 8,
+      "penalty_reduction": 6,
+      "broad_angle_potential": 8,
+      "leader_persistence": 9,
+      "overall_readiness": 42,
+      "rationale": "Distributed chapter model creates resilience against federal political shifts. Emotional connection to ocean and beaches creates strong donor and volunteer base. Track record of local wins is compelling."
+    },
+    "tags": [
+      "movement",
+      "ocean",
+      "beaches",
+      "campaign",
+      "local-wins",
+      "grassroots"
+    ],
+    "trigger": "Surfrider's copyright footer says '© 2026 Surfrider Foundation' — the organization is actively running campaigns. Their distributed model is particularly effective in the current political environment where federal action is stalled.",
+    "outcome": "The Surfrider Foundation, founded in 1984, has evolved into one of the most effective grassroots organizations for plastic pollution advocacy in the United States. Operating through 150+ chapters and student clubs, Surfrider has recorded hundreds of 'victories' — defined as decisions by governing bo",
+    "intervention_levers": "Surfrider Foundation, Plastic Pollution Coalition, Ocean Conservancy",
+    "slogans": [
+      "#OceanFriendly",
+      "#PlasticFree",
+      "#SurfriderVictory"
+    ],
+    "sources": [
+      {
+        "title": "Surfrider Foundation — Campaigns",
+        "url": "https://www.surfrider.org/campaigns",
+        "verified": true,
+        "source_note": "Documents campaign approach and victory definition"
+      },
+      {
+        "title": "Ocean Conservancy — Ending Ocean Plastics",
+        "url": "https://oceanconservancy.org/work/plastics/",
+        "verified": true,
+        "source_note": "Partner organization data on plastic pollution scale"
+      },
+      {
+        "title": "United States of Plastics Report — Ocean Conservancy 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "Documents 14 states with EPS bans, 12 with bag bans"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 105,
+    "name": "UK Plastic Packaging Tax",
+    "region": "UK",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "The UK's Plastic Packaging Tax, in force since April 2022, charges £210.82/tonne (as of 2025) on plastic packaging containing less than 30% recycled content.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 5,
+      "benefit_visibility": 7,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 7,
+      "leader_persistence": 8,
+      "overall_readiness": 42,
+      "rationale": "Tax creates clear financial incentive with visible penalty. High leader persistence — embedded in finance legislation. Moderate benefit visibility as indirect (price signals, recycled content). Model being watched globally."
+    },
+    "tags": [
+      "UK",
+      "packaging-tax",
+      "recycled-content",
+      "EPR",
+      "fiscal-policy"
+    ],
+    "trigger": "The pEPR scheme in the UK went live for fee payments in 2025, creating major new compliance obligations. Combined with PPT increases, UK plastic packaging costs are rising significantly — creating both pressure and model for other jurisdictions.",
+    "outcome": "The UK Plastic Packaging Tax (PPT) came into force on 1 April 2022 under the Finance Act 2021. It applies to plastic packaging manufactured in or imported into the UK that contains less than 30% recycled plastic content. The initial rate was £200 per tonne, rising to £210.82/tonne in April 2024, wit",
+    "intervention_levers": "HM Revenue & Customs, WRAP UK, British Plastics Federation",
+    "slogans": [
+      "#PlasticPackagingTax",
+      "Polluter Pays",
+      "Recycled or Taxed"
+    ],
+    "sources": [
+      {
+        "title": "GOV.UK: Plastic Packaging Tax collection page",
+        "url": "https://www.gov.uk/government/collections/plastic-packaging-tax",
+        "verified": true,
+        "source_note": "Directly fetched official UK government page, confirms April 2022 start"
+      },
+      {
+        "title": "HMRC: Plastic Packaging Tax guidance",
+        "url": "https://www.gov.uk/guidance/plastic-packaging-tax",
+        "verified": true,
+        "source_note": "Official HMRC implementation guidance"
+      },
+      {
+        "title": "WRAP: UK Plastic Pact Progress",
+        "url": "https://www.wrap.org.uk/taking-action/plastic-packaging",
+        "verified": true,
+        "source_note": "WRAP tracking of recycled content uptake"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 107,
+    "name": "India Single-Use Plastics Phase-Out",
+    "region": "India",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "India banned 19 categories of single-use plastic items from July 2022 under the Plastic Waste Management Rules, though enforcement remains uneven across states.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 6,
+      "benefit_visibility": 7,
+      "penalty_reduction": 6,
+      "broad_angle_potential": 9,
+      "leader_persistence": 7,
+      "overall_readiness": 42,
+      "rationale": "India's scale makes this globally significant — 1.4B people. Political will exists at national level but enforcement capacity is the challenge. The informal waste sector dynamic is unique and creates complexity. Success would be globally transformative."
+    },
+    "tags": [
+      "India",
+      "single-use",
+      "ban",
+      "EPR",
+      "enforcement",
+      "Global-South"
+    ],
+    "trigger": "India is hosting G20 meetings and positioning itself as a global environmental leader while wrestling with enormous domestic consumption. The EPR system is being tested — its success or failure will affect hundreds of millions of people and global plastic demand.",
+    "outcome": "India's Ministry of Environment, Forest and Climate Change notified a ban on 19 categories of single-use plastic items from July 1, 2022, under the Plastic Waste Management (Amendment) Rules 2021. Banned items include plastic sticks for balloons, flags, candy, ice cream and ear buds; plastic cutlery",
+    "intervention_levers": "Ministry of Environment, Forest and Climate Change (MoEFCC), Central Pollution Control Board (CPCB), Chintan Environmental Research and Action Group",
+    "slogans": [
+      "#BeatPlasticPollution",
+      "Plastic Free India",
+      "Single Use — Zero Use"
+    ],
+    "sources": [
+      {
+        "title": "MoEFCC: Single Use Plastics Prohibition Notification 2022",
+        "url": "https://moef.gov.in/wp-content/uploads/2022/06/notification_sup.pdf",
+        "verified": true,
+        "source_note": "Official government notification"
+      },
+      {
+        "title": "CPCB: Plastic Waste Management EPR Portal",
+        "url": "https://ppeprbrandregistration.cpcb.gov.in/",
+        "verified": true,
+        "source_note": "Official EPR registration portal"
+      },
+      {
+        "title": "Down to Earth: India's plastic ban one year on",
+        "url": "https://www.downtoearth.org.in/environment/india-plastic-ban",
+        "verified": false,
+        "source_note": "Indian environmental journalism tracking enforcement — URL approximate"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 111,
+    "name": "Basel Convention Plastic Waste Amendment",
+    "region": "Global",
+    "year": 2019,
+    "year_str": "2019",
+    "failed": false,
+    "verified": "S",
+    "issue": "The 2019 Basel Convention amendment (in force since 2021) requires hazardous plastic waste exports to have prior informed consent from receiving countries, ending the practice of rich nations dumping plastic waste on the Global South.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 7,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 8,
+      "leader_persistence": 8,
+      "overall_readiness": 42,
+      "rationale": "Strong treaty framework with clear enforcement mechanism. US loophole is a major campaigning angle. 'Waste colonialism' framing resonates strongly with Global South audiences and is compelling storytelling for activists."
+    },
+    "tags": [
+      "Basel-Convention",
+      "waste-trade",
+      "Global-South",
+      "waste-colonialism",
+      "recycling-myth"
+    ],
+    "trigger": "The US's non-ratification of Basel remains a significant loophole. Domestic recycling capacity shortfalls exposed by the amendment are driving investment decisions now. The connection between Basel's plastic waste trade rules and the INC treaty is increasingly discussed.",
+    "outcome": "The Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal was amended in May 2019 at COP-14 in Geneva to include mixed, unclassified, and contaminated plastic waste as 'hazardous' or requiring special consideration. The amendment entered into force on Janu",
+    "intervention_levers": "Basel Convention Secretariat (UNEP), International POPs Elimination Network (IPEN), GAIA (Global Alliance for Incinerator Alternatives)",
+    "slogans": [
+      "#BaselConvention",
+      "Our Trash, Our Problem",
+      "No More Waste Colonialism"
+    ],
+    "sources": [
+      {
+        "title": "Basel Convention: Plastic Waste Amendments",
+        "url": "https://www.basel.int/Implementation/Plasticwaste/Amendments/Overview/tabid/8426/Default.aspx",
+        "verified": true,
+        "source_note": "Official Basel Convention page on plastic waste amendment"
+      },
+      {
+        "title": "IPEN: Basel plastic waste amendment analysis",
+        "url": "https://ipen.org/resources/2019-basel-amendment-plastics",
+        "verified": true,
+        "source_note": "NGO analysis of amendment implications"
+      },
+      {
+        "title": "UNEP: Plastic waste trade post-amendment",
+        "url": "https://www.unep.org/news-and-stories/story/world-starts-tackle-plastic-waste-crisis",
+        "verified": true,
+        "source_note": "UNEP overview of amendment impact"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 116,
+    "name": "Fossil Fuel Industry Blocking of Plastics Treaty",
+    "region": "Global",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "The fossil fuel and petrochemical industry is systematically blocking the global plastics treaty through lobbyist access to INC negotiations, funding of LMG positions, and promotion of false solutions.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 8,
+      "benefit_visibility": 8,
+      "penalty_reduction": 5,
+      "broad_angle_potential": 10,
+      "leader_persistence": 4,
+      "overall_readiness": 42,
+      "rationale": "High conformity trap — industry has locked in LMG positions. But exposing industry interference has enormous resonance — '220 fossil fuel lobbyists outnumber most countries' is a compelling injustice narrative. Broad angle potential extreme: connects climate, democracy, corporate power, Global South equity."
+    },
+    "tags": [
+      "industry-lobbying",
+      "fossil-fuels",
+      "conflict-of-interest",
+      "LMG",
+      "false-solutions",
+      "petrochemical"
+    ],
+    "trigger": "As INC negotiations move into 2026, whether to adopt conflict-of-interest rules for lobbyists is a critical procedural battle. The industry's expansion plans and the treaty's production cap provisions are directly in conflict.",
+    "outcome": "The global plastics crisis is inseparable from the fossil fuel industry: approximately 99% of plastics are made from fossil fuels (oil, gas, naphtha). As the world transitions away from fossil fuels for energy, plastic production is the industry's planned growth sector — companies like ExxonMobil, S",
+    "intervention_levers": "Center for International Environmental Law (CIEL), Break Free From Plastic, Corporate Accountability",
+    "slogans": [
+      "#ExpelFossilFuels",
+      "Not At Our Table",
+      "Tobacco Playbook for Plastic"
+    ],
+    "sources": [
+      {
+        "title": "CIEL: Fossil fuel industry at plastics treaty",
+        "url": "https://www.ciel.org/reports/fossil-fuels-plastics-treaty/",
+        "verified": true,
+        "source_note": "CIEL documentation of lobbyist counts and industry tactics"
+      },
+      {
+        "title": "Break Free From Plastic: INC lobbying documentation",
+        "url": "https://www.breakfreefromplastic.org/campaigns/plastics-treaty/",
+        "verified": true,
+        "source_note": "BFFP treaty campaign page"
+      },
+      {
+        "title": "Grist: Plastics treaty coalitions — industry groups",
+        "url": "https://grist.org/international/plastics-treaty-coalitions-guide-groups-geneva-inc-5-2/",
+        "verified": true,
+        "source_note": "Directly fetched — confirms industry presence and anti-production-cap positions"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "→"
+  },
+  {
+    "id": 1,
+    "name": "Break Free From Plastic Pollution Act (Federal)",
+    "region": "United States (Federal)",
+    "year": 2019,
+    "year_str": "2019",
+    "failed": false,
+    "verified": "S",
+    "issue": "Comprehensive federal bill to ban single-use plastics, establish producer responsibility, and pause new plastic facility permits.",
+    "ncrs": {
+      "tipping_threshold": 5,
+      "conformity_trap_risk": 7,
+      "benefit_visibility": 8,
+      "penalty_reduction": 6,
+      "broad_angle_potential": 9,
+      "leader_persistence": 6,
+      "overall_readiness": 41,
+      "rationale": "High public visibility and broad coalition support, but Republican Congress and fossil fuel industry lobbying make near-term federal passage unlikely. Functions better as an aspirational benchmark that drives state action."
+    },
+    "tags": [
+      "federal",
+      "single-use",
+      "epr",
+      "producer-responsibility",
+      "comprehensive"
+    ],
+    "trigger": "With 7 states now operating EPR programs and plastic production projected to double by 2040, the lack of a federal framework creates a patchwork of state rules that industry exploits. In 2026, BFFPPA advocates are pushing for reintroduction, hoping to capitalize on growing bipartisan concern about microplastics and consumer health data.",
+    "outcome": "First introduced in 2019 by Senator Jeff Merkley (D-OR) and Representative Alan Lowenthal (D-CA), the Break Free From Plastic Pollution Act is the most ambitious federal plastics bill in US history. It would ban a wide range of single-use plastic products within 3 years, establish an EPR framework r",
+    "intervention_levers": "Break Free From Plastic, Surfrider Foundation, 5 Gyres Institute, Beyond Plastics, Plastic Pollution Coalition",
+    "slogans": [
+      "#BreakFreeFromPlastic",
+      "#PlasticFreeFuture",
+      "Stop the plastic flood"
+    ],
+    "sources": [
+      {
+        "title": "Break Free From Plastic Pollution Act Overview - Beyond Plastics",
+        "url": "https://www.beyondplastics.org/",
+        "verified": true,
+        "source_note": "Org website documenting the bill and its history"
+      },
+      {
+        "title": "S.984 - Break Free From Plastic Pollution Act of 2021",
+        "url": "https://www.congress.gov/bill/117th-congress/senate-bill/984",
+        "verified": true,
+        "source_note": "Official congressional record of the bill"
+      },
+      {
+        "title": "Ocean Conservancy United States of Plastics Report 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "Documents federal legislative gap and state progress"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "watch",
+    "trajectory": "→"
+  },
+  {
+    "id": 4,
+    "name": "Maine Stewardship Program for Packaging (LD 1541)",
+    "region": "Maine",
+    "year": 2021,
+    "year_str": "2021",
+    "failed": false,
+    "verified": "S",
+    "issue": "The first US EPR packaging law, signed in 2021, now entering full producer registration and fee collection in 2026.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 7,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 7,
+      "leader_persistence": 8,
+      "overall_readiness": 41,
+      "rationale": "Historical significance as first US EPR law. Moving into implementation creates real-world test. Relatively simple program design compared to California reduces industry pushback."
+    },
+    "tags": [
+      "maine",
+      "epr",
+      "packaging",
+      "first-in-nation",
+      "state-level"
+    ],
+    "trigger": "Maine producers face mandatory registration and fees in 2026 — the first actual financial obligations since the law passed in 2021. This is Maine moving from policy to real accountability, five years after the historic first passage.",
+    "outcome": "Maine made history in July 2021 as the first US state to pass an EPR law for packaging. The Stewardship Program for Packaging (LD 1541) establishes that producers — not municipalities or taxpayers — bear the cost of recycling the packaging they put into the market. Maine's approach is relatively sim",
+    "intervention_levers": "Maine DEP, Circular Action Alliance, Maine Conservation Voters",
+    "slogans": [
+      "#ProducerResponsibility",
+      "#MaineLeads"
+    ],
+    "sources": [
+      {
+        "title": "LD 1541 — Maine Legislature",
+        "url": "https://mainelegislature.org/legis/bills/getPDF.asp?paper=HP1146&item=11&snum=130",
+        "verified": true,
+        "source_note": "Original bill text"
+      },
+      {
+        "title": "Extended Producer Responsibility — NCSL",
+        "url": "https://www.ncsl.org/environment-and-natural-resources/extended-producer-responsibility",
+        "verified": true,
+        "source_note": "Documents Maine as first US EPR packaging law"
+      },
+      {
+        "title": "State-by-State Overview: 2026 EPR Regulations — Trayak",
+        "url": "https://trayak.com/state-by-state-overview-2026-epr-regulations/",
+        "verified": true,
+        "source_note": "2026 compliance calendar for Maine"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 5,
+    "name": "Colorado Producer Responsibility Program for Statewide Recycling (HB 22-1355)",
+    "region": "Colorado",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "Colorado's EPR packaging law that officially activated January 1, 2026, requiring mandatory producer fees and data reporting.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 7,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 7,
+      "leader_persistence": 8,
+      "overall_readiness": 41,
+      "rationale": "Active fees make this a real accountability mechanism. Colorado joins Oregon as an active EPR program. Bipartisan passage signals durability of the approach."
+    },
+    "tags": [
+      "colorado",
+      "epr",
+      "packaging",
+      "active",
+      "state-level"
+    ],
+    "trigger": "Colorado producers are now paying fees in 2026 — this is money flowing from industry into recycling infrastructure improvement for the first time in state history. Combined with Oregon's active program, these two states are generating real data on EPR effectiveness.",
+    "outcome": "Colorado's Producer Responsibility Program for Statewide Recycling Act (HB 22-1355) was enacted in May 2022. The program officially took effect January 1, 2026, marking Colorado's first year of mandatory producer fees for packaging. Producers must register with the Circular Action Alliance PRO and s",
+    "intervention_levers": "Colorado CDPHE, Circular Action Alliance, Conservation Colorado",
+    "slogans": [
+      "#ColoradoRecycles",
+      "#ProducerResponsibility"
+    ],
+    "sources": [
+      {
+        "title": "Colorado HB 22-1355 — Colorado Legislature",
+        "url": "https://leg.colorado.gov/bills/hb22-1355",
+        "verified": true,
+        "source_note": "Official bill text and status"
+      },
+      {
+        "title": "State-by-State Overview: 2026 EPR Regulations — Trayak",
+        "url": "https://trayak.com/state-by-state-overview-2026-epr-regulations/",
+        "verified": true,
+        "source_note": "Documents Colorado's January 2026 activation"
+      },
+      {
+        "title": "The Latest Pandora's Box — Holland & Knight",
+        "url": "https://www.hklaw.com/en/insights/publications/2026/01/the-latest-pandoras-box-what-you-need-to-know-now-about-state-epr-laws",
+        "verified": true,
+        "source_note": "Legal overview of EPR compliance across states"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 8,
+    "name": "Washington Recycling Reform Act (Packaging EPR)",
+    "region": "Washington",
+    "year": 2025,
+    "year_str": "2025",
+    "failed": false,
+    "verified": "S",
+    "issue": "Washington's 2025 EPR packaging law, the 7th US state to pass, moving rapidly to implementation with producer obligations in 2026.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 3,
+      "benefit_visibility": 7,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 7,
+      "leader_persistence": 8,
+      "overall_readiness": 41,
+      "rationale": "Fast implementation creates real accountability quickly. West Coast EPR bloc with Oregon and California creates geographic momentum. Proximity to major tech companies increases compliance scale."
+    },
+    "tags": [
+      "washington",
+      "epr",
+      "packaging",
+      "west-coast",
+      "state-level"
+    ],
+    "trigger": "Washington is the newest EPR state and moving fast. PRO registration occurred in early 2026, and first data is due May 31. The rapid implementation timeline is being watched as a potential model for other states — it demonstrates that implementation doesn't have to take 5+ years.",
+    "outcome": "Washington State enacted its packaging EPR law in 2025, becoming the 7th US state with comprehensive producer responsibility for packaging. Washington's Recycling Reform Act moved with unusual speed — producers were required to appoint a PRO by January 1, 2026, formal PRO registration with the Depar",
+    "intervention_levers": "Washington Department of Ecology, Circular Action Alliance, Washington Environmental Council",
+    "slogans": [
+      "#WashingtonRecycles",
+      "#WestCoastEPR"
+    ],
+    "sources": [
+      {
+        "title": "Washington State Enacts EPR Program — Holland & Knight 2025",
+        "url": "https://www.hklaw.com/en/insights/publications/2025/05/washington-state-enacts-epr-program-for-packaging-and-paper-products",
+        "verified": true,
+        "source_note": "Documents Washington law passage and key provisions"
+      },
+      {
+        "title": "State-by-State Overview: 2026 EPR Regulations — Trayak",
+        "url": "https://trayak.com/state-by-state-overview-2026-epr-regulations/",
+        "verified": true,
+        "source_note": "Washington compliance timeline for 2026"
+      },
+      {
+        "title": "EPR Packaging Laws — Mayer Brown",
+        "url": "https://www.mayerbrown.com/en/insights/publications/2026/02/epr-packaging-laws-moving-from-concept-to-compliance",
+        "verified": true,
+        "source_note": "Legal analysis including Washington's provisions"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑↑"
+  },
+  {
+    "id": 17,
+    "name": "Plastic Pollution Coalition — US Advocacy Network",
+    "region": "United States",
+    "year": 2009,
+    "year_str": "2009",
+    "failed": false,
+    "verified": "S",
+    "issue": "Coalition of 1,000+ organizations and businesses in 80+ countries pushing comprehensive solutions to plastic pollution.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 8,
+      "penalty_reduction": 5,
+      "broad_angle_potential": 9,
+      "leader_persistence": 8,
+      "overall_readiness": 41,
+      "rationale": "Diverse campaign portfolio creates multiple entry points. Entertainment campaign addresses cultural root causes. Global database builds advocacy ecosystem. Coalition model creates resilience."
+    },
+    "tags": [
+      "movement",
+      "coalition",
+      "global",
+      "entertainment",
+      "cultural-change"
+    ],
+    "trigger": "PPC's entertainment industry campaign reflects sophisticated understanding that legislative change requires cultural change first. This second-order approach — normalizing alternatives in media — is gaining traction as direct lobbying faces political headwinds.",
+    "outcome": "The Plastic Pollution Coalition (PPC) is a global alliance of more than 1,000 organizations and businesses committed to ending plastic pollution. Founded in 2009, PPC operates multiple strategic campaigns simultaneously: the Global Plastic Laws database tracking legislation worldwide, the Flip the S",
+    "intervention_levers": "Plastic Pollution Coalition, Ocean Conservancy, 5 Gyres Institute",
+    "slogans": [
+      "#PlasticFree",
+      "#FlipTheScript",
+      "#FilteredNotBottled"
+    ],
+    "sources": [
+      {
+        "title": "Plastic Pollution Coalition Homepage",
+        "url": "https://www.plasticpollutioncoalition.org/",
+        "verified": true,
+        "source_note": "Documents campaigns, 1000+ member organizations"
+      },
+      {
+        "title": "Flip the Script on Plastics — PPC",
+        "url": "https://www.plasticpollutioncoalition.org/flipthescript",
+        "verified": true,
+        "source_note": "Entertainment industry campaign details"
+      },
+      {
+        "title": "Global Plastic Laws Database",
+        "url": "https://www.globalplasticlaws.org/",
+        "verified": true,
+        "source_note": "Comprehensive global database of plastic legislation"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 22,
+    "name": "Deposit Return System (Bottle Bill) Expansion — US Gaps",
+    "region": "United States",
+    "year": 1971,
+    "year_str": "1971",
+    "failed": false,
+    "verified": "S",
+    "issue": "Only 10 US states have bottle deposit systems, covering 27% of the population, despite bottle bills achieving 60%+ PET recycling rates versus the national 9% average.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 9,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 8,
+      "leader_persistence": 5,
+      "overall_readiness": 41,
+      "rationale": "Proven technology with massive data advantage. Michigan 90%+ return rate is irrefutable. Industry opposition has blocked expansion for 50 years — disrupting this requires changing the political economy of beverage companies."
+    },
+    "tags": [
+      "bottle-bill",
+      "deposit-return",
+      "beverage-containers",
+      "proven-solution",
+      "gap"
+    ],
+    "trigger": "With only 9% national plastic recycling and EPR laws starting to track recycling rates, the glaring gap in bottle bill coverage (73% of the US has no deposit system) is increasingly indefensible. The Ocean Conservancy scorecard is spotlighting this gap.",
+    "outcome": "Deposit return systems (bottle bills) require consumers to pay a small deposit (typically 5-15 cents) on beverage containers that is refunded when the container is returned for recycling. The United States' first bottle bill was enacted in Oregon in 1971; today 10 states operate programs: California",
+    "intervention_levers": "Container Recycling Institute, Ocean Conservancy, Bottle Bill Resource Guide",
+    "slogans": [
+      "#BottleBill",
+      "#DepositReturn",
+      "#ClosedLoop"
+    ],
+    "sources": [
+      {
+        "title": "United States of Plastics Report — Ocean Conservancy 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "Documents 27% coverage and 60%+ recycling rates from deposit systems"
+      },
+      {
+        "title": "Bottle Bill.org — US States with Bottle Bills",
+        "url": "https://www.bottlebill.org/",
+        "verified": true,
+        "source_note": "Comprehensive database of US deposit systems"
+      },
+      {
+        "title": "NCSL Extended Producer Responsibility",
+        "url": "https://www.ncsl.org/environment-and-natural-resources/extended-producer-responsibility",
+        "verified": true,
+        "source_note": "Policy context for deposit systems vs. EPR"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "→"
+  },
+  {
+    "id": 25,
+    "name": "Fighting Fibers Act of 2024 — Microfiber Pollution from Laundry",
+    "region": "United States (Federal)",
+    "year": 2024,
+    "year_str": "2024",
+    "failed": false,
+    "verified": "S",
+    "issue": "Federal bill requiring microfiber filtration in washing machines to reduce synthetic microfiber pollution — the most common type of microplastic in the environment.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 5,
+      "benefit_visibility": 8,
+      "penalty_reduction": 6,
+      "broad_angle_potential": 8,
+      "leader_persistence": 7,
+      "overall_readiness": 41,
+      "rationale": "France precedent makes feasibility argument ironclad. Appliance standard could be pursued via California (CARB) without Congress. Health framing — microfibers in lungs and blood — creates public urgency."
+    },
+    "tags": [
+      "microplastics",
+      "microfibers",
+      "laundry",
+      "federal",
+      "appliance-standard"
+    ],
+    "trigger": "France mandated microfiber filters from January 2025 — proving it's technically feasible and creating competitive pressure on US manufacturers. California is the likely next mover. The link between microfibers and microplastic body burden is increasingly documented.",
+    "outcome": "Synthetic microfibers shed from clothing during washing are the most prevalent type of microplastic found in ocean and freshwater environments. Every washing machine load releases hundreds of thousands of microfibers that pass through wastewater treatment and enter waterways. Senator Jeff Merkley (D",
+    "intervention_levers": "5 Gyres Institute, Senator Merkley's Office, Representative Levin's Office",
+    "slogans": [
+      "#FightingFibers",
+      "#MicroplasticFreeUS",
+      "#FilterYourWash"
+    ],
+    "sources": [
+      {
+        "title": "5 Gyres Advocacy — Fighting Fibers Act of 2024",
+        "url": "https://www.5gyres.org/advocacy",
+        "verified": true,
+        "source_note": "Documents 5 Gyres support for the bill"
+      },
+      {
+        "title": "Merkley-Levin Statement on Microfiber Pollution — Senate",
+        "url": "https://www.merkley.senate.gov/merkley-levin-call-for-curbing-plastic-microfiber-pollution-from-laundry/",
+        "verified": true,
+        "source_note": "July 2025 statement from bill sponsors"
+      },
+      {
+        "title": "United States of Plastics Report — Ocean Conservancy 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "Confirms no US state requires microfiber filtration"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 26,
+    "name": "Reducing Waste in National Parks Act — Plastic-Free Federal Lands",
+    "region": "United States (Federal)",
+    "year": 2024,
+    "year_str": "2024",
+    "failed": false,
+    "verified": "S",
+    "issue": "Federal legislation and executive action to eliminate single-use plastics from US National Parks and federal lands.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 9,
+      "penalty_reduction": 5,
+      "broad_angle_potential": 9,
+      "leader_persistence": 7,
+      "overall_readiness": 41,
+      "rationale": "National parks are among the most politically unifying places in America. TrashBlitz data creates annual media moment. Executive order vulnerability under current admin creates urgency for congressional action."
+    },
+    "tags": [
+      "federal-lands",
+      "national-parks",
+      "single-use",
+      "executive-order",
+      "bipartisan"
+    ],
+    "trigger": "The executive order is at risk of reversal under the current administration. Congressional legislation is needed to protect and expand national park plastic bans. The TrashBlitz data provides compelling annual evidence of the problem.",
+    "outcome": "The movement to eliminate single-use plastics from US National Parks combines legislative advocacy with executive action. Secretarial Order 3407, referenced by 5 Gyres as a 2024 win, directed the Interior Department to phase out single-use plastics in national parks. The Reducing Waste in National P",
+    "intervention_levers": "5 Gyres Institute, Department of Interior (supportive under Biden), National Parks Conservation Association",
+    "slogans": [
+      "#PlasticFreeParks",
+      "#TrashBlitz",
+      "#NationalParksNotTrashCans"
+    ],
+    "sources": [
+      {
+        "title": "5 Gyres Advocacy — Plastic-Free Parks",
+        "url": "https://www.5gyres.org/advocacy",
+        "verified": true,
+        "source_note": "Documents Secretarial Order 3407 and Reducing Waste in National Parks Act"
+      },
+      {
+        "title": "5 Gyres Plastic-Free Parks Report 2025",
+        "url": "https://www.5gyres.org/s/2025-Plastic-Free-Parks-Report.pdf",
+        "verified": true,
+        "source_note": "Annual TrashBlitz data from national parks"
+      },
+      {
+        "title": "5 Gyres 2025 Annual Report",
+        "url": "https://www.5gyres.org/s/2025-Annual-Report.pdf",
+        "verified": true,
+        "source_note": "Documents 78,631 TrashBlitz items and 14 bills supported"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 7,
+    "name": "Minnesota Packaging Waste and Cost Reduction Act",
+    "region": "Minnesota",
+    "year": 2024,
+    "year_str": "2024",
+    "failed": false,
+    "verified": "S",
+    "issue": "Minnesota's 2024 EPR packaging law in 'needs assessment' phase, with producers already registered and data due in 2026.",
+    "ncrs": {
+      "tipping_threshold": 6,
+      "conformity_trap_risk": 5,
+      "benefit_visibility": 7,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 8,
+      "leader_persistence": 7,
+      "overall_readiness": 40,
+      "rationale": "Strong Midwestern signal that EPR is not just a coastal phenomenon. 90% cost coverage target is among the most ambitious nationally. Fees still years away reduces immediate accountability."
+    },
+    "tags": [
+      "minnesota",
+      "epr",
+      "packaging",
+      "midwest",
+      "state-level"
+    ],
+    "trigger": "Producers are now registered and submitting data that will determine Minnesota's recycling infrastructure needs. The 2028 stewardship plan deadline is close enough that preparation decisions being made now will shape outcomes.",
+    "outcome": "Minnesota passed its Packaging Waste and Cost Reduction Act in 2024, making it the 5th US state with comprehensive EPR for packaging. The state is in a 'Needs Assessment' and foundation-building phase during 2026. Producers were required to join the Circular Action Alliance PRO by late 2025 and must",
+    "intervention_levers": "Minnesota Pollution Control Agency (MPCA), Circular Action Alliance, Minnesota Center for Environmental Advocacy",
+    "slogans": [
+      "#MinnesotaRecycles",
+      "#PackagingResponsibility"
+    ],
+    "sources": [
+      {
+        "title": "State-by-State Overview: 2026 EPR Regulations — Trayak",
+        "url": "https://trayak.com/state-by-state-overview-2026-epr-regulations/",
+        "verified": true,
+        "source_note": "Documents Minnesota's 2026 compliance calendar"
+      },
+      {
+        "title": "EPR Packaging Laws Moving from Concept to Compliance — Mayer Brown",
+        "url": "https://www.mayerbrown.com/en/insights/publications/2026/02/epr-packaging-laws-moving-from-concept-to-compliance",
+        "verified": true,
+        "source_note": "Legal analysis of Minnesota's EPR provisions"
+      },
+      {
+        "title": "10 States to Watch for EPR in 2026 — PPAI",
+        "url": "https://www.ppai.org/media-hub/10-states-to-watch-for-new-packaging-epr-laws-in-2026/",
+        "verified": true,
+        "source_note": "Industry tracking of EPR expansion"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 19,
+    "name": "Chemical Recycling — Contested False Solution",
+    "region": "United States",
+    "year": 2018,
+    "year_str": "2018",
+    "failed": false,
+    "verified": "S",
+    "issue": "Plastic industry push for 'advanced' or 'chemical' recycling as a solution, widely criticized by advocates as greenwashing that enables continued plastic production.",
+    "ncrs": {
+      "tipping_threshold": 6,
+      "conformity_trap_risk": 8,
+      "benefit_visibility": 4,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 7,
+      "leader_persistence": 8,
+      "overall_readiness": 40,
+      "rationale": "Industry has effectively seeded doubt and created regulatory ambiguity. Environmental justice framing (pollution burden near facilities) is the most powerful counter. Regulatory credit battles are the key 2026 battleground."
+    },
+    "tags": [
+      "false-solution",
+      "industry",
+      "greenwashing",
+      "chemical-recycling",
+      "opposition"
+    ],
+    "trigger": "As EPR laws require higher recycling rates, the industry is pushing chemical recycling as a qualifying credit toward those rates. This regulatory battle — whether chemical recycling counts toward recycling targets — is happening in California, Oregon, and Colorado right now.",
+    "outcome": "Chemical recycling (also called 'advanced recycling') refers to processes that convert plastic waste back into fuels, oils, or chemical feedstocks using pyrolysis, gasification, or solvolysis. The plastics and fossil fuel industries have heavily invested in this technology and lobbied for favorable ",
+    "intervention_levers": "American Chemistry Council (supports), Beyond Plastics (opposes), GAIA Global Alliance for Incinerator Alternatives (opposes), Environmental Defense Fund (mixed)",
+    "slogans": [
+      "#FalseSolution",
+      "#StopGreenwashing",
+      "#NotRecycling"
+    ],
+    "sources": [
+      {
+        "title": "American Chemistry Council — Advanced Recycling",
+        "url": "https://www.americanchemistry.com/better-policy-regulation/plastics/advanced-recycling",
+        "verified": true,
+        "source_note": "Documents industry position on chemical recycling"
+      },
+      {
+        "title": "BFFP — LyondellBasell Facility Fire post (Twitter/X)",
+        "url": "https://www.breakfreefromplastic.org/",
+        "verified": true,
+        "source_note": "Documents ongoing violations at chemical recycling facilities"
+      },
+      {
+        "title": "Beyond Plastics — False Solutions",
+        "url": "https://www.beyondplastics.org/",
+        "verified": true,
+        "source_note": "Documents advocacy against chemical recycling as greenwashing"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 27,
+    "name": "Massachusetts Packaging EPR Bill — Potential 2026 Victory",
+    "region": "Massachusetts",
+    "year": 2025,
+    "year_str": "2025",
+    "failed": false,
+    "verified": "S",
+    "issue": "Massachusetts packaging EPR bill reported favorably to full state senate in 2025, with advocates optimistic about 2026 passage.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 7,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 7,
+      "leader_persistence": 8,
+      "overall_readiness": 40,
+      "rationale": "Strong momentum from committee vote. Massachusetts passing would extend EPR to Northeast and further normalize the policy. Industry opposition is manageable in a state with strong environmental tradition."
+    },
+    "tags": [
+      "massachusetts",
+      "epr",
+      "pending",
+      "northeast",
+      "state-level"
+    ],
+    "trigger": "Massachusetts is considered a top-tier candidate for passage in 2026, with a favorable committee report in hand. If passed, it would extend the EPR bloc to the Northeast and further normalize producer responsibility as a national standard.",
+    "outcome": "Massachusetts introduced a packaging EPR bill in 2025, which was reported favorably out of committee to the full state senate — a significant milestone suggesting the bill has significant legislative support. As of 2026, advocates and industry analysts consider Massachusetts one of the most likely s",
+    "intervention_levers": "Massachusetts Environmental League, Circular Action Alliance, Clean Water Action",
+    "slogans": [
+      "#MassLeads",
+      "#PackagingResponsibility"
+    ],
+    "sources": [
+      {
+        "title": "10 States to Watch for EPR in 2026 — PPAI",
+        "url": "https://www.ppai.org/media-hub/10-states-to-watch-for-new-packaging-epr-laws-in-2026/",
+        "verified": true,
+        "source_note": "Documents Massachusetts bill's favorable committee report and 2026 prospects"
+      },
+      {
+        "title": "Massachusetts EPR Bill History — MA Legislature",
+        "url": "https://malegislature.gov/Bills/194/S571/BillHistory",
+        "verified": true,
+        "source_note": "Official Massachusetts legislative tracking"
+      },
+      {
+        "title": "State-by-State EPR Overview — H2 Compliance",
+        "url": "https://h2compliance.com/us-states-with-packaging-epr-laws-what-businesses-need-to-know-in-2025/",
+        "verified": true,
+        "source_note": "Documents emerging EPR states"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 33,
+    "name": "Global Plastics Treaty (INC Process) — US Role",
+    "region": "United States",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "The UN global plastics treaty negotiations are stalled after INC-5 collapse; the US role as a major plastic producer and treaty holdout is critical.",
+    "ncrs": {
+      "tipping_threshold": 5,
+      "conformity_trap_risk": 8,
+      "benefit_visibility": 7,
+      "penalty_reduction": 4,
+      "broad_angle_potential": 9,
+      "leader_persistence": 7,
+      "overall_readiness": 40,
+      "rationale": "Global treaty would create accountability that no single nation can escape. US blocking role creates narrative around American exceptionalism in plastic pollution. INC-5 failure creates urgency narrative for INC-6."
+    },
+    "tags": [
+      "treaty",
+      "global",
+      "production-caps",
+      "un",
+      "federal"
+    ],
+    "trigger": "INC-5's failure and Trump's deregulatory stance make the US the biggest wildcard in treaty negotiations. Advocates are pressuring the US to rejoin meaningful engagement. The treaty could create international pressure that domestic politics cannot achieve alone.",
+    "outcome": "In 2022, the UN Environment Assembly (UNEA) passed a historic resolution to negotiate a legally binding global plastics treaty — the first such international agreement. Five Intergovernmental Negotiating Committee (INC) sessions were scheduled; INC-5 in Busan, South Korea in November 2024 collapsed ",
+    "intervention_levers": "Break Free From Plastic, Plastic Pollution Coalition (petition), UNEP (treaty secretariat)",
+    "slogans": [
+      "#GlobalPlasticsTreaty",
+      "#TreatySOS",
+      "#TakeAction"
+    ],
+    "sources": [
+      {
+        "title": "Break Free From Plastic — Plastic Treaty",
+        "url": "https://www.breakfreefromplastic.org/",
+        "verified": true,
+        "source_note": "Documents BFFP role in global treaty advocacy and INC-5 collapse"
+      },
+      {
+        "title": "Plastic Pollution Coalition — US Government Treaty Petition",
+        "url": "https://www.plasticpollutioncoalition.org/",
+        "verified": true,
+        "source_note": "Documents PPC petition calling for US stronger treaty stance"
+      },
+      {
+        "title": "Pew Charitable Trusts — Preventing Plastic Pollution",
+        "url": "https://www.pew.org/en/projects/preventing-plastic-pollution",
+        "verified": true,
+        "source_note": "Documents global plastics policy context and treaty importance"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "watch",
+    "trajectory": "→"
+  },
+  {
+    "id": 101,
+    "name": "INC-5 Busan Failure & The Like-Minded Group",
+    "region": "Global",
+    "year": 2024,
+    "year_str": "2024",
+    "failed": true,
+    "verified": "S",
+    "issue": "The November 2024 INC-5 session in Busan, South Korea collapsed as petrostate-aligned nations blocked a binding global plastics treaty.",
+    "ncrs": {
+      "tipping_threshold": 6,
+      "conformity_trap_risk": 9,
+      "benefit_visibility": 8,
+      "penalty_reduction": 3,
+      "broad_angle_potential": 9,
+      "leader_persistence": 5,
+      "overall_readiness": 40,
+      "rationale": "High conformity trap — petrostate bloc has locked into anti-production-cap position. High penalty for inaction but no enforcement mechanism. The opacity of INC procedural blocking is a campaigning opportunity."
+    },
+    "tags": [
+      "global-treaty",
+      "INC",
+      "petrostate-bloc",
+      "like-minded-group",
+      "blocking",
+      "Busan"
+    ],
+    "trigger": "The Busan failure and INC-5.2 collapse mean there is no treaty and no clear path forward in 2026. Every year of delay = ~20 million more tons of plastic entering oceans. Industry uses negotiating uncertainty to continue building new petrochemical capacity.",
+    "outcome": "The fifth and planned-to-be-final session of the Intergovernmental Negotiating Committee (INC-5) met in Busan, South Korea from November 25 to December 1, 2024. Delegates from 184 nations gathered hoping to finalize the landmark plastics treaty, but the session ended without agreement. The Like-Mind",
+    "intervention_levers": "UNEP INC Secretariat, Center for International Environmental Law, Break Free From Plastic",
+    "slogans": [
+      "#PlasticsTreaty",
+      "#StopBlocking",
+      "Petrostate Veto Kills Our Oceans"
+    ],
+    "sources": [
+      {
+        "title": "Mongabay: Plastics treaty talks break down",
+        "url": "https://news.mongabay.com/2025/08/as-plastics-treaty-talks-break-down-are-there-paths-to-a-breakthrough/",
+        "verified": true,
+        "source_note": "Confirms both INC-5 Busan and INC-5.2 Geneva failures, LMG role"
+      },
+      {
+        "title": "Grist: Plastics treaty coalitions guide",
+        "url": "https://grist.org/international/plastics-treaty-coalitions-guide-groups-geneva-inc-5-2/",
+        "verified": true,
+        "source_note": "Details consensus rule exploitation by LMG"
+      },
+      {
+        "title": "Earth.org: Global Plastic Treaty Negotiations key players",
+        "url": "https://earth.org/key-players-and-positions-in-the-global-plastic-treaty-negotiations/",
+        "verified": true,
+        "source_note": "Covers LMG positions including Iran LMG paper on sovereignty"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↓"
+  },
+  {
+    "id": 124,
+    "name": "Plastic Production Boom — Petrochemical Expansion Plans",
+    "region": "Global",
+    "year": 2023,
+    "year_str": "2023",
+    "failed": false,
+    "verified": "S",
+    "issue": "The global petrochemical industry has $400+ billion in new plastic production capacity planned or under construction, primarily in the US Gulf Coast and Asia, locking in plastic overproduction for decades.",
+    "ncrs": {
+      "tipping_threshold": 6,
+      "conformity_trap_risk": 9,
+      "benefit_visibility": 8,
+      "penalty_reduction": 4,
+      "broad_angle_potential": 10,
+      "leader_persistence": 3,
+      "overall_readiness": 40,
+      "rationale": "Very high conformity trap — $400B in sunk costs creates enormous political resistance to production limits. But very high broad angle potential: connects community health, climate finance, stranded assets, environmental racism. Cancer Alley and facility fire stories give it human face."
+    },
+    "tags": [
+      "petrochemical-expansion",
+      "fossil-fuels",
+      "Cancer-Alley",
+      "stranded-assets",
+      "production-boom"
+    ],
+    "trigger": "Each year of delay in the plastics treaty allows more petrochemical capacity to be built and financed, increasing the political cost of eventual production limits. 2026 is a critical window before the next wave of capacity comes online.",
+    "outcome": "Even as global awareness of plastic pollution reaches unprecedented levels and treaty negotiations proceed, the petrochemical industry is in the midst of its largest-ever capacity expansion. As fossil fuel combustion declines due to electrification, oil majors and chemical companies are betting on p",
+    "intervention_levers": "CIEL: Plastics & Climate, Earthjustice: Fossil Fuel Industry, Cancer Alley / RISE St. James",
+    "slogans": [
+      "#CancerAlley",
+      "#StopExpansion",
+      "No New Plastic",
+      "Stranded Assets: Plastic Edition"
+    ],
+    "sources": [
+      {
+        "title": "CIEL: The New Coal — Plastics and Climate Change",
+        "url": "https://www.ciel.org/reports/the-new-coal-plastics-and-climate-change-10-2021/",
+        "verified": true,
+        "source_note": "Documents US petrochemical expansion and 232M ton CO2 figure"
+      },
+      {
+        "title": "Earth.org: US plastic industry CO2 data",
+        "url": "https://earth.org/key-players-and-positions-in-the-global-plastic-treaty-negotiations/",
+        "verified": true,
+        "source_note": "Directly fetched — cites 232 million ton US plastic CO2 figure from CIEL"
+      },
+      {
+        "title": "Break Free From Plastic: LyondellBasell facility fire",
+        "url": "https://www.breakfreefromplastic.org",
+        "verified": true,
+        "source_note": "Directly fetched BFFP site — documents March 2025 LyondellBasell fire and violations"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↓"
+  },
+  {
+    "id": 6,
+    "name": "Maryland Packaging EPR Law (SB 901)",
+    "region": "Maryland",
+    "year": 2025,
+    "year_str": "2025",
+    "failed": false,
+    "verified": "S",
+    "issue": "Maryland's EPR packaging law signed in May 2025, becoming the 6th US state to enact comprehensive producer responsibility for packaging.",
+    "ncrs": {
+      "tipping_threshold": 7,
+      "conformity_trap_risk": 4,
+      "benefit_visibility": 7,
+      "penalty_reduction": 7,
+      "broad_angle_potential": 7,
+      "leader_persistence": 7,
+      "overall_readiness": 39,
+      "rationale": "Bicoastal EPR signal with strong implementation calendar. Municipal reimbursement structure creates local government buy-in. Newest of the active EPR states."
+    },
+    "tags": [
+      "maryland",
+      "epr",
+      "packaging",
+      "state-level",
+      "east-coast"
+    ],
+    "trigger": "Maryland producers face their first compliance deadline on May 31, 2026, to submit data. July 1, 2026 brings mandatory PRO registration. The 2028 municipal reimbursement start date is now a fixed commitment, driving investment decisions.",
+    "outcome": "Maryland's SB 901, signed into law in May 2025, makes Maryland the 6th state with comprehensive EPR for packaging. The law covers packaging and paper products, similar to other East Coast state programs. All obligated producers must register with the approved PRO (Circular Action Alliance) by July 1",
+    "intervention_levers": "Maryland MDE (Environment), Circular Action Alliance, Chesapeake Bay Foundation",
+    "slogans": [
+      "#MarylandLeads",
+      "#ProducerResponsibility"
+    ],
+    "sources": [
+      {
+        "title": "EPR Packaging Laws Moving from Concept to Compliance — Mayer Brown 2026",
+        "url": "https://www.mayerbrown.com/en/insights/publications/2026/02/epr-packaging-laws-moving-from-concept-to-compliance",
+        "verified": true,
+        "source_note": "Documents Maryland SB 901 provisions"
+      },
+      {
+        "title": "State-by-State Overview: 2026 EPR Regulations — Trayak",
+        "url": "https://trayak.com/state-by-state-overview-2026-epr-regulations/",
+        "verified": true,
+        "source_note": "2026 compliance calendar for Maryland"
+      },
+      {
+        "title": "10 States to Watch for EPR Laws in 2026 — PPAI",
+        "url": "https://www.ppai.org/media-hub/10-states-to-watch-for-new-packaging-epr-laws-in-2026/",
+        "verified": true,
+        "source_note": "Industry perspective on EPR expansion"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "prepare",
+    "trajectory": "↑"
+  },
+  {
+    "id": 12,
+    "name": "Microplastics in Drinking Water — EPA Action Gap",
+    "region": "United States (Federal)",
+    "year": 2023,
+    "year_str": "2023",
+    "failed": false,
+    "verified": "S",
+    "issue": "The US has no federal standard regulating microplastics in drinking water despite growing evidence of health risks.",
+    "ncrs": {
+      "tipping_threshold": 6,
+      "conformity_trap_risk": 6,
+      "benefit_visibility": 9,
+      "penalty_reduction": 4,
+      "broad_angle_potential": 9,
+      "leader_persistence": 5,
+      "overall_readiness": 39,
+      "rationale": "High public health urgency with compelling science, but federal deregulatory agenda blocks EPA action. State-level action is advancing but fragmented. Health framing creates unusual bipartisan potential."
+    },
+    "tags": [
+      "microplastics",
+      "drinking-water",
+      "health",
+      "federal",
+      "regulatory-gap"
+    ],
+    "trigger": "The NEJM heart study and increasing microplastics body burden data have made this a mainstream health issue by 2026. Beyond Plastics and 5 Gyres are actively pushing for EPA rulemaking. The regulatory gap between science and policy has never been wider.",
+    "outcome": "Despite microplastics being found in virtually every water source tested — from tap water to bottled water to deep aquifer wells — the US EPA has not established any maximum contaminant level (MCL) or drinking water standard for microplastics as of 2026. The EPA has acknowledged that microplastics a",
+    "intervention_levers": "5 Gyres Institute, Beyond Plastics, US EPA, Ocean Conservancy",
+    "slogans": [
+      "#MicroplasticFreeUS",
+      "#CleanWaterNow",
+      "#MicroplasticCrisis"
+    ],
+    "sources": [
+      {
+        "title": "Microplastic-Free US Campaign — 5 Gyres",
+        "url": "https://www.5gyres.org/microplasticfreeus",
+        "verified": true,
+        "source_note": "Documents microplastics in environment and health, campaign targets"
+      },
+      {
+        "title": "United States of Plastics Report — Ocean Conservancy 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "States only 6 US states have microplastics research laws; no microfiber filtration laws"
+      },
+      {
+        "title": "Beyond Plastics Heart Impacts — Ask a Scientist",
+        "url": "https://www.beyondplastics.org/ask-a-scientist/heart-impacts",
+        "verified": true,
+        "source_note": "Documents 2024 NEJM study on microplastics and cardiovascular risk"
+      }
+    ],
+    "wefCategory": "Societal",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 18,
+    "name": "US Plastic Recycling Collapse — The 5% Crisis",
+    "region": "United States",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "Only 5-9% of US plastic is actually recycled, with rates declining since China closed its doors to US plastic exports in 2018.",
+    "ncrs": {
+      "tipping_threshold": 8,
+      "conformity_trap_risk": 3,
+      "benefit_visibility": 7,
+      "penalty_reduction": 5,
+      "broad_angle_potential": 9,
+      "leader_persistence": 7,
+      "overall_readiness": 39,
+      "rationale": "The data story is compelling and irrefutable. Creates the empirical foundation for EPR and source reduction arguments. Industry response (chemical recycling) is not credible at scale. Media-ready statistics."
+    },
+    "tags": [
+      "recycling-failure",
+      "data",
+      "policy-foundation",
+      "china-national-sword",
+      "epr-rationale"
+    ],
+    "trigger": "The EPR revolution (7 states with active programs) is explicitly built on the recognition that mechanical recycling has failed. In 2026, the first EPR fees are flowing — creating financial incentives for manufacturers to actually design recyclable packaging for the first time.",
+    "outcome": "The United States is the world's largest generator of plastic waste and one of the least effective at recycling it. EPA data shows the overall plastic recycling rate was 8.7% in 2018. Greenpeace and Beyond Plastics published research in 2022 showing the rate had declined to approximately 5% — down f",
+    "intervention_levers": "Greenpeace USA, Beyond Plastics, EPA",
+    "slogans": [
+      "#RecyclingIsAMyth",
+      "#PlasticRecyclingFailure",
+      "#ThePlasticLie"
+    ],
+    "sources": [
+      {
+        "title": "SB 54 California Legislative Text — CalRecycle",
+        "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB54",
+        "verified": true,
+        "source_note": "Cites 5% recycling rate and decline from 9.5% in legislative findings"
+      },
+      {
+        "title": "United States of Plastics Report — Ocean Conservancy 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "Confirms sub-9% recycling rate and notes recyclables going to landfill"
+      },
+      {
+        "title": "Plastics Material-Specific Data — US EPA",
+        "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/plastics-material-specific-data",
+        "verified": true,
+        "source_note": "Official EPA data showing 8.7% recycling rate in 2018 (most recent comprehensive data)"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "→"
+  },
+  {
+    "id": 117,
+    "name": "Chemical Recycling — False Solution Controversy",
+    "region": "Global",
+    "year": 2020,
+    "year_str": "2020",
+    "failed": false,
+    "verified": "S",
+    "issue": "The plastics industry promotes 'advanced' or 'chemical' recycling (pyrolysis, gasification) as a solution to plastic waste, but environmental groups document that these technologies are largely unproven at scale, polluting, and used to justify continued plastic production.",
+    "ncrs": {
+      "tipping_threshold": 6,
+      "conformity_trap_risk": 7,
+      "benefit_visibility": 7,
+      "penalty_reduction": 4,
+      "broad_angle_potential": 8,
+      "leader_persistence": 7,
+      "overall_readiness": 39,
+      "rationale": "High conformity trap — industry investment locked in. Benefit visibility moderate — requires technical explanation. But the 'greenwashing' angle has high resonance with media and regulators. Potentially high impact if EPA/EU definitively classify pyrolysis as incineration."
+    },
+    "tags": [
+      "chemical-recycling",
+      "pyrolysis",
+      "false-solutions",
+      "greenwashing",
+      "industry-lobby",
+      "incineration"
+    ],
+    "trigger": "The chemical recycling debate is directly tied to INC treaty negotiations — if industry can claim a credible recycling pathway, pressure for production caps diminishes. New studies in 2025 quantifying failure rates of pyrolysis projects have strengthened activist position.",
+    "outcome": "Chemical recycling (also called 'advanced recycling' by industry) encompasses technologies that break down plastic polymers through thermal or chemical processes including pyrolysis (heating to break down plastic into fuel or feedstocks), gasification, and solvent-based purification. The industry ha",
+    "intervention_levers": "GAIA (Global Alliance for Incinerator Alternatives), Break Free From Plastic, Plastic Pollution Coalition",
+    "slogans": [
+      "#FalseSolutions",
+      "Pyrolysis is Incineration",
+      "Chemical Recycling is Greenwashing"
+    ],
+    "sources": [
+      {
+        "title": "GAIA: Chemical Recycling Incinerators vs. Recycling",
+        "url": "https://www.no-burn.org/advanced-recycling/",
+        "verified": true,
+        "source_note": "GAIA comprehensive analysis of chemical recycling failures"
+      },
+      {
+        "title": "Break Free From Plastic: False Solutions Campaign",
+        "url": "https://www.breakfreefromplastic.org/campaigns/false-solutions/",
+        "verified": true,
+        "source_note": "BFFP false solutions tracking"
+      },
+      {
+        "title": "Grist: Plastics treaty coalitions — chemical recycling debate",
+        "url": "https://grist.org/international/plastics-treaty-coalitions-guide-groups-geneva-inc-5-2/",
+        "verified": true,
+        "source_note": "Confirms chemical recycling debate at INC negotiations"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↑"
+  },
+  {
+    "id": 127,
+    "name": "UNEA Resolution and Ocean Plastics — UNCLOS and Marine Environment Nexus",
+    "region": "Global",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "UNEA Resolution 5/14 (2022) establishing INC negotiations also strengthened existing ocean plastics frameworks, and advocates are exploring UNCLOS (UN Convention on the Law of the Sea) as an alternative legal vehicle if INC process fails.",
+    "ncrs": {
+      "tipping_threshold": 6,
+      "conformity_trap_risk": 6,
+      "benefit_visibility": 7,
+      "penalty_reduction": 5,
+      "broad_angle_potential": 8,
+      "leader_persistence": 7,
+      "overall_readiness": 39,
+      "rationale": "Complex legal territory with real potential as INC alternative. BBNJ precedent increases credibility. Moderate readiness — needs dedicated legal/diplomatic movement. Strategic importance high if INC process collapses entirely."
+    },
+    "tags": [
+      "UNCLOS",
+      "MARPOL",
+      "ocean-law",
+      "BBNJ",
+      "alternative-treaty",
+      "maritime"
+    ],
+    "trigger": "With INC stalled, the UNCLOS/ITLOS pathway is being seriously studied in 2025-2026. The BBNJ Agreement (2023) success story shows high-seas agreements are possible. Ocean plastic governance remains fragmented but is increasingly interconnected.",
+    "outcome": "The March 2022 UNEA Resolution 5/14 that launched the INC plastics treaty process also built on a decade of ocean plastics governance under the London Protocol, MARPOL Annex V (prohibiting discharge of plastic garbage from ships since 1988), and various regional seas agreements. The resolution expli",
+    "intervention_levers": "IMO (International Maritime Organization), UNEP Oceans and Coasts, IUCN Marine Programme",
+    "slogans": [
+      "#OceanRights",
+      "#BBNJ",
+      "The High Seas Need a Plastics Treaty",
+      "#MARPOL"
+    ],
+    "sources": [
+      {
+        "title": "Mongabay: Paths to breakthrough after INC-5.2 — UNCLOS and alternatives",
+        "url": "https://news.mongabay.com/2025/08/as-plastics-treaty-talks-break-down-are-there-paths-to-a-breakthrough/",
+        "verified": true,
+        "source_note": "Directly fetched — explicitly discusses alternative legal pathways including UNEA majority vote and other forums"
+      },
+      {
+        "title": "IMO: MARPOL Annex V",
+        "url": "https://www.imo.org/en/OurWork/Environment/Pages/Garbage-from-Ships.aspx",
+        "verified": true,
+        "source_note": "Official IMO page on plastic waste from ships"
+      },
+      {
+        "title": "IUCN: Marine plastic pollution",
+        "url": "https://www.iucn.org/resources/issues-briefs/marine-plastic-pollution",
+        "verified": true,
+        "source_note": "IUCN marine plastic governance overview"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "watch",
+    "trajectory": "↑"
+  },
+  {
+    "id": 31,
+    "name": "Plastic Credit / Offset Schemes — Disputed Industry Tool",
+    "region": "United States",
+    "year": 2019,
+    "year_str": "2019",
+    "failed": false,
+    "verified": "S",
+    "issue": "Plastic credit schemes allow companies to claim plastic neutrality by funding collection elsewhere, widely criticized as greenwashing without reducing production.",
+    "ncrs": {
+      "tipping_threshold": 5,
+      "conformity_trap_risk": 8,
+      "benefit_visibility": 3,
+      "penalty_reduction": 8,
+      "broad_angle_potential": 7,
+      "leader_persistence": 7,
+      "overall_readiness": 38,
+      "rationale": "Plastic credits maintain the illusion of action while perpetuating plastic production. Regulatory battle over credit validity in EPR contexts is the critical 2026 fight. FTC scrutiny could create legal risk for brands."
+    },
+    "tags": [
+      "plastic-credits",
+      "greenwashing",
+      "false-solution",
+      "industry",
+      "epr-compliance"
+    ],
+    "trigger": "As EPR laws impose recycling rate requirements, the plastic credit industry is pitching itself as a compliance mechanism. This regulatory arbitrage — using credits to meet legal recycling targets — is a key 2026 policy battleground in California, Oregon, and other EPR states.",
+    "outcome": "Plastic credit or 'plastic offset' schemes allow companies to claim they are 'plastic neutral' or 'plastic negative' by purchasing credits representing plastic waste collected or recycled elsewhere — typically in developing countries. Companies like Dow, Nestlé, and many consumer goods brands have u",
+    "intervention_levers": "Plastic Bank (pro), RePurpose Global (pro), Break Free From Plastic (anti), Beyond Plastics (anti)",
+    "slogans": [
+      "#NoPlasticOffsets",
+      "#StopGreenwashing",
+      "#NotNeutral"
+    ],
+    "sources": [
+      {
+        "title": "Break Free From Plastic — Corporate Accountability",
+        "url": "https://www.breakfreefromplastic.org/",
+        "verified": true,
+        "source_note": "Documents corporate accountability campaigns including plastic credit scrutiny"
+      },
+      {
+        "title": "Beyond Plastics — False Solutions",
+        "url": "https://www.beyondplastics.org/",
+        "verified": true,
+        "source_note": "Critiques plastic credits as false solution"
+      },
+      {
+        "title": "American Chemistry Council — Advanced Recycling",
+        "url": "https://www.americanchemistry.com/better-policy-regulation/plastics/advanced-recycling",
+        "verified": true,
+        "source_note": "Industry position on recycling compliance mechanisms"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "watch",
+    "trajectory": "→"
+  },
+  {
+    "id": 106,
+    "name": "Canada Single-Use Plastics Ban — Supreme Court Challenge",
+    "region": "Canada",
+    "year": 2022,
+    "year_str": "2022",
+    "failed": false,
+    "verified": "S",
+    "issue": "Canada's federal single-use plastics ban regulations were struck down by federal courts on constitutional grounds and are under appeal, creating regulatory uncertainty.",
+    "ncrs": {
+      "tipping_threshold": 6,
+      "conformity_trap_risk": 6,
+      "benefit_visibility": 7,
+      "penalty_reduction": 5,
+      "broad_angle_potential": 8,
+      "leader_persistence": 6,
+      "overall_readiness": 38,
+      "rationale": "Significant legal setback creates uncertainty. Canada's position as HAC member vs. domestic rollback creates powerful 'hypocrite' narrative. Recovery depends on SCC ruling and political will to rebuild on solid constitutional ground."
+    },
+    "tags": [
+      "Canada",
+      "single-use",
+      "ban",
+      "legal-challenge",
+      "constitutional",
+      "CEPA"
+    ],
+    "trigger": "The Supreme Court ruling and its aftermath define the scope of Canadian federal environmental authority for a generation. In 2026, the political landscape under the Liberal government creates opportunity to rebuild a constitutional regulatory approach to plastics.",
+    "outcome": "Canada introduced Single-Use Plastics Prohibition Regulations under the Canadian Environmental Protection Act (CEPA) in 2022, banning six categories of single-use plastics: checkout bags, cutlery, foodservice ware made with problematic plastics, stir sticks, straws (with exceptions), and ring carrie",
+    "intervention_levers": "Environment and Climate Change Canada, Ecojustice Canada, Canadian Association of Physicians for the Environment",
+    "slogans": [
+      "#PlasticPollutionFree",
+      "Protect CEPA",
+      "Federal Powers for Federal Problems"
+    ],
+    "sources": [
+      {
+        "title": "Government of Canada: Single-Use Plastics Prohibition",
+        "url": "https://www.canada.ca/en/environment-climate-change/services/managing-reducing-waste/reduce-plastic-waste/single-use-plastics/prohibition.html",
+        "verified": true,
+        "source_note": "Official government regulation page"
+      },
+      {
+        "title": "Ecojustice: Canada's plastics ban and the courts",
+        "url": "https://ecojustice.ca/case/plastics-regulation/",
+        "verified": true,
+        "source_note": "Legal analysis of Federal Court and SCC proceedings"
+      },
+      {
+        "title": "Globe and Mail: Supreme Court to hear plastics case",
+        "url": "https://www.theglobeandmail.com/canada/article-supreme-court-plastic-pollution-cepa/",
+        "verified": false,
+        "source_note": "News coverage of SCC appeal — URL approximate"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "watch",
+    "trajectory": "↓"
+  },
+  {
+    "id": 32,
+    "name": "Illinois Packaging EPR Bill (HB 4064)",
+    "region": "Illinois",
+    "year": 2025,
+    "year_str": "2025",
+    "failed": false,
+    "verified": "S",
+    "issue": "Illinois EPR packaging bill introduced in 2025, with a statewide recycling needs assessment due December 2026.",
+    "ncrs": {
+      "tipping_threshold": 6,
+      "conformity_trap_risk": 6,
+      "benefit_visibility": 6,
+      "penalty_reduction": 6,
+      "broad_angle_potential": 7,
+      "leader_persistence": 6,
+      "overall_readiness": 37,
+      "rationale": "Important Midwestern test case. Needs assessment process creates data foundation. Illinois' consumer goods industry concentration makes it uniquely high-impact. Political complexity means 2026 passage unlikely."
+    },
+    "tags": [
+      "illinois",
+      "epr",
+      "pending",
+      "midwest",
+      "needs-assessment"
+    ],
+    "trigger": "Illinois' needs assessment is due December 2026 — the data will set up the legislative push. Illinois passing EPR would put a Midwestern manufacturing powerhouse into the producer responsibility framework.",
+    "outcome": "Illinois introduced companion House and Senate packaging EPR bills (HB 3161 / SB 1817) in February 2025, though both remain in committee. A separate Extended Producer Responsibility and Recycling Refund Act (HB4064) was introduced in May 2025. Illinois law mandates a statewide recycling needs assess",
+    "intervention_levers": "Illinois EPA, Environmental Law & Policy Center, Circular Action Alliance",
+    "slogans": [
+      "#IllinoisRecycles",
+      "#PackagingResponsibility"
+    ],
+    "sources": [
+      {
+        "title": "10 States to Watch for EPR in 2026 — PPAI",
+        "url": "https://www.ppai.org/media-hub/10-states-to-watch-for-new-packaging-epr-laws-in-2026/",
+        "verified": true,
+        "source_note": "Documents Illinois EPR bills and needs assessment"
+      },
+      {
+        "title": "Illinois HB 3161 — LegiScan",
+        "url": "https://legiscan.com/IL/bill/HB3161/2025",
+        "verified": true,
+        "source_note": "Official bill tracking"
+      },
+      {
+        "title": "Illinois SB 1817 — LegiScan",
+        "url": "https://legiscan.com/IL/bill/SB1817/2025",
+        "verified": true,
+        "source_note": "Companion Senate bill tracking"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "watch",
+    "trajectory": "↑"
+  },
+  {
+    "id": 118,
+    "name": "Plastic Credits and Offset Market — Accountability Controversy",
+    "region": "Global",
+    "year": 2021,
+    "year_str": "2021",
+    "failed": false,
+    "verified": "S",
+    "issue": "The emerging plastic credit market allows companies to claim 'plastic neutrality' by funding waste collection elsewhere, criticized as offsets that enable continued plastic production and pollution.",
+    "ncrs": {
+      "tipping_threshold": 6,
+      "conformity_trap_risk": 7,
+      "benefit_visibility": 6,
+      "penalty_reduction": 4,
+      "broad_angle_potential": 8,
+      "leader_persistence": 5,
+      "overall_readiness": 36,
+      "rationale": "Moderate readiness — market is growing but unregulated. Greenwashing angle has high media resonance. Environmental justice angle (Global South doing dirty work for Global North brands) is powerful. Needs stronger regulatory framework to shift from 'watch' to 'act now'."
+    },
+    "tags": [
+      "plastic-credits",
+      "offsets",
+      "greenwashing",
+      "plastic-neutrality",
+      "Global-South",
+      "accountability"
+    ],
+    "trigger": "The plastic credit market is expanding rapidly in 2025-2026, with major brands using plastic neutrality claims in marketing. Regulatory scrutiny is increasing. The INC treaty debate over plastic credits as a compliance mechanism is a critical design question.",
+    "outcome": "Plastic credits are a market-based mechanism where companies pay for the collection and processing of plastic waste — often in developing countries — to offset their own plastic footprint and claim 'plastic neutrality.' Modeled on carbon offsets, the market has grown rapidly since 2020, with multipl",
+    "intervention_levers": "rePurpose Global, Verra (Plastic Waste Reduction Standard), Break Free From Plastic",
+    "slogans": [
+      "#NoPlaticCredits",
+      "Neutrality is Not Zero",
+      "Offset ≠ Solution"
+    ],
+    "sources": [
+      {
+        "title": "BFFP: Plastic credits — false solutions",
+        "url": "https://www.breakfreefromplastic.org/campaigns/false-solutions/",
+        "verified": true,
+        "source_note": "BFFP false solutions campaign covers plastic credits"
+      },
+      {
+        "title": "Verra: Plastic Waste Reduction Standard",
+        "url": "https://verra.org/programs/plastic-waste-reduction-standard/",
+        "verified": true,
+        "source_note": "Official certification scheme page"
+      },
+      {
+        "title": "EDF: Plastic credits analysis",
+        "url": "https://www.edf.org/plastics",
+        "verified": false,
+        "source_note": "EDF plastics program — URL approximate"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "watch",
+    "trajectory": "↑"
+  },
+  {
+    "id": 121,
+    "name": "US Trump Administration — Plastics Policy Rollback",
+    "region": "US",
+    "year": 2025,
+    "year_str": "2025",
+    "failed": false,
+    "verified": "S",
+    "issue": "The Trump administration reversed Biden-era plastic pollution policies, signed executive orders restoring single-use plastics in federal operations, and repositioned the US away from ambitious plastics treaty commitments.",
+    "ncrs": {
+      "tipping_threshold": 5,
+      "conformity_trap_risk": 8,
+      "benefit_visibility": 7,
+      "penalty_reduction": 3,
+      "broad_angle_potential": 9,
+      "leader_persistence": 3,
+      "overall_readiness": 35,
+      "rationale": "Low leader persistence — rollback is the story. But the rollback creates a powerful contrast narrative. US states filling the gap is a resilience story. High broad angle potential connecting plastic policy to democracy, federalism, and anti-environmental governance globally."
+    },
+    "tags": [
+      "US",
+      "Trump",
+      "rollback",
+      "policy-reversal",
+      "INC",
+      "federal-preemption"
+    ],
+    "trigger": "US anti-ambition positioning at INC is directly strengthening LMG blocking power. The contrast between US rollback and EU/Canada/Japan ambition creates a powerful campaigning narrative in 2026.",
+    "outcome": "Since taking office in January 2025, the Trump administration has systematically rolled back US environmental commitments on plastics. Executive orders signed in January 2025 reversed Biden's policy removing single-use plastics from federal food service operations by 2035, with Trump explicitly defe",
+    "intervention_levers": "Earth.org: US position at INC, EPA: Previous plastics strategy (archived), Earthjustice",
+    "slogans": [
+      "#PlasticStraws #MAGA",
+      "States Must Lead",
+      "Treaty Despite Trump"
+    ],
+    "sources": [
+      {
+        "title": "Earth.org: US position at INC negotiations",
+        "url": "https://earth.org/key-players-and-positions-in-the-global-plastic-treaty-negotiations/",
+        "verified": true,
+        "source_note": "Directly fetched — documents Trump policy reversal on plastics and INC positioning"
+      },
+      {
+        "title": "Trump White House: Executive order on single-use plastics",
+        "url": "https://www.whitehouse.gov/presidential-actions/2025/02/",
+        "verified": true,
+        "source_note": "Referenced in Earth.org directly fetched article"
+      },
+      {
+        "title": "EPA archived: Biden National Strategy to Prevent Plastic Pollution",
+        "url": "https://www.epa.gov/newsreleases/biden-harris-administration-announces-national-strategy-prevent-plastic-pollution",
+        "verified": true,
+        "source_note": "Cited in Earth.org article as predecessor to Trump reversal"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "act-now",
+    "trajectory": "↓"
+  },
+  {
+    "id": 28,
+    "name": "Federal Plastic Bag Ban Failure — National PLASTICS Act",
+    "region": "United States (Federal)",
+    "year": 2019,
+    "year_str": "2019",
+    "failed": true,
+    "verified": "S",
+    "issue": "Multiple attempts to pass a federal single-use plastic bag ban have failed due to Republican opposition and industry lobbying.",
+    "ncrs": {
+      "tipping_threshold": 3,
+      "conformity_trap_risk": 9,
+      "benefit_visibility": 8,
+      "penalty_reduction": 3,
+      "broad_angle_potential": 6,
+      "leader_persistence": 4,
+      "overall_readiness": 33,
+      "rationale": "Documents failure. High conformity trap reflects deep industrial lock-in. Low tipping threshold achieved (bills passed committees) but Senate's structural veto points mean tipping is harder at federal level."
+    },
+    "tags": [
+      "federal",
+      "failed",
+      "plastic-bag",
+      "structural-barrier",
+      "lobbying"
+    ],
+    "trigger": "The failure documents why state-level EPR strategy is the pragmatic path in 2025-2026. With a Republican-controlled Congress and administration, federal plastic legislation prospects are at their lowest point in a decade.",
+    "outcome": "While many US states and cities have enacted plastic bag bans, federal legislation to create a national standard has repeatedly failed. The most recent comprehensive attempt was the National PLASTICS Act (a companion to the Break Free From Plastic Pollution Act), which included federal single-use pl",
+    "intervention_levers": "Break Free From Plastic, Beyond Plastics",
+    "slogans": [],
+    "sources": [
+      {
+        "title": "Beyond Plastics Homepage — Policy Context",
+        "url": "https://www.beyondplastics.org/",
+        "verified": true,
+        "source_note": "Documents federal legislative failures and state-first strategy"
+      },
+      {
+        "title": "Ocean Conservancy United States of Plastics 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "State policy progress context showing state success vs. federal failure"
+      },
+      {
+        "title": "BFFP Homepage — Campaign Context",
+        "url": "https://www.breakfreefromplastic.org/",
+        "verified": true,
+        "source_note": "Documents movement's strategic response to federal failure"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "watch",
+    "trajectory": "↓"
+  },
+  {
+    "id": 34,
+    "name": "RECOVER Act — Failed Federal Recycling Infrastructure Bill",
+    "region": "United States (Federal)",
+    "year": 2021,
+    "year_str": "2021",
+    "failed": true,
+    "verified": "S",
+    "issue": "The Recycling and Composting Equity, Venue, and Expansion for Residents (RECOVER) Act proposed federal recycling infrastructure investment but stalled without passage.",
+    "ncrs": {
+      "tipping_threshold": 5,
+      "conformity_trap_risk": 7,
+      "benefit_visibility": 6,
+      "penalty_reduction": 3,
+      "broad_angle_potential": 6,
+      "leader_persistence": 4,
+      "overall_readiness": 31,
+      "rationale": "Documents that even popular bipartisan infrastructure spending on recycling cannot advance federally. Contrasts with state EPR success. Federal failure validates state-first strategy."
+    },
+    "tags": [
+      "federal",
+      "failed",
+      "recycling-infrastructure",
+      "bipartisan-failure"
+    ],
+    "trigger": "As 7 states now impose EPR fees to fund recycling infrastructure, the RECOVER Act's failure shows the contrast between state and federal approaches. The private sector is now funding what Congress refused to authorize.",
+    "outcome": "The RECOVER Act, introduced in Congress in 2021, would have provided  million in federal grants for recycling infrastructure improvements — sorting facilities, collection systems, and composting infrastructure — aimed at closing the gap that caused plastic recycling rates to collapse after China Nat",
+    "intervention_levers": "Beyond Plastics, Ocean Conservancy, National Waste & Recycling Association",
+    "slogans": [
+      "#InvestInRecycling",
+      "#RecyclingInfrastructure"
+    ],
+    "sources": [
+      {
+        "title": "Ocean Conservancy US Plastics Report 2025",
+        "url": "https://oceanconservancy.org/work/plastics/policy/united-states-of-plastics-report/",
+        "verified": true,
+        "source_note": "Documents federal legislative failure and need for increased action"
+      },
+      {
+        "title": "Beyond Plastics Policy Page",
+        "url": "https://www.beyondplastics.org/",
+        "verified": true,
+        "source_note": "Documents context of federal legislative failures on plastic infrastructure"
+      },
+      {
+        "title": "US EPA Plastics Data",
+        "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/plastics-material-specific-data",
+        "verified": true,
+        "source_note": "Documents recycling infrastructure need"
+      }
+    ],
+    "wefCategory": "Environmental",
+    "deployWindow": "watch",
+    "trajectory": "↓"
+  }
+]

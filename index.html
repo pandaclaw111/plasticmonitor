@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>MOVEMENTMonitor — Norm Change Readiness Score</title>
+<title>PlasticMonitor — Global Plastic Pollution Policy Tracker</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -11,16 +11,16 @@
   --surface: #0f1117;
   --surface2: #161922;
   --surface3: #1e222f;
-  --accent: #00d4aa;
+  --accent: #0ea5e9;
   --accent2: #ff6b6b;
   --accent3: #ffd93d;
   --accent4: #6c5ce7;
   --text: #e8eaf0;
   --text-muted: #6b7394;
   --border: #252a3a;
-  --success: #00d4aa;
-  --warning: #ffd93d;
-  --danger: #ff6b6b;
+  --success: #22c55e;
+  --warning: #f97316;
+  --danger: #ef4444;
   --radius: 10px;
   --font: 'Inter', system-ui, -apple-system, sans-serif;
   /* WEF Risk Categories */
@@ -45,17 +45,17 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: hidden; }
 body { background: var(--bg); color: var(--text); font-family: var(--font); font-size: 14px; line-height: 1.6; min-height: 100vh; overflow-x: hidden; -webkit-overflow-scrolling: touch; }
-button, .case-card, .calendar-event, .domain-card, .funder-card, .candidate-card, .nav-tab, .filter-btn, .page-btn, .eco-tab-btn, .org-item a, .funder-name a, .legend-filter-item { -webkit-tap-highlight-color: rgba(0,212,170,0.2); touch-action: manipulation; }
+button, .case-card, .calendar-event, .domain-card, .funder-card, .candidate-card, .nav-tab, .filter-btn, .page-btn, .eco-tab-btn, .org-item a, .funder-name a, .legend-filter-item { -webkit-tap-highlight-color: rgba(14,165,233,0.2); touch-action: manipulation; }
 nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(8,9,12,0.92); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 2px; padding: 0 16px; height: 52px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 nav::-webkit-scrollbar { display: none; }
-.nav-logo { font-weight: 900; font-size: 15px; background: linear-gradient(135deg, var(--accent), #00f5c4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: -0.5px; margin-right: 8px; white-space: nowrap; flex-shrink: 0; }
+.nav-logo { font-weight: 900; font-size: 15px; background: linear-gradient(135deg, var(--accent), #38bdf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: -0.5px; margin-right: 8px; white-space: nowrap; flex-shrink: 0; }
 .nav-logo span { color: var(--text-muted); font-weight: 400; -webkit-text-fill-color: var(--text-muted); }
 .nav-tab { background: none; border: none; color: var(--text-muted); padding: 8px 12px; border-radius: 8px; cursor: pointer; font-size: 12px; font-weight: 600; transition: all 0.2s; white-space: nowrap; flex-shrink: 0; min-height: 44px; min-width: 44px; display: flex; align-items: center; justify-content: center; }
 .nav-tab:hover { color: var(--text); background: var(--surface2); }
-.nav-tab.active { color: var(--accent); background: rgba(0,212,170,0.1); }
+.nav-tab.active { color: var(--accent); background: rgba(14,165,233,0.1); }
 .nav-tab:active { transform: scale(0.95); }
 .nav-right { margin-left: auto; display: flex; gap: 6px; align-items: center; flex-shrink: 0; }
-.badge-count { background: linear-gradient(135deg, var(--accent), #00f5c4); color: #000; border-radius: 16px; padding: 3px 10px; font-size: 10px; font-weight: 800; }
+.badge-count { background: linear-gradient(135deg, var(--accent), #38bdf8); color: #000; border-radius: 16px; padding: 3px 10px; font-size: 10px; font-weight: 800; }
 .last-updated { font-size: 10px; color: var(--text-muted); white-space: nowrap; }
 .page { display: none; padding: 64px 16px 80px; max-width: 1440px; margin: 0 auto; overflow-x: hidden; width: 100%; }
 .page.active { display: block; }
@@ -92,7 +92,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 @media (min-width: 1200px) { .cases-grid { grid-template-columns: repeat(4, 1fr); } }
 .case-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; cursor: pointer; transition: all 0.2s; position: relative; overflow: hidden; user-select: none; -webkit-user-select: none; }
 .case-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--accent); opacity: 0; transition: opacity 0.2s; }
-.case-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,212,170,0.12); }
+.case-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(14,165,233,0.12); }
 .case-card:hover::before { opacity: 1; }
 .case-card:active { transform: scale(0.98); }
 .case-card.failed { border-color: rgba(255,107,107,0.3); }
@@ -111,10 +111,10 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .total-score { display: inline-flex; align-items: center; gap: 4px; font-size: 16px; font-weight: 900; margin-bottom: 6px; }
 .total-score .denom { font-size: 10px; color: var(--text-muted); font-weight: 400; }
 /* Percentage badge */
-.ncrs-percentage-badge { display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--accent), #00f5c4); color: #000; border-radius: 6px; padding: 4px 10px; font-size: 14px; font-weight: 900; margin-right: 6px; }
+.ncrs-percentage-badge { display: inline-flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--accent), #38bdf8); color: #000; border-radius: 6px; padding: 4px 10px; font-size: 14px; font-weight: 900; margin-right: 6px; }
 .ncrs-percentage-badge.high { background: linear-gradient(135deg, #ff6b6b, #ff8e8e); }
 .ncrs-percentage-badge.medium { background: linear-gradient(135deg, #ffd93d, #ffe066); }
-.ncrs-percentage-badge.low { background: linear-gradient(135deg, var(--accent), #00f5c4); }
+.ncrs-percentage-badge.low { background: linear-gradient(135deg, var(--accent), #38bdf8); }
 .tags-wrap { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 6px; }
 .tag { background: var(--surface3); color: var(--text-muted); border-radius: 3px; padding: 2px 5px; font-size: 9px; font-weight: 500; }
 .failed-badge { background: rgba(255,107,107,0.15); color: var(--danger); border-radius: 4px; padding: 2px 6px; font-size: 9px; font-weight: 700; }
@@ -124,7 +124,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .ob-2 { background: rgba(255,217,61,0.15); color: #ffd93d; }
 .ob-3 { background: rgba(255,217,61,0.2); color: #ffe066; }
 .ob-4 { background: rgba(0,184,148,0.2); color: #00b894; }
-.ob-5 { background: rgba(0,212,170,0.2); color: var(--accent); }
+.ob-5 { background: rgba(14,165,233,0.2); color: var(--accent); }
 .modal-overlay { position: fixed; inset: 0; z-index: 200; background: rgba(0,0,0,0.85); backdrop-filter: blur(6px); display: none; align-items: flex-start; justify-content: center; padding: 60px 16px 20px; overflow-y: auto; pointer-events: none; visibility: hidden; }
 .modal-overlay.open { display: flex; pointer-events: auto; visibility: visible; }
 .modal { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; max-width: 800px; width: 100%; position: relative; animation: slideUp 0.25s ease; }
@@ -138,7 +138,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .modal-section { margin-bottom: 16px; }
 .modal-section-title { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; color: var(--text-muted); margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
 .modal-section p { font-size: 12px; line-height: 1.7; color: #c8cad8; }
-.intervention-box { background: linear-gradient(135deg, rgba(0,212,170,0.08), rgba(0,245,196,0.04)); border: 1px solid rgba(0,212,170,0.25); border-radius: 8px; padding: 12px 14px; margin-top: 14px; }
+.intervention-box { background: linear-gradient(135deg, rgba(14,165,233,0.08), rgba(0,245,196,0.04)); border: 1px solid rgba(14,165,233,0.25); border-radius: 8px; padding: 12px 14px; margin-top: 14px; }
 .intervention-box .label { font-size: 9px; font-weight: 800; text-transform: uppercase; color: var(--accent); letter-spacing: 0.5px; margin-bottom: 4px; }
 .intervention-box p { font-size: 12px; line-height: 1.6; color: var(--text); }
 .timeline-wrap { margin: 14px 0; }
@@ -148,7 +148,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .timeline-marker { font-size: 9px; font-weight: 700; padding: 2px 6px; border-radius: 3px; flex-shrink: 0; }
 .tm-BUILDUP { background: rgba(107,115,148,0.2); color: #6b7394; }
 .tm-TIP { background: rgba(255,217,61,0.2); color: #ffd93d; }
-.tm-WIN { background: rgba(0,212,170,0.2); color: var(--accent); }
+.tm-WIN { background: rgba(14,165,233,0.2); color: var(--accent); }
 .tm-PARTIAL-WIN { background: rgba(0,206,201,0.2); color: #00cec9; }
 .tm-SETBACK { background: rgba(253,150,68,0.2); color: #fd9644; }
 .tm-REVERSAL { background: rgba(255,107,107,0.2); color: var(--danger); }
@@ -171,18 +171,18 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .sources-list a:hover { text-decoration: underline; }
 .cultural-markers { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .cultural-marker { background: var(--surface3); color: var(--text); border-radius: 4px; padding: 3px 8px; font-size: 10px; font-weight: 500; }
-.cultural-marker.hashtag { background: rgba(0,212,170,0.15); color: var(--accent); }
+.cultural-marker.hashtag { background: rgba(14,165,233,0.15); color: var(--accent); }
 .cultural-marker.slogan { background: rgba(255,217,61,0.15); color: var(--warning); }
 .cultural-marker.symbol { background: rgba(108,92,231,0.15); color: var(--accent4); }
 .cross-movement-link { display: inline-block; background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; margin: 3px; font-size: 10px; color: var(--accent); cursor: pointer; transition: all 0.2s; }
-.cross-movement-link:hover { border-color: var(--accent); background: rgba(0,212,170,0.1); }
+.cross-movement-link:hover { border-color: var(--accent); background: rgba(14,165,233,0.1); }
 /* Enriched Data Timeline Styles */
 .enriched-timeline { margin: 16px 0; position: relative; padding-left: 20px; border-left: 2px solid var(--border); }
 .enriched-timeline-item { position: relative; padding: 8px 0 8px 16px; }
 .enriched-timeline-item::before { content: ''; position: absolute; left: -21px; top: 12px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--bg); }
 .enriched-timeline-item.type-BUILDUP::before { background: #4a9eff; }
 .enriched-timeline-item.type-TIP::before { background: #ff6b6b; }
-.enriched-timeline-item.type-WIN::before { background: #00d4aa; }
+.enriched-timeline-item.type-WIN::before { background: #0ea5e9; }
 .enriched-timeline-item.type-SETBACK::before { background: #f97316; }
 .enriched-timeline-item.type-REVERSAL::before { background: #dc2626; }
 .enriched-timeline-item.type-ONGOING::before { background: #00cfe8; }
@@ -194,7 +194,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .enriched-timeline-type { font-size: 9px; font-weight: 700; padding: 2px 6px; border-radius: 3px; margin-left: 8px; text-transform: uppercase; }
 .enriched-timeline-type.BUILDUP { background: rgba(74,158,255,0.2); color: #4a9eff; }
 .enriched-timeline-type.TIP { background: rgba(255,107,107,0.2); color: #ff6b6b; }
-.enriched-timeline-type.WIN { background: rgba(0,212,170,0.2); color: #00d4aa; }
+.enriched-timeline-type.WIN { background: rgba(14,165,233,0.2); color: #0ea5e9; }
 .enriched-timeline-type.SETBACK { background: rgba(249,115,22,0.2); color: #f97316; }
 .enriched-timeline-type.REVERSAL { background: rgba(220,38,38,0.2); color: #dc2626; }
 .enriched-timeline-type.ONGOING { background: rgba(0,207,232,0.2); color: #00cfe8; }
@@ -211,12 +211,12 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .enriched-actor-list { display: flex; flex-wrap: wrap; gap: 4px; }
 .enriched-actor-tag { background: var(--surface3); color: var(--text); border-radius: 4px; padding: 3px 8px; font-size: 10px; }
 .enriched-actor-tag.villain { background: rgba(220,38,38,0.15); color: #ef4444; }
-.enriched-actor-tag.ally { background: rgba(0,212,170,0.15); color: #00d4aa; }
+.enriched-actor-tag.ally { background: rgba(14,165,233,0.15); color: #0ea5e9; }
 /* Enriched Cultural Markers */
 .enriched-cultural { margin: 16px 0; }
 .enriched-cultural-group { margin-bottom: 12px; }
 .enriched-cultural-label { font-size: 9px; font-weight: 700; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px; }
-.enriched-hashtag { background: rgba(0,212,170,0.15); color: #00d4aa; border-radius: 4px; padding: 3px 8px; font-size: 10px; margin: 2px; display: inline-block; }
+.enriched-hashtag { background: rgba(14,165,233,0.15); color: #0ea5e9; border-radius: 4px; padding: 3px 8px; font-size: 10px; margin: 2px; display: inline-block; }
 .enriched-slogan { background: rgba(255,217,61,0.15); color: #ffd93d; border-radius: 4px; padding: 3px 8px; font-size: 10px; margin: 2px; display: inline-block; }
 .enriched-symbol { background: rgba(108,92,231,0.15); color: #a29bfe; border-radius: 4px; padding: 3px 8px; font-size: 10px; margin: 2px; display: inline-block; }
 .enriched-viral { font-size: 11px; color: #c8cad8; padding: 4px 0; border-bottom: 1px solid var(--border); }
@@ -231,11 +231,11 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 /* Cross-Movement Links (enhanced) */
 .enriched-cross-links { margin: 16px 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .enriched-cross-link { background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 8px 12px; cursor: pointer; transition: all 0.2s; flex: 1 1 calc(50% - 6px); min-width: 200px; }
-.enriched-cross-link:hover { border-color: var(--accent); background: rgba(0,212,170,0.08); }
+.enriched-cross-link:hover { border-color: var(--accent); background: rgba(14,165,233,0.08); }
 .enriched-cross-link-name { font-size: 11px; font-weight: 700; color: var(--accent); }
 .enriched-cross-link-rel { font-size: 10px; color: var(--text-muted); margin-top: 2px; }
 /* What Actually Changed */
-.enriched-change-summary { background: linear-gradient(135deg, rgba(0,212,170,0.06), rgba(0,212,170,0.02)); border: 1px solid rgba(0,212,170,0.2); border-radius: 8px; padding: 14px; margin: 16px 0; }
+.enriched-change-summary { background: linear-gradient(135deg, rgba(14,165,233,0.06), rgba(14,165,233,0.02)); border: 1px solid rgba(14,165,233,0.2); border-radius: 8px; padding: 14px; margin: 16px 0; }
 .enriched-change-title { font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
 .enriched-change-text { font-size: 12px; color: #c8cad8; line-height: 1.7; }
 /* NCRS Dimension Breakdown */
@@ -273,7 +273,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .eco-tabs { display: flex; gap: 4px; margin-bottom: 16px; flex-wrap: wrap; }
 .eco-tab-btn { background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); padding: 10px 16px; border-radius: 8px; cursor: pointer; font-size: 12px; font-weight: 600; transition: all 0.2s; min-height: 44px; }
 .eco-tab-btn:hover { border-color: var(--accent); color: var(--text); }
-.eco-tab-btn.active { background: rgba(0,212,170,0.1); border-color: var(--accent); color: var(--accent); }
+.eco-tab-btn.active { background: rgba(14,165,233,0.1); border-color: var(--accent); color: var(--accent); }
 .eco-tab-btn:active { transform: scale(0.95); }
 .eco-tab-panel { display: none; }
 .eco-tab-panel.active { display: block; }
@@ -283,7 +283,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .eco-filter-tag { background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 10px; font-weight: 600; transition: all 0.15s; }
 .eco-filter-tag:hover { border-color: var(--accent); color: var(--text); }
 .eco-filter-tag.active { background: var(--accent); border-color: var(--accent); color: #000; }
-.eco-connection-count { background: rgba(0,212,170,0.15); color: var(--accent); border-radius: 10px; padding: 2px 8px; font-size: 9px; font-weight: 700; margin-left: 4px; }
+.eco-connection-count { background: rgba(14,165,233,0.15); color: var(--accent); border-radius: 10px; padding: 2px 8px; font-size: 9px; font-weight: 700; margin-left: 4px; }
 .domain-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
 @media (min-width: 700px) { .domain-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1100px) { .domain-grid { grid-template-columns: repeat(3, 1fr); } }
@@ -291,7 +291,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .domain-name { font-size: 14px; font-weight: 800; color: var(--accent); margin-bottom: 8px; }
 .domain-section-label { font-size: 9px; font-weight: 700; text-transform: uppercase; color: var(--text-muted); margin: 8px 0 4px; }
 .org-item { padding: 8px 0; border-bottom: 1px solid rgba(37,42,58,0.5); min-height: 44px; display: flex; flex-direction: column; justify-content: center; cursor: pointer; transition: background 0.15s; }
-.org-item:hover { background: rgba(0,212,170,0.05); }
+.org-item:hover { background: rgba(14,165,233,0.05); }
 .org-item:last-child { border-bottom: none; }
 .org-name { font-weight: 700; font-size: 11px; color: var(--accent); }
 .org-budget { color: var(--text-muted); font-size: 10px; font-weight: 600; }
@@ -303,7 +303,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .funder-giving { color: var(--success); font-size: 13px; font-weight: 700; margin-bottom: 4px; }
 .funder-focus { color: var(--text-muted); font-size: 11px; line-height: 1.5; }
 .funder-domains { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
-.funder-domain { background: rgba(0,212,170,0.1); color: var(--accent); border-radius: 3px; padding: 2px 6px; font-size: 9px; font-weight: 500; }
+.funder-domain { background: rgba(14,165,233,0.1); color: var(--accent); border-radius: 3px; padding: 2px 6px; font-size: 9px; font-weight: 500; }
 ::-webkit-scrollbar { width: 5px; height: 5px; }
 ::-webkit-scrollbar-track { background: var(--bg); }
 ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
@@ -337,7 +337,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .deploy-badge.dormant { background: rgba(107,114,128,0.15); color: #6b7280; border: 1px solid rgba(107,114,128,0.3); }
 .deploy-badge.still-active { background: rgba(249,115,22,0.2); color: #f97316; border: 1px solid rgba(249,115,22,0.4); }
 .deploy-badge.reversal { background: rgba(239,68,68,0.2); color: #ef4444; border: 1px solid rgba(239,68,68,0.4); animation: pulse 2s infinite; }
-.deploy-badge.resolved { background: rgba(0,212,170,0.2); color: #00d4aa; border: 1px solid rgba(0,212,170,0.4); }
+.deploy-badge.resolved { background: rgba(14,165,233,0.2); color: #0ea5e9; border: 1px solid rgba(14,165,233,0.4); }
 @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.7; } }
 /* Trajectory Arrows */
 .trajectory-arrow { font-weight: 700; margin-left: 4px; }
@@ -360,7 +360,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .priority-card-score { font-size: 18px; font-weight: 900; color: #ef4444; }
 .priority-card-label { font-size: 9px; font-weight: 700; text-transform: uppercase; color: var(--text-muted); margin: 10px 0 4px; letter-spacing: 0.5px; }
 .priority-card-content { font-size: 12px; line-height: 1.6; color: #c8cad8; }
-.priority-card-partner { background: rgba(0,212,170,0.1); color: var(--accent); padding: 2px 8px; border-radius: 4px; font-size: 10px; font-weight: 600; display: inline-block; margin-top: 8px; }
+.priority-card-partner { background: rgba(14,165,233,0.1); color: var(--accent); padding: 2px 8px; border-radius: 4px; font-size: 10px; font-weight: 600; display: inline-block; margin-top: 8px; }
 .priority-card-window { background: rgba(239,68,68,0.15); color: #ef4444; padding: 4px 10px; border-radius: 4px; font-size: 10px; font-weight: 700; display: inline-block; margin-top: 4px; }
 .actor-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
 @media (min-width: 700px) { .actor-grid { grid-template-columns: repeat(2, 1fr); } }
@@ -371,7 +371,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .actor-movement-tag { background: rgba(239,68,68,0.1); color: #ef4444; border-radius: 3px; padding: 2px 6px; font-size: 9px; font-weight: 500; }
 .actor-harm { font-size: 11px; color: #c8cad8; margin-bottom: 6px; line-height: 1.5; }
 .actor-claim { font-size: 10px; color: var(--text-muted); font-style: italic; margin-bottom: 10px; }
-.actor-leverage { background: linear-gradient(135deg, rgba(0,212,170,0.08), rgba(0,245,196,0.04)); border: 1px solid rgba(0,212,170,0.25); border-radius: 6px; padding: 10px; margin-top: 8px; }
+.actor-leverage { background: linear-gradient(135deg, rgba(14,165,233,0.08), rgba(0,245,196,0.04)); border: 1px solid rgba(14,165,233,0.25); border-radius: 6px; padding: 10px; margin-top: 8px; }
 .actor-leverage-label { font-size: 9px; font-weight: 700; color: var(--accent); text-transform: uppercase; margin-bottom: 4px; }
 .actor-leverage-text { font-size: 11px; color: var(--text); line-height: 1.5; }
 .pattern-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
@@ -381,14 +381,14 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .pattern-text { font-size: 11px; color: #c8cad8; line-height: 1.6; }
 /* Intervention Windows Styles */
 .intervention-calendar { margin-top: 20px; }
-.intervention-card { background: linear-gradient(135deg, rgba(0,212,170,0.06), rgba(0,212,170,0.02)); border: 1px solid rgba(0,212,170,0.3); border-radius: var(--radius); padding: 18px; margin-bottom: 16px; }
+.intervention-card { background: linear-gradient(135deg, rgba(14,165,233,0.06), rgba(14,165,233,0.02)); border: 1px solid rgba(14,165,233,0.3); border-radius: var(--radius); padding: 18px; margin-bottom: 16px; }
 .intervention-card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
 .intervention-date { font-size: 12px; font-weight: 800; color: var(--accent); }
 .intervention-title { font-size: 16px; font-weight: 800; margin: 4px 0 8px; }
 .intervention-label { font-size: 9px; font-weight: 700; text-transform: uppercase; color: var(--text-muted); margin: 10px 0 4px; letter-spacing: 0.5px; }
 .intervention-content { font-size: 12px; line-height: 1.6; color: #c8cad8; }
 .intervention-movements { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
-.intervention-movement-tag { background: rgba(0,212,170,0.1); color: var(--accent); border-radius: 4px; padding: 3px 8px; font-size: 10px; font-weight: 600; }
+.intervention-movement-tag { background: rgba(14,165,233,0.1); color: var(--accent); border-radius: 4px; padding: 3px 8px; font-size: 10px; font-weight: 600; }
 /* Movement Language Modal Section */
 .language-section { background: var(--surface2); border-radius: 8px; padding: 14px; margin-top: 12px; }
 .language-section-title { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; color: var(--accent); margin-bottom: 10px; }
@@ -406,7 +406,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .ncrs-rubric-item .name { font-size: 11px; font-weight: 700; color: var(--text); margin-bottom: 2px; }
 .ncrs-rubric-item .desc { font-size: 10px; color: var(--text-muted); line-height: 1.5; }
 /* Intelligence Briefing Section */
-.intel-briefing-section { background: linear-gradient(135deg, rgba(0,212,170,0.04), rgba(0,212,170,0.01)); border: 1px solid rgba(0,212,170,0.2); border-radius: var(--radius); padding: 20px; margin-bottom: 24px; }
+.intel-briefing-section { background: linear-gradient(135deg, rgba(14,165,233,0.04), rgba(14,165,233,0.01)); border: 1px solid rgba(14,165,233,0.2); border-radius: var(--radius); padding: 20px; margin-bottom: 24px; }
 .intel-briefing-title { font-size: 18px; font-weight: 900; margin-bottom: 16px; color: var(--text); }
 .intel-briefing-subtitle { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.5px; margin: 16px 0 8px; }
 .intel-briefing-text { font-size: 12px; line-height: 1.8; color: #c8cad8; }
@@ -426,11 +426,11 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .movement-link { color: var(--accent); cursor: pointer; text-decoration: underline; text-decoration-style: dotted; transition: color 0.2s; }
 .movement-link:hover { color: #fff; }
 .movement-link-inline { color: var(--accent); cursor: pointer; text-decoration: underline; text-decoration-style: dotted; padding: 2px 4px; border-radius: 3px; transition: all 0.2s; }
-.movement-link-inline:hover { color: #fff; background: rgba(0,212,170,0.15); }
+.movement-link-inline:hover { color: #fff; background: rgba(14,165,233,0.15); }
 
 /* Clickable intervention window movements */
 .intervention-movement-tag.clickable { cursor: pointer; transition: all 0.2s; }
-.intervention-movement-tag.clickable:hover { background: rgba(0,212,170,0.25); transform: scale(1.05); }
+.intervention-movement-tag.clickable:hover { background: rgba(14,165,233,0.25); transform: scale(1.05); }
 
 /* ===== REPORT FORM STYLES ===== */
 .report-fab {
@@ -457,7 +457,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
   color: #000;
   border-color: var(--accent);
   transform: scale(1.08);
-  box-shadow: 0 6px 24px rgba(0,212,170,0.35);
+  box-shadow: 0 6px 24px rgba(14,165,233,0.35);
 }
 .report-fab:active { transform: scale(0.95); }
 
@@ -608,7 +608,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 
 .report-submit-btn {
   width: 100%;
-  background: linear-gradient(135deg, var(--accent), #00f5c4);
+  background: linear-gradient(135deg, var(--accent), #38bdf8);
   border: none;
   border-radius: 8px;
   padding: 14px;
@@ -621,7 +621,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 }
 .report-submit-btn:hover {
   transform: translateY(-1px);
-  box-shadow: 0 4px 16px rgba(0,212,170,0.3);
+  box-shadow: 0 4px 16px rgba(14,165,233,0.3);
 }
 .report-submit-btn:active { transform: scale(0.98); }
 .report-submit-btn:disabled {
@@ -641,7 +641,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 }
 .report-status.success {
   display: block;
-  background: rgba(0,212,170,0.15);
+  background: rgba(14,165,233,0.15);
   color: var(--accent);
 }
 .report-status.error {
@@ -661,13 +661,13 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 /* ===== ABOUT PAGE ===== */
 #page-about { padding-top: 52px; padding-bottom: 100px; padding-left: 0; padding-right: 0; max-width: 100%; }
 .about-hero { text-align: center; padding: 80px 24px 80px; max-width: 860px; margin: 0 auto; }
-.about-hero-title { font-size: clamp(40px, 9vw, 76px); font-weight: 900; background: linear-gradient(135deg, var(--accent), #00f5c4, #4a9eff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: -3px; line-height: 1.05; margin-bottom: 24px; }
+.about-hero-title { font-size: clamp(40px, 9vw, 76px); font-weight: 900; background: linear-gradient(135deg, var(--accent), #38bdf8, #4a9eff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: -3px; line-height: 1.05; margin-bottom: 24px; }
 .about-hero-title span { -webkit-text-fill-color: var(--text-muted); color: var(--text-muted); font-weight: 400; }
 .about-hero-subtitle { font-size: clamp(14px, 2.2vw, 18px); color: var(--text-muted); line-height: 1.75; max-width: 580px; margin: 0 auto 40px; }
 .about-hero-ctas { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .about-cta-btn { padding: 14px 28px; border-radius: 10px; font-size: 14px; font-weight: 700; cursor: pointer; border: 1px solid transparent; transition: all 0.2s; font-family: var(--font); }
-.about-cta-primary { background: linear-gradient(135deg, var(--accent), #00f5c4); color: #000; border-color: transparent; }
-.about-cta-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,212,170,0.35); }
+.about-cta-primary { background: linear-gradient(135deg, var(--accent), #38bdf8); color: #000; border-color: transparent; }
+.about-cta-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(14,165,233,0.35); }
 .about-cta-secondary { background: var(--surface2); border-color: var(--border); color: var(--text); }
 .about-cta-secondary:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
 .about-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
@@ -716,7 +716,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .about-nav-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
 @media (min-width: 600px) { .about-nav-grid { grid-template-columns: repeat(2, 1fr); } }
 .about-nav-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; cursor: pointer; transition: all 0.2s; display: flex; gap: 18px; align-items: flex-start; }
-.about-nav-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,212,170,0.1); }
+.about-nav-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(14,165,233,0.1); }
 .about-nav-card:active { transform: scale(0.98); }
 .about-nav-icon { font-size: 34px; flex-shrink: 0; line-height: 1; }
 .about-nav-title { font-size: 14px; font-weight: 800; color: var(--text); margin-bottom: 6px; }
@@ -728,8 +728,8 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 
 /* Footer CTA */
 .about-footer { text-align: center; padding: 60px 24px 40px; }
-.about-footer-btn { padding: 18px 48px; border-radius: 14px; font-size: 16px; font-weight: 800; cursor: pointer; border: none; background: linear-gradient(135deg, var(--accent), #00f5c4); color: #000; transition: all 0.25s; letter-spacing: -0.5px; font-family: var(--font); }
-.about-footer-btn:hover { transform: translateY(-3px); box-shadow: 0 14px 44px rgba(0,212,170,0.4); }
+.about-footer-btn { padding: 18px 48px; border-radius: 14px; font-size: 16px; font-weight: 800; cursor: pointer; border: none; background: linear-gradient(135deg, var(--accent), #38bdf8); color: #000; transition: all 0.25s; letter-spacing: -0.5px; font-family: var(--font); }
+.about-footer-btn:hover { transform: translateY(-3px); box-shadow: 0 14px 44px rgba(14,165,233,0.4); }
 .about-footer-btn:active { transform: scale(0.97); }
 
 /* Animations */
@@ -737,24 +737,24 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 .about-hero { animation: aboutFadeUp 0.7s ease forwards; }
 
 /* Community section styles */
-.about-community-section { background: linear-gradient(135deg, rgba(0,212,170,0.04), rgba(0,212,170,0.01)); border: 1px solid rgba(0,212,170,0.15); border-radius: 16px; padding: 40px 32px; text-align: center; }
+.about-community-section { background: linear-gradient(135deg, rgba(14,165,233,0.04), rgba(14,165,233,0.01)); border: 1px solid rgba(14,165,233,0.15); border-radius: 16px; padding: 40px 32px; text-align: center; }
 .about-community-title { font-size: clamp(20px, 3.5vw, 28px); font-weight: 800; margin-bottom: 16px; line-height: 1.3; }
 .about-community-text { font-size: 14px; line-height: 1.8; color: #c8cad8; max-width: 640px; margin: 0 auto 28px; }
-.about-community-cta { display: inline-flex; align-items: center; gap: 8px; padding: 16px 32px; border-radius: 12px; font-size: 15px; font-weight: 700; cursor: pointer; border: none; background: linear-gradient(135deg, var(--accent), #00f5c4); color: #000; transition: all 0.25s; font-family: var(--font); }
-.about-community-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(0,212,170,0.35); }
+.about-community-cta { display: inline-flex; align-items: center; gap: 8px; padding: 16px 32px; border-radius: 12px; font-size: 15px; font-weight: 700; cursor: pointer; border: none; background: linear-gradient(135deg, var(--accent), #38bdf8); color: #000; transition: all 0.25s; font-family: var(--font); }
+.about-community-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(14,165,233,0.35); }
 .about-community-cta:active { transform: scale(0.97); }
 .about-community-subtitle { font-size: 12px; color: var(--text-muted); margin-top: 12px; }
-.about-community-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(0,212,170,0.1); border: 1px solid rgba(0,212,170,0.25); border-radius: 20px; padding: 6px 14px; font-size: 11px; font-weight: 600; color: var(--accent); margin-bottom: 20px; }
+.about-community-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(14,165,233,0.1); border: 1px solid rgba(14,165,233,0.25); border-radius: 20px; padding: 6px 14px; font-size: 11px; font-weight: 600; color: var(--accent); margin-bottom: 20px; }
 .about-community-badge::before { content: '🌍'; }
 </style>
 </head>
 <body>
 <nav>
-  <div class="nav-logo" onclick="showTab('about')" style="cursor:pointer;" title="About MOVEMENTMonitor">MOVEMENT<span>Monitor</span></div>
-  <button class="nav-tab" data-tab="upcoming">📡 Upcoming Movements</button>
-  <button class="nav-tab" data-tab="cases">📚 Past Movements</button>
+  <div class="nav-logo" onclick="showTab('about')" style="cursor:pointer;" title="About PlasticMonitor">PLASTIC<span>Monitor</span></div>
+  <button class="nav-tab" data-tab="upcoming">🚨 Active Campaigns</button>
+  <button class="nav-tab" data-tab="cases">📚 Policy History</button>
   <button class="nav-tab" data-tab="ecosystem">🌐 Ecosystem</button>
-  <button class="nav-tab" data-tab="methodology">📊 Scoring</button>
+  <button class="nav-tab" data-tab="methodology">📊 Methodology</button>
   <div class="nav-right">
     <span class="last-updated">Updated: Mar 16, 2026</span>
     <span class="badge-count">100 Cases</span>
@@ -794,12 +794,12 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 <div class="page active" id="page-about">
   <!-- Hero Section -->
   <section class="about-hero">
-    <h1 class="about-hero-title">MOVEMENT<span>Monitor</span></h1>
-    <p class="about-hero-subtitle">A real-time intelligence tool for tracking social norm change — where movements are brewing, who's involved, and when to act.</p>
+    <h1 class="about-hero-title">PLASTIC<span>Monitor</span></h1>
+    <p class="about-hero-subtitle">Tracking the global fight against plastic pollution — policy, movements, and the industry blocking change — where movements are brewing, who's involved, and when to act.</p>
     <div class="about-community-badge">Community-verified · Open data</div>
     <div class="about-hero-ctas">
-      <button class="about-cta-btn about-cta-primary" onclick="showTab('upcoming')">📡 Explore Upcoming Movements</button>
-      <button class="about-cta-btn about-cta-secondary" onclick="showTab('cases')">📚 Browse Past Movements</button>
+      <button class="about-cta-btn about-cta-primary" onclick="showTab('upcoming')">🚨 Active Campaigns</button>
+      <button class="about-cta-btn about-cta-secondary" onclick="showTab('cases')">📚 Policy History</button>
     </div>
   </section>
 
@@ -828,8 +828,8 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
         </div>
         <div class="about-ncrs-row">
           <span class="about-ncrs-label">👁️ Benefit Visibility</span>
-          <div class="about-ncrs-track"><div class="about-ncrs-fill" data-value="90" style="background:#00d4aa;"></div></div>
-          <span class="about-ncrs-score" style="color:#00d4aa;">9.0</span>
+          <div class="about-ncrs-track"><div class="about-ncrs-fill" data-value="90" style="background:#0ea5e9;"></div></div>
+          <span class="about-ncrs-score" style="color:#0ea5e9;">9.0</span>
         </div>
         <div class="about-ncrs-row">
           <span class="about-ncrs-label">🔓 Penalty Reduction</span>
@@ -900,7 +900,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
       <div class="about-nav-card" onclick="showTab('upcoming')">
         <span class="about-nav-icon">📡</span>
         <div>
-          <div class="about-nav-title">Upcoming Movements</div>
+          <div class="about-nav-title">Active Campaigns</div>
           <p class="about-nav-desc">Emerging issues and intervention windows. What's building momentum right now and when to act.</p>
         </div>
       </div>
@@ -944,7 +944,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
     <div class="about-community-section">
       <div class="about-section-label">Community</div>
       <h2 class="about-community-title">A living, community-driven database</h2>
-      <p class="about-community-text">MOVEMENTMonitor is a dynamic research project that grows with your input. Every movement profile is built from public sources — and some details may be incomplete, outdated, or missing entirely. If you spot something wrong or know something we don't, we want to hear from you.</p>
+      <p class="about-community-text">PlasticMonitor is a dynamic research project that grows with your input. Every policy profile is built from public sources — and some details may be incomplete, outdated, or missing entirely. If you spot something wrong or know something we don't, we want to hear from you.</p>
       <button class="about-community-cta" onclick="openReportModal()">📝 Suggest a Correction</button>
       <p class="about-community-subtitle">Flag a wrong source, add a missing organization, or share a relevant link.</p>
     </div>
@@ -958,8 +958,8 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 
 <div class="page" id="page-upcoming">
   <!-- SECTION 1: Research Signals / Emerging Trends -->
-  <div class="card" style="background:linear-gradient(135deg,rgba(0,212,170,0.06),rgba(255,107,107,0.04));margin-bottom:20px;">
-    <div class="card-title" style="color:var(--accent);font-size:14px;">📡 MOVEMENTMonitor — Upcoming Movements Intelligence</div>
+  <div class="card" style="background:linear-gradient(135deg,rgba(14,165,233,0.06),rgba(255,107,107,0.04));margin-bottom:20px;">
+    <div class="card-title" style="color:var(--accent);font-size:14px;">🌊 PlasticMonitor — Active Campaigns Intelligence</div>
     <p style="color:var(--text-muted);font-size:12px;">Live tracking of norm change candidates, intervention windows, and emerging movement signals. <strong style="color:var(--text);">NCRS = Norm Change Readiness Score (0–100%)</strong> — higher means closer to tipping point.</p>
     <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">
       <span class="intel-briefing-stat"><span class="num">25M+</span><span class="label">US democracy protesters</span></span>
@@ -1075,7 +1075,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
       <ul>
         <li><strong style="color:#ff6b6b;">80-100%:</strong> 🚀 ACT NOW — Critical intervention window open</li>
         <li><strong style="color:#ffd93d;">60-79%:</strong> 🎯 PREPARE — Building momentum, conditions favorable</li>
-        <li><strong style="color:#00d4aa;">40-59%:</strong> 👁️ WATCH — Early stage, monitor for triggers</li>
+        <li><strong style="color:#0ea5e9;">40-59%:</strong> 👁️ WATCH — Early stage, monitor for triggers</li>
         <li><strong style="color:#6b7280;">0-39%:</strong> 💤 DORMANT — Conditions not yet favorable</li>
       </ul>
       
@@ -1131,7 +1131,7 @@ input[type=range] { accent-color: var(--accent); cursor: pointer; }
 </div>
 <div class="modal-overlay" id="modal-overlay"><div class="modal" id="modal-content"></div></div>
 <footer class="footer">
-  <p>🐼 Built by PandaClaw · MOVEMENTMonitor · March 2026</p>
+  <p>🐼 PlasticMonitor · March 2026</p>
   <p style="margin-top:4px;">Data: 153+ movement cases · NCRS: Norm Change Readiness Score · WEF Risk Categories · Emerging Trends</p>
 </footer>
 <script>
@@ -1344,7 +1344,7 @@ function renderEnrichedEcosystem(keyActors) {
       <div class="enriched-actor-list">${keyActors.funders.map(f => {
         const name = typeof f === 'object' ? f.name : f;
         const verified = typeof f === 'object' ? f.verified : null;
-        const badge = verified === true ? '<span style="color:#00d4aa;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
+        const badge = verified === true ? '<span style="color:#0ea5e9;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
         return `<span class="enriched-actor-tag" onclick="openFunderModal('${name}')" style="cursor:pointer;">${name}${badge}</span>`;
       }).join('')}</div>
     </div>`;
@@ -1357,7 +1357,7 @@ function renderEnrichedEcosystem(keyActors) {
       <div class="enriched-actor-list">${keyActors.celebrities.map(c => {
         const name = typeof c === 'object' ? c.name : c;
         const verified = typeof c === 'object' ? c.verified : null;
-        const badge = verified === true ? '<span style="color:#00d4aa;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
+        const badge = verified === true ? '<span style="color:#0ea5e9;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
         return `<span class="enriched-actor-tag">${name}${badge}</span>`;
       }).join('')}</div>
     </div>`;
@@ -1370,7 +1370,7 @@ function renderEnrichedEcosystem(keyActors) {
       <div class="enriched-actor-list">${keyActors.government_champions.map(g => {
         const name = typeof g === 'object' ? g.name : g;
         const verified = typeof g === 'object' ? g.verified : null;
-        const badge = verified === true ? '<span style="color:#00d4aa;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
+        const badge = verified === true ? '<span style="color:#0ea5e9;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
         return `<span class="enriched-actor-tag">${name}${badge}</span>`;
       }).join('')}</div>
     </div>`;
@@ -1384,7 +1384,7 @@ function renderEnrichedEcosystem(keyActors) {
         <div class="enriched-actor-list">${keyActors.corporate_actors.villains.map(v => {
           const name = typeof v === 'object' ? v.name : v;
           const verified = typeof v === 'object' ? v.verified : null;
-          const badge = verified === true ? '<span style="color:#00d4aa;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
+          const badge = verified === true ? '<span style="color:#0ea5e9;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
           return `<span class="enriched-actor-tag villain">${name}${badge}</span>`;
         }).join('')}</div>
       </div>`;
@@ -1395,7 +1395,7 @@ function renderEnrichedEcosystem(keyActors) {
         <div class="enriched-actor-list">${keyActors.corporate_actors.allies.map(a => {
           const name = typeof a === 'object' ? a.name : a;
           const verified = typeof a === 'object' ? a.verified : null;
-          const badge = verified === true ? '<span style="color:#00d4aa;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
+          const badge = verified === true ? '<span style="color:#0ea5e9;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
           return `<span class="enriched-actor-tag ally">${name}${badge}</span>`;
         }).join('')}</div>
       </div>`;
@@ -1409,7 +1409,7 @@ function renderEnrichedEcosystem(keyActors) {
       <div class="enriched-actor-list">${keyActors.international.map(i => {
         const name = typeof i === 'object' ? i.name : i;
         const verified = typeof i === 'object' ? i.verified : null;
-        const badge = verified === true ? '<span style="color:#00d4aa;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
+        const badge = verified === true ? '<span style="color:#0ea5e9;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
         return `<span class="enriched-actor-tag">${name}${badge}</span>`;
       }).join('')}</div>
     </div>`;
@@ -1510,7 +1510,7 @@ function renderNCRSBreakdown(ncrsScore) {
   const dimensionMeta = {
     tipping_threshold: { name: 'Tipping Threshold', color: '#ff6b6b' },
     conformity_trap_risk: { name: 'Conformity Trap Risk', color: '#ffd93d' },
-    benefit_visibility: { name: 'Benefit Visibility', color: '#00d4aa' },
+    benefit_visibility: { name: 'Benefit Visibility', color: '#0ea5e9' },
     penalty_reduction: { name: 'Penalty Reduction', color: '#4a9eff' },
     broad_angle_potential: { name: 'Broad Angle Potential', color: '#a29bfe' },
     leader_persistence: { name: 'Leader Persistence', color: '#fd9644' }
@@ -1645,441 +1645,9 @@ let ALL_CASES = [];
 
 // Inline 2026 research cases (101+) — these are preserved and merged with cases.json
 // NCRS dimensions now use numeric values (1-10 each, sum = overall_readiness, max 60)
-const INLINE_CASES_2026 = [
-  {id:101,name:"ICE Out of Our Faces Act",region:"United States",year:2026,failed:false,
-   issue:"ICE and CBP using facial recognition to track, target, and surveil people.",
-   description:"Immigration and Customs Enforcement is deploying a vast facial recognition network — Clearview AI scrapes, DMV databases, airport cameras — to identify, track, and arrest undocumented immigrants without warrants. The technology has a documented error rate 10-100x higher for darker-skinned faces, and has already caused wrongful arrests of US citizens.",
-   whyNow:"The 'ICE Out of Our Faces Act' was introduced in 2025 specifically to prohibit facial recognition by immigration agencies. Section 702 expires April 2026, creating a surveillance reform window. BIPA lawsuits against Clearview AI have already won $51.75M settlement.",
-   keyOrgs:[{name:"ACLU — Surveillance",url:"https://www.aclu.org/issues/privacy-technology/surveillance-technologies"},{name:"Algorithmic Justice League",url:"https://www.ajl.org"},{name:"National Immigration Law Center",url:"https://www.nilc.org"},{name:"EFF",url:"https://www.eff.org/issues/facial-recognition"}],
-   regulatoryWindow:"ICE Out of Our Faces Act (2025). Section 702 FISA expiry April 2026. BIPA litigation ongoing.",
-   sources:[{title:"ACLU — ICE Facial Recognition",url:"https://www.aclu.org/news/immigrants-rights/ice-is-using-facial-recognition-target-immigrants"},{title:"MIT Tech Review — Clearview AI",url:"https://www.technologyreview.com/2020/02/10/304789/clearview-ai-facial-recognition-database/"},{title:"EFF — Surveillance Self-Defense",url:"https://ssd.eff.org"}],
-   ncrs:{tipping_threshold:8,conformity_trap_risk:6,benefit_visibility:8,penalty_reduction:5,broad_angle_potential:8,leader_persistence:7,overall_readiness:42},wefCategory:"Technological",
-   intervention_levers:"Coalition between immigration rights and digital privacy movements. BIPA litigation provides legal precedent.",deployWindow:"act-now",trajectory:"↑",slogans:["#ICEOutOfOurFaces","No biometrics for deportation","Facial recognition = racial profiling"]},
+const INLINE_CASES_2026 = [];
 
-  {id:102,name:"Flock Safety ALPR Surveillance",region:"United States",year:2026,failed:false,
-   issue:"License plate readers feeding ICE deportation raids without warrants.",
-   description:"Flock Safety has deployed over 4 million automatic license plate reader cameras across the US, building a real-time vehicle tracking network sold to 5,000+ police departments. ICE is accessing this data to locate and arrest undocumented immigrants — often without individual warrants — creating a de facto mass surveillance infrastructure built through local policing.",
-   whyNow:"Multiple cities including San Francisco and Chicago are reviewing their Flock Safety contracts after discovering ICE access. A 2025 class-action lawsuit alleged unconstitutional search. The network has grown 400% since 2022, making this a NOW issue before entrenchment becomes permanent.",
-   keyOrgs:[{name:"Electronic Frontier Foundation",url:"https://www.eff.org"},{name:"ACLU",url:"https://www.aclu.org"},{name:"Fight for the Future",url:"https://www.fightforthefuture.org"}],
-   regulatoryWindow:"No federal ALPR regulation exists. State privacy bills moving in CA, IL, MA. Section 702 reform window 2026.",
-   sources:[{title:"EFF — License Plate Readers",url:"https://www.eff.org/pages/license-plate-readers"},{title:"Wired — Flock Safety & ICE",url:"https://www.wired.com/story/flock-safety-license-plate-readers-immigration/"},{title:"The Intercept — ALPR Surveillance",url:"https://theintercept.com/2023/04/27/flock-safety-license-plate-reader-network/"}],
-   ncrs:{tipping_threshold:6,conformity_trap_risk:5,benefit_visibility:7,penalty_reduction:5,broad_angle_potential:6,leader_persistence:5,overall_readiness:34},wefCategory:"Technological",deployWindow:"prepare",trajectory:"↑",slogans:["#StopFlock","License plates are not a warrant","No surveillance state"]},
-
-  {id:103,name:"Anthropic vs. Pentagon AI Governance",region:"United States",year:2026,failed:false,
-   issue:"US government pressuring private AI companies to enable military surveillance and autonomous targeting.",
-   description:"The Pentagon's Project Maven and subsequent AI procurement programs have drawn major AI companies into military contracting, with government pressure — implicit and explicit — to comply. Anthropic's internal discussions about military AI use (and its published acceptable use policy) represent the first sustained corporate-level resistance to AI militarization. The precedent this sets will determine whether AI safety principles survive state pressure.",
-   whyNow:"Claude was reportedly used in planning the January 2026 US strike on Iran. The EU AI Act explicitly bans certain AI military uses. The Stop Killer Robots convention has 100+ nation support. This is the formative window where corporate governance norms get established — before full militarization becomes normalized.",
-   keyOrgs:[{name:"Stop Killer Robots",url:"https://www.stopkillerrobots.org"},{name:"PAX",url:"https://paxforpeace.nl/our-work/issues/killer-robots"},{name:"ICRC",url:"https://www.icrc.org/en/document/autonomous-weapons-icrc-position"},{name:"Future of Life Institute",url:"https://futureoflife.org"}],
-   regulatoryWindow:"UN GGE (Group of Governmental Experts) on autonomous weapons ongoing. EU AI Act Art. 5 prohibitions August 2026.",
-   sources:[{title:"Stop Killer Robots — Campaign Updates",url:"https://www.stopkillerrobots.org/news/"},{title:"ICRC — Autonomous Weapons Position",url:"https://www.icrc.org/en/document/autonomous-weapons-icrc-position"},{title:"Future of Life — AI Military",url:"https://futureoflife.org/project/lethal-autonomous-weapons-systems/"}],
-   ncrs:{tipping_threshold:8,conformity_trap_risk:7,benefit_visibility:8,penalty_reduction:6,broad_angle_potential:8,leader_persistence:8,overall_readiness:45},wefCategory:"Geopolitical",
-   intervention_levers:"Court case creates precedent for AI company independence from military pressure.",deployWindow:"act-now",trajectory:"↑↑",slogans:["#StopKillerRobots","No autonomous killing","AI for life not death"]},
-
-  {id:104,name:"NO FAKES Act / Deepfake Legislation",region:"United States",year:2026,failed:false,
-   issue:"Non-consensual deepfake porn and AI voice/image cloning targeting women (96% of victims) and public figures.",
-   description:"Non-consensual intimate imagery (NCII) using AI has exploded — with 90%+ of deepfake content being pornographic and 96% targeting women. The NO FAKES Act (proposed 2023, reintroduced 2024) would create federal liability for unauthorized AI voice and likeness cloning. Taylor Swift's deepfakes in January 2024 (28 million views) catalyzed bipartisan support. 23 states have passed some form of deepfake legislation.",
-   whyNow:"The NO FAKES Act has bipartisan Senate support. 23 states passed legislation in 2024-2025. The EU AI Act includes deepfake transparency requirements from August 2026. The celebrity-victim angle (Taylor Swift, Tom Hanks) has created rare bipartisan political will.",
-   keyOrgs:[{name:"Cyber Civil Rights Initiative",url:"https://cybercivilrights.org"},{name:"American Legislative Exchange Council opposition",url:""},{name:"Fight for the Future",url:"https://www.fightforthefuture.org"},{name:"Center for Democracy & Technology",url:"https://cdt.org"}],
-   regulatoryWindow:"NO FAKES Act pending Senate vote. EU AI Act deepfake rules August 2026. 23 state laws already passed.",
-   sources:[{title:"Congress.gov — NO FAKES Act",url:"https://www.congress.gov/bill/118th-congress/senate-bill/2770"},{title:"Cyber Civil Rights Initiative",url:"https://cybercivilrights.org"},{title:"Wired — Deepfake Legislation Wave",url:"https://www.wired.com/story/deepfake-porn-laws-no-fakes-act/"}],
-   ncrs:{tipping_threshold:8,conformity_trap_risk:8,benefit_visibility:9,penalty_reduction:7,broad_angle_potential:9,leader_persistence:7,overall_readiness:48},wefCategory:"Technological",deployWindow:"act-now",trajectory:"↑",slogans:["#NOFAKESAct","My face my consent","Ban deepfake porn now"]},
-
-  {id:105,name:"Autonomous Weapons — AI in Combat",region:"Global",year:2026,failed:false,
-   issue:"AI systems being used in military targeting decisions without meaningful human control, creating accountability gaps in international humanitarian law.",
-   description:"AI has crossed into active combat: AI-assisted targeting systems are now used by the US, Israel, Ukraine, and others. Israel's 'Lavender' and 'Gospel' targeting systems have been documented making life-or-death decisions at industrial scale in Gaza. Claude was reportedly used in planning a January 2026 US strike on Iran. International humanitarian law has no clear attribution framework for AI targeting errors causing civilian deaths.",
-   whyNow:"The UN General Assembly passed a resolution calling for regulation in late 2024. The Stop Killer Robots campaign has 200+ organizations in 65 countries. The EU AI Act bans some autonomous weapons uses from August 2026. This is the window before full normalization.",
-   keyOrgs:[{name:"Stop Killer Robots",url:"https://www.stopkillerrobots.org"},{name:"PAX Peace Organization",url:"https://paxforpeace.nl"},{name:"Human Rights Watch — Arms",url:"https://www.hrw.org/topic/arms"},{name:"ICRC",url:"https://www.icrc.org"}],
-   regulatoryWindow:"UN GGE on LAWS negotiations. EU AI Act Art. 5 August 2026. CCW (Convention on Certain Conventional Weapons) review conference.",
-   sources:[{title:"Stop Killer Robots",url:"https://www.stopkillerrobots.org"},{title:"+972 Magazine — Lavender AI System",url:"https://www.972mag.com/lavender-ai-targeting-israel-gaza/"},{title:"HRW — Autonomous Weapons",url:"https://www.hrw.org/topic/arms/autonomous-weapons"}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:6,benefit_visibility:8,penalty_reduction:5,broad_angle_potential:8,leader_persistence:8,overall_readiness:42},wefCategory:"Geopolitical",
-   intervention_levers:"Stop Killer Robots coalition provides international framework. Corporate accountability angle through AI company policies.",deployWindow:"act-now",trajectory:"↑↑",slogans:["#StopKillerRobots","Humans not algorithms decide","Meaningful human control"]},
-
-  {id:119,name:"AI Training Data Workers (Global South Ghost Workers)",region:"Global",year:2026,failed:false,
-   issue:"Workers in Kenya, Colombia, Uganda paid $2-3/hour to label traumatic content — the invisible labor behind AI.",
-   description:"Every major AI model depends on an army of invisible workers — primarily in Kenya, Uganda, Colombia, Philippines, and Venezuela — paid $1-3/hour to label data, moderate disturbing content, and provide the human feedback that makes AI seem intelligent. TIME Magazine's 2023 investigation revealed Kenyan Sama workers labeling torture, child abuse, and beheadings for OpenAI at $2/hour. These workers have no labor protections, no psychological support, and are contractually silenced.",
-   whyNow:"TIME's expose and follow-on investigations have created public awareness. The EU AI Act requires supply chain transparency for high-risk AI. Kenyan worker unions are organizing. The contrast between AI executive pay and ghost worker pay is becoming a class-struggle narrative.",
-   keyOrgs:[{name:"DAIR Institute",url:"https://www.dair-institute.org"},{name:"AI Now Institute",url:"https://ainowinstitute.org"},{name:"Data Workers Inquiry",url:"https://data-workers.org"},{name:"Foxglove Legal",url:"https://www.foxglove.org.uk"}],
-   regulatoryWindow:"EU AI Act supply chain provisions. ILO digital work recommendations. Kenya Employment Act amendments pending.",
-   sources:[{title:"TIME — OpenAI's Kenyan Workers",url:"https://time.com/6247678/openai-chatgpt-kenya-workers/"},{title:"MIT Technology Review — AI Ghost Work",url:"https://www.technologyreview.com/2023/04/28/1072106/the-workers-behind-ai-rarely-see-its-rewards/"},{title:"DAIR Institute Research",url:"https://www.dair-institute.org/research"}],
-   ncrs:{tipping_threshold:6,conformity_trap_risk:5,benefit_visibility:8,penalty_reduction:5,broad_angle_potential:6,leader_persistence:6,overall_readiness:36},wefCategory:"Economic",
-   intervention_levers:"Labor rights framing connects to gig economy movement. Supply chain transparency requirements.",deployWindow:"act-now",trajectory:"↑",slogans:["#GhostWorkers","Pay AI workers fairly","The humans behind the machine"]},
-
-  {id:122,name:"AI Energy & Water Crisis — Data Centers",region:"United States/Global",year:2026,failed:false,
-   issue:"AI data centers doubling electricity demand and consuming billions of gallons of water in drought-stricken communities.",
-   description:"IEA projects data center electricity demand will double by 2026, with AI workloads the primary driver. Microsoft's water usage increased 34% in one year — 1.7 billion gallons — primarily for cooling data centers. Amazon, Google, and Microsoft are building massive campuses in drought-stricken Arizona, New Mexico, and Virginia, competing with agriculture and municipal water supplies. Nuclear plants are being reopened and coal plants kept online specifically to power data centers.",
-   whyNow:"Drought conditions in the American West are at historic levels. Multiple communities are suing over water rights. Arizona passed temporary data center water moratoriums. The IEA spring 2026 report will quantify the scale. This is the window before the buildout becomes irreversible.",
-   keyOrgs:[{name:"Sierra Club — Beyond Dirty Energy",url:"https://www.sierraclub.org/policy/energy/coal"},{name:"AI Now Institute",url:"https://ainowinstitute.org"},{name:"Environmental Defense Fund",url:"https://www.edf.org"},{name:"Water Defense",url:"https://www.waterdefense.org"}],
-   regulatoryWindow:"Arizona data center water moratorium (2024). EPA water quality reviews. State-level AI energy disclosure bills moving in CA, NY, WA.",
-   sources:[{title:"IEA — Data Centres and Data Transmission Networks",url:"https://www.iea.org/energy-system/buildings/data-centres-and-data-transmission-networks"},{title:"Washington Post — AI Water Consumption",url:"https://www.washingtonpost.com/technology/2023/09/09/microsoft-ai-water-usage/"},{title:"NRDC — Data Centers & Energy",url:"https://www.nrdc.org/resources/data-center-efficiency-assessment"}],
-   ncrs:{tipping_threshold:8,conformity_trap_risk:7,benefit_visibility:9,penalty_reduction:6,broad_angle_potential:8,leader_persistence:7,overall_readiness:45},wefCategory:"Environmental",
-   intervention_levers:"Environmental justice framing connects AI expansion to local water scarcity. Regulatory windows in drought-affected states.",deployWindow:"act-now",trajectory:"↑↑",slogans:["#AIWaterCrisis","Water > Data Centers","Cool the servers not the planet"]},
-
-  {id:124,name:"Meta Teen Mental Health — Big Tobacco Moment",region:"United States",year:2026,failed:false,
-   issue:"Meta knowingly harmed teenage girls and suppressed internal research — the same playbook as Big Tobacco.",
-   description:"Internal Facebook/Instagram documents — leaked by Frances Haugen in 2021 and now entering federal court discovery — prove Meta knew Instagram worsened body image, depression, and suicidal ideation in teenage girls. 42+ state AGs have filed suit. The MDL (Multi-District Litigation) consolidating hundreds of cases has 2026 trial dates. The analogy to 1990s tobacco litigation is precise: the industry knew, suppressed findings, and kept marketing to minors.",
-   whyNow:"MDL trial dates in 2026 will force internal documents into public record. Surgeon General Vivek Murthy issued a formal advisory calling social media a public health crisis. The Kids Online Safety Act has bipartisan support. This is the deposition phase — the moment before the dam breaks.",
-   keyOrgs:[{name:"Center for Humane Technology",url:"https://www.humanetech.com"},{name:"Fairplay for Kids",url:"https://fairplayforkids.org"},{name:"Common Sense Media",url:"https://www.commonsensemedia.org"},{name:"State AG coalition",url:"https://naag.org"}],
-   regulatoryWindow:"Kids Online Safety Act (KOSA) Senate passage 2024. COPPA 2.0 pending. MDL trial dates 2026. FTC investigation ongoing.",
-   sources:[{title:"WSJ — The Facebook Files",url:"https://www.wsj.com/articles/the-facebook-files-11631713039"},{title:"Surgeon General Advisory on Social Media",url:"https://www.hhs.gov/surgeongeneral/priorities/youth-mental-health/social-media/index.html"},{title:"Center for Humane Technology",url:"https://www.humanetech.com/youth"}],
-   ncrs:{tipping_threshold:9,conformity_trap_risk:8,benefit_visibility:9,penalty_reduction:8,broad_angle_potential:9,leader_persistence:8,overall_readiness:51},wefCategory:"Societal",
-   intervention_levers:"State AG coalition provides litigation infrastructure. Internal documents (à la tobacco) create accountability narrative.",deployWindow:"act-now",trajectory:"↑↑",slogans:["#ProtectKidsOnline","Meta knew","Social media is not safe for kids"]},
-
-  {id:142,name:"France Far-Right Municipal Conquest",region:"France",year:2026,failed:false,
-   issue:"Rassemblement National achieving best-ever municipal election results, normalizing far-right governance at local level.",
-   description:"The Rassemblement National's March 15-22, 2026 municipal election results mark a qualitative shift — from parliamentary opposition to actual governing power in hundreds of French cities. Once in power, RN mayors have restricted cultural funding, limited civil society access, and changed local policing priorities. The pattern mirrors how the far right consolidated power in Italy and Hungary: local government first, then national.",
-   whyNow:"RN is governing rather than just opposing. The cultural and institutional changes at municipal level are happening now — libraries, cultural centers, anti-discrimination offices being defunded. The window to document and resist is open before these become permanent governance norms.",
-   keyOrgs:[{name:"La France Insoumise",url:"https://lafranceinsoumise.fr"},{name:"SOS Racisme",url:"https://www.sos-racisme.org"},{name:"LICRA",url:"https://www.licra.org"},{name:"Observatoire des municipalités RN",url:""}],
-   regulatoryWindow:"French constitutional provisions on municipal governance. EU Rule of Law framework. Council of Europe ECHR oversight.",
-   sources:[{title:"Le Monde — Résultats Municipales 2026",url:"https://www.lemonde.fr/politique/"},{title:"Fondation Jean-Jaurès — Rapport RN Municipal",url:"https://www.jean-jaures.org"},{title:"Libération — RN au pouvoir local",url:"https://www.liberation.fr"}],
-   ncrs:{tipping_threshold:9,conformity_trap_risk:8,benefit_visibility:8,penalty_reduction:6,broad_angle_potential:8,leader_persistence:8,overall_readiness:47},wefCategory:"Geopolitical",deployWindow:"act-now",trajectory:"↑↑",slogans:["#RésistanceLocale","La démocratie se défend","Non au RN"]},
-
-  {id:143,name:"Marine Le Pen Appeal — Democracy on Trial",region:"France",year:2026,failed:false,
-   issue:"49% of French voters support a party whose leader may be legally barred from elections for embezzlement.",
-   description:"Marine Le Pen's July 7, 2026 appeal against her 5-year election ban (for embezzling €4.4M of EU funds) creates a constitutional moment: if upheld, the most popular politician in France is barred from the 2027 presidential election. If overturned, it signals that laws don't apply to populist leaders. RN has already framed any conviction as judicial persecution — making this a test of rule-of-law norms under democratic pressure.",
-   whyNow:"The appeal verdict date (July 7, 2026) is 9 months before the 2027 presidential election. However the court rules, the result will either galvanize or deflate democratic norms. Civil society needs to be organized with clear messaging frameworks in advance.",
-   keyOrgs:[{name:"Transparency International France",url:"https://www.transparency-france.org"},{name:"Anticor",url:"https://www.anticor.org"},{name:"ATTAC France",url:"https://www.france.attac.org"}],
-   regulatoryWindow:"Court of Appeal verdict July 7, 2026. Potential ECHR challenge. 2027 presidential election calendar.",
-   sources:[{title:"France 24 — Le Pen Trial Timeline",url:"https://www.france24.com/en/europe/20240323-le-pen-faces-parliamentary-expenses-fraud-trial"},{title:"Euronews — French Democracy",url:"https://www.euronews.com/my-europe/2026/03/03/france"},{title:"Transparency International — Fraud Case",url:"https://www.transparency.org/en/news"}],
-   ncrs:{tipping_threshold:8,conformity_trap_risk:6,benefit_visibility:8,penalty_reduction:5,broad_angle_potential:8,leader_persistence:7,overall_readiness:42},wefCategory:"Societal",deployWindow:"act-now",trajectory:"↑",slogans:["#DémocratieSousCondition","Personne n'est au-dessus de la loi","Justice pour tous"]},
-
-  {id:144,name:"France Anti-Police Violence / Nahel Trial",region:"France",year:2026,failed:false,
-   issue:"The Nahel Merzouk murder trial — point-blank shooting of 17-year-old by police — becomes France's racial justice moment.",
-   description:"Officer Florian M.'s murder trial for the point-blank shooting of 17-year-old Nahel Merzouk (June 27, 2023) — captured on video, indisputable — is France's George Floyd moment. The 2023 riots brought 45,000 police, 3,000+ arrested. The trial in mid-2026 will either affirm or deny accountability. France's system of qualified immunity for police (the IGPN 'police des polices') is structurally similar to the pre-2020 US system.",
-   whyNow:"The trial date creates a defined accountability moment. ECHR has ongoing proceedings. French law reform on police use of force is actively debated in the National Assembly. The BLM playbook — video evidence, demand for systemic accountability — directly applies.",
-   keyOrgs:[{name:"Justice pour Nahel",url:""},{name:"SOS Racisme",url:"https://www.sos-racisme.org"},{name:"Amnesty International France",url:"https://www.amnesty.fr"},{name:"Ligue des droits de l'homme",url:"https://www.ldh-france.org"}],
-   regulatoryWindow:"Criminal trial mid-2026. ECHR proceedings. French National Assembly police reform bills.",
-   sources:[{title:"Le Monde — Procès Nahel Merzouk",url:"https://www.lemonde.fr/police-justice/"},{title:"Amnesty France — Violences policières",url:"https://www.amnesty.fr/liberte-d-expression/actualites/violences-policieres-en-france"},{title:"Human Rights Watch — France Police",url:"https://www.hrw.org/world-report/2024/country-chapters/france"}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:6,benefit_visibility:8,penalty_reduction:5,broad_angle_potential:8,leader_persistence:7,overall_readiness:41},wefCategory:"Societal",
-   intervention_levers:"Coalition between racial justice and police accountability movements. ECHR ruling provides international pressure.",deployWindow:"act-now",trajectory:"↑",slogans:["#JusticePourNahel","Vérité et justice","Violences policières = crime d'État"]},
-
-  // ===== NEW EMERGING TRENDS (ids 145+) =====
-
-  {id:145,name:"AI Surveillance Expansion — Schools, Workplaces, Public Space",region:"United States/Global",year:2026,failed:false,
-   issue:"Facial recognition and AI monitoring expanding beyond law enforcement into schools, workplaces, and public spaces with minimal legal oversight.",
-   description:"What started with police body cameras has become ubiquitous surveillance: Clearview AI in schools, Amazon Rekognition in warehouses, China-built cameras in western cities, emotion-detection software in job interviews. 109 US cities and the entire EU have banned or restricted facial recognition in public spaces — but the corporate sector remains largely unregulated. Workers can be fired based on emotion-detection scores. Students are profiled before they commit any act. Facial recognition errors run 10-100x higher for Black and brown faces.",
-   whyNow:"The EU AI Act begins enforcing biometric surveillance bans in public spaces from August 2026. US federal legislation is stalled but 15+ states have active bills. The 'school-to-prison pipeline' framing connects this to racial justice movements. Amazon and Microsoft face shareholder resolutions on facial recognition.",
-   keyOrgs:[{name:"Algorithmic Justice League",url:"https://www.ajl.org"},{name:"Electronic Frontier Foundation",url:"https://www.eff.org/issues/facial-recognition"},{name:"ACLU — Surveillance",url:"https://www.aclu.org/know-your-rights/surveillance-by-schools"},{name:"Fight for the Future",url:"https://www.banfacialrecognition.com"}],
-   regulatoryWindow:"EU AI Act biometric surveillance ban August 2026. US federal Facial Recognition and Biometric Technology Moratorium Act. State BIPA-style laws in 15+ states.",
-   sources:[{title:"ACLU — Face Surveillance",url:"https://www.aclu.org/news/privacy-technology/america-cant-ban-face-surveillance-in-schools"},{title:"Algorithmic Justice League",url:"https://www.ajl.org"},{title:"Fight for the Future — Ban Facial Recognition",url:"https://www.banfacialrecognition.com"}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:6,benefit_visibility:8,penalty_reduction:6,broad_angle_potential:8,leader_persistence:7,overall_readiness:42},wefCategory:"Technological",deployWindow:"act-now",trajectory:"↑↑",
-   slogans:["#BanFacialRecognition","My face is not your data","Surveillance is not safety"]},
-
-  {id:146,name:"Platform Power / EU Digital Services Act Enforcement",region:"Europe/Global",year:2026,failed:false,
-   issue:"EU forcing Big Tech to actually moderate harmful content and open algorithms — first major test of platform accountability law.",
-   description:"The EU Digital Services Act (DSA) is in full enforcement as of 2024, requiring very large platforms to audit algorithms, remove illegal content, and provide researcher data access. The European Commission has launched formal investigations against X (Twitter), TikTok, Meta, and YouTube. TikTok faces €1.8B fines. X/Twitter has been designated a non-compliant VLOP (Very Large Online Platform). This is the first real test of whether democracies can hold platforms accountable.",
-   whyNow:"The Commission's 2026 enforcement actions are reaching fine-and-compliance phase. TikTok ban debates in US and EU are converging. Meta's algorithm transparency lawsuit in the US federal courts has a 2026 hearing. The DSA creates a precedent that other jurisdictions are watching to replicate.",
-   keyOrgs:[{name:"European Commission — DG CONNECT",url:"https://digital-strategy.ec.europa.eu/en/policies/digital-services-act-package"},{name:"EDRi (European Digital Rights)",url:"https://edri.org"},{name:"Mozilla Foundation",url:"https://foundation.mozilla.org"},{name:"AlgorithmWatch",url:"https://algorithmwatch.org"}],
-   regulatoryWindow:"DSA full enforcement ongoing. EC investigations against X, TikTok, Meta in progress. US platform liability reform debates.",
-   sources:[{title:"European Commission — DSA Enforcement",url:"https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/europe-fit-digital-age/digital-services-act_en"},{title:"AlgorithmWatch — DSA Tracker",url:"https://algorithmwatch.org/en/dsa-tracker/"},{title:"EDRi — Platform Accountability",url:"https://edri.org/our-work/platformaccountability/"}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:6,benefit_visibility:8,penalty_reduction:7,broad_angle_potential:7,leader_persistence:7,overall_readiness:42},wefCategory:"Technological",deployWindow:"act-now",trajectory:"↑",
-   slogans:["#DigitalServicesAct","Algorithms are not neutral","Make platforms accountable"]},
-
-  {id:147,name:"AI Worker Displacement — Hollywood, Warehouses, White Collar",region:"United States/Global",year:2026,failed:false,
-   issue:"AI automation eliminating jobs faster than new ones are created, with no social safety net or transition support.",
-   description:"The SAG-AFTRA and WGA strikes of 2023 won contractual AI protections — the first labor agreements explicitly governing AI use. UPS and Amazon are deploying warehouse automation at scale, reducing headcount by 30-40%. McKinsey projects 400 million jobs globally at high automation risk by 2030. White-collar workers in law, accounting, and journalism are seeing AI replace entry-level positions. The Hollywood precedent is the playbook for every sector.",
-   whyNow:"The Hollywood contracts expire in 2026, creating a renegotiation window. Amazon's warehouse automation expansion is happening now. Multiple countries (UK, Germany, France) have active AI-and-labor policy processes. The UAW, Teamsters, and SEIU are building AI task forces. This is the formation window for labor's AI response.",
-   keyOrgs:[{name:"SAG-AFTRA",url:"https://www.sagaftra.org"},{name:"WGA — Writers Guild",url:"https://www.wga.org"},{name:"AFL-CIO Technology Institute",url:"https://www.aflcio.org/technology"},{name:"Warehouse Workers for Justice",url:"https://www.warehouseworker.org"}],
-   regulatoryWindow:"SAG-AFTRA contract renegotiation 2026. EU AI Act high-risk employment applications August 2026. US AI Accountability Act pending.",
-   sources:[{title:"SAG-AFTRA AI Agreement",url:"https://www.sagaftra.org/sag-aftra-reaches-tentative-agreement-ai"},{title:"WGA — AI and Writing",url:"https://www.wga.org/the-guild/about-the-guild/artificial-intelligence"},{title:"AFL-CIO — Workers and AI",url:"https://www.aflcio.org/technology/workers-and-artificial-intelligence"}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:6,benefit_visibility:8,penalty_reduction:6,broad_angle_potential:8,leader_persistence:7,overall_readiness:42},wefCategory:"Economic",deployWindow:"prepare",trajectory:"↑",
-   slogans:["#AINotOurReplacement","Writers are not prompts","Automate profits share the gains"]},
-
-  {id:148,name:"Climate Attribution Lawsuits — Cities vs. Fossil Fuel Companies",region:"United States/Global",year:2026,failed:false,
-   issue:"Cities and states suing fossil fuel majors for billions in climate damages — following the tobacco litigation model.",
-   description:"Over 30 US cities and states — including New York, Chicago, Honolulu, and California — have filed suit against ExxonMobil, Shell, BP, and Chevron, alleging the companies knew about climate change since the 1970s, funded denial, and caused specific, calculable damages. The cases are out of the dismissal phase and entering discovery. Internal Exxon documents, already obtained, show projections of sea level rise as far back as 1982. The Big Tobacco parallel is exact: industry knew, suppressed, and marketed aggressively.",
-   whyNow:"Courts have cleared the way for discovery — the deposition phase begins in 2025-2026. Internal documents will become public record. Hawaii's case has a 2025 trial date. The IPCC attribution science now makes it possible to quantify specific damages caused by specific emissions. This is the window before settlements or verdicts.",
-   keyOrgs:[{name:"Earthjustice",url:"https://earthjustice.org"},{name:"ClientEarth",url:"https://www.clientearth.org"},{name:"Center for Climate Integrity",url:"https://climateintegrity.org"},{name:"Our Children's Trust",url:"https://www.ourchildrenstrust.org"}],
-   regulatoryWindow:"Hawaii case trial 2025. NYC, California, and Colorado cases entering discovery 2026. EU corporate sustainability due diligence directive.",
-   sources:[{title:"Center for Climate Integrity — Litigation Tracker",url:"https://climateintegrity.org/climate-litigation"},{title:"Columbia Law — Climate Litigation Database",url:"https://climatecasechart.com"},{title:"The Guardian — Fossil Fuel Lawsuits",url:"https://www.theguardian.com/environment/climate-litigation"}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:6,benefit_visibility:8,penalty_reduction:6,broad_angle_potential:8,leader_persistence:8,overall_readiness:43},wefCategory:"Environmental",deployWindow:"act-now",trajectory:"↑↑",
-   slogans:["#FossilFuelAccountability","They knew","Make polluters pay"]},
-
-  {id:149,name:"Youth Mental Health / Social Media Platform Liability",region:"United States/Global",year:2026,failed:false,
-   issue:"Social media platforms designed to addict children facing a wave of state legislation, federal suits, and a Surgeon General advisory — a paradigm shift in platform liability.",
-   description:"The US Surgeon General issued an unprecedented advisory calling social media a public health crisis for youth (2023). 42+ state AGs sued Meta. The Kids Online Safety Act passed the Senate 91-3 in 2024. Australia banned social media for under-16s. Florida banned it for under-14s. The MDL against Meta, TikTok, Snap, and YouTube consolidates 1,000+ lawsuits alleging the platforms knowingly designed addictive features targeting children. Internal documents proving Meta's knowledge are now in discovery.",
-   whyNow:"MDL trial dates in 2026 will force documents into public view. Australia's ban (Nov 2024) demonstrated political feasibility. The Surgeon General's push for warning labels has bipartisan support in Congress. Several states have passed age verification laws already being enforced.",
-   keyOrgs:[{name:"Center for Humane Technology",url:"https://www.humanetech.com/youth"},{name:"Fairplay for Kids",url:"https://fairplayforkids.org"},{name:"Common Sense Media",url:"https://www.commonsensemedia.org/research/the-common-sense-census-media-use-by-tweens-and-teens"},{name:"ParentsTogether",url:"https://parents-together.org"}],
-   regulatoryWindow:"Kids Online Safety Act pending House vote. MDL 2026 trial dates. Australia's ban precedent. EU Digital Services Act under-18 protections.",
-   sources:[{title:"Surgeon General Advisory — Social Media",url:"https://www.hhs.gov/surgeongeneral/priorities/youth-mental-health/social-media/index.html"},{title:"KOSA — Senate Vote",url:"https://www.congress.gov/bill/118th-congress/senate-bill/1409"},{title:"Center for Humane Technology — Youth",url:"https://www.humanetech.com/youth"}],
-   ncrs:{tipping_threshold:8,conformity_trap_risk:7,benefit_visibility:9,penalty_reduction:7,broad_angle_potential:9,leader_persistence:8,overall_readiness:48},wefCategory:"Societal",deployWindow:"act-now",trajectory:"↑↑",
-   slogans:["#ProtectKidsOnline","Social media is not safe for kids","Warn parents now"]},
-
-  {id:150,name:"Anti-SLAPP / Press Freedom & Journalist Surveillance",region:"United States/Global",year:2026,failed:false,
-   issue:"Corporations and governments using litigation and surveillance to silence journalists and whistleblowers — a direct attack on the information commons.",
-   description:"Strategic Lawsuits Against Public Participation (SLAPPs) have become a primary tool to silence investigative journalists: Giuliani v. Georgia election workers, billionaires suing reporters, and the $1.3B Dominion-Fox settlement normalized weaponizing defamation law. Simultaneously, the NSO Group Pegasus spyware infected phones of 50+ journalists, and the US prosecuted more whistleblowers under the Espionage Act than all prior administrations combined. A federal anti-SLAPP law has been proposed but not passed.",
-   whyNow:"The Pegasus Project documentation (2021-2024) has created an evidentiary record. The European Anti-SLAPP Directive was adopted in 2024. Whistleblower prosecutions are escalating under the current US administration. The Freedom of the Press Foundation tracks an accelerating pattern.",
-   keyOrgs:[{name:"Freedom of the Press Foundation",url:"https://freedom.press"},{name:"Committee to Protect Journalists",url:"https://cpj.org"},{name:"Reporters Without Borders",url:"https://rsf.org"},{name:"Electronic Frontier Foundation",url:"https://www.eff.org/issues/bloggers/legal/threat/slapp"}],
-   regulatoryWindow:"EU Anti-SLAPP Directive 2024. US SPEAK FREE Act pending. Shield law debates in Congress.",
-   sources:[{title:"Freedom of the Press Foundation",url:"https://freedom.press"},{title:"RSF — Press Freedom Index 2025",url:"https://rsf.org/en/index"},{title:"CPJ — Journalist Protection",url:"https://cpj.org/safety/"}],
-   ncrs:{tipping_threshold:6,conformity_trap_risk:6,benefit_visibility:7,penalty_reduction:5,broad_angle_potential:7,leader_persistence:7,overall_readiness:38},wefCategory:"Societal",deployWindow:"prepare",trajectory:"↑",
-   slogans:["#ProtectJournalists","SLAPP suits silence truth","A free press is not optional"]},
-
-  {id:151,name:"Extreme Weather Insurance Collapse — Florida & California",region:"United States",year:2026,failed:false,
-   issue:"Private insurance markets collapsing in climate-vulnerable states as actuaries price in reality that politicians deny.",
-   description:"State Farm, Allstate, Farmers, and 7 other major insurers have withdrawn from California and/or Florida entirely. 1.2 million Florida homeowners are now on the state's 'insurer of last resort' (Citizens). Average California home insurance has risen 300% in high-risk areas. This is the market acknowledging what politicians deny: climate change makes coastal and wildfire-prone property uninsurable at current prices. The insurance collapse is a direct feedback loop from climate inaction — and the first loss that middle-class homeowners feel in their wallets.",
-   whyNow:"FEMA's flood map revision (2026) will reclassify millions of properties as high-risk, triggering mandatory flood insurance requirements and mortgage denials. California's FAIR Plan is approaching insolvency. This creates a middle-class constituency for climate action who've never cared before.",
-   keyOrgs:[{name:"Environmental Defense Fund",url:"https://www.edf.org"},{name:"Natural Resources Defense Council",url:"https://www.nrdc.org"},{name:"First Street Foundation",url:"https://firststreet.org"},{name:"Center for American Progress",url:"https://www.americanprogress.org"}],
-   regulatoryWindow:"FEMA flood map revision 2026. California Department of Insurance emergency rulemaking. Congress flood insurance program reauthorization.",
-   sources:[{title:"First Street Foundation — Climate Risk",url:"https://firststreet.org/research-library/"},{title:"NYT — Insurance Companies Leave California",url:"https://www.nytimes.com/2023/06/01/business/state-farm-california-home-insurance.html"},{title:"ProPublica — Florida Insurance Crisis",url:"https://www.propublica.org/series/climate-insurance"}],
-   ncrs:{tipping_threshold:8,conformity_trap_risk:7,benefit_visibility:9,penalty_reduction:6,broad_angle_potential:8,leader_persistence:7,overall_readiness:45},wefCategory:"Environmental",deployWindow:"act-now",trajectory:"↑↑",
-   slogans:["#ClimateInsurance","When the market prices in reality","Uninsurable = uninhabitable"]},
-
-  {id:152,name:"Deep Sea Mining Moratorium Battle",region:"Global",year:2026,failed:false,
-   issue:"Extractive industry racing to mine Pacific seafloor for EV battery minerals before international regulations finalized.",
-   description:"The International Seabed Authority (ISA) is under pressure from mining companies (led by The Metals Company/DeepGreen backed by Canada's TMC) to issue the first deep-sea mining licenses in the Clarion-Clipperton Zone of the Pacific — 10 million km² of largely unexplored seafloor. 21 countries including France, Germany, Chile, and Pacific Island nations have called for a moratorium. Scientists warn that sediment plumes from mining could disrupt oxygen cycles across the Pacific. The ISA's own legal counsel says regulations aren't ready.",
-   whyNow:"The ISA Council meeting in 2026 is the critical governance moment. Norway approved licenses in its EEZ in 2024 against international protest. COP31 in Australia creates a compound pressure point. Pacific Island nations — already fighting climate change — have existential stakes.",
-   keyOrgs:[{name:"Deep Sea Conservation Coalition",url:"https://www.savethehighseas.org"},{name:"Pacific Community (SPC)",url:"https://www.spc.int"},{name:"Fauna & Flora International",url:"https://www.fauna-flora.org"},{name:"International Union for Conservation of Nature",url:"https://www.iucn.org"}],
-   regulatoryWindow:"ISA Council 2026 meeting. COP31 Australia November 2026. High Seas Treaty ratification ongoing.",
-   sources:[{title:"Deep Sea Conservation Coalition",url:"https://www.savethehighseas.org/deep-sea-mining/"},{title:"Nature — Deep Sea Mining Science",url:"https://www.nature.com/articles/d41586-021-01400-3"},{title:"Pacific Community — DSM Position",url:"https://www.spc.int/updates/news/press-releases/2021/06/pacific-community-reaffirms-support-for-deep-sea-mining-moratorium"}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:6,benefit_visibility:7,penalty_reduction:6,broad_angle_potential:7,leader_persistence:8,overall_readiness:41},wefCategory:"Environmental",deployWindow:"act-now",trajectory:"↑",
-   slogans:["#ProtectTheDeepSea","The deep ocean is not a mine","Moratorium now"]},
-
-  {id:153,name:"PFAS Forever Chemicals — Contamination & Accountability",region:"United States/Global",year:2026,failed:false,
-   issue:"97% of Americans have PFAS in their blood; EPA just set near-zero limits; industry fighting back while contamination is irreversible.",
-   description:"Per- and polyfluoroalkyl substances (PFAS) — 'forever chemicals' used in non-stick cookware, food packaging, firefighting foam, and hundreds of industrial applications — have contaminated virtually every water supply in the US. The EPA set maximum contamination limits for 6 PFAS at near-zero levels in April 2024, triggering massive compliance costs and industry lawsuits. 3M settled for $10.3 billion. DuPont settled for $1.18 billion. But the contamination is permanent — PFAS don't break down in the environment or human bodies.",
-   whyNow:"The EPA MCL (Maximum Contaminant Level) rule took effect 2024 — water utilities must comply by 2027. 3M and DuPont settlements create accountability precedent. Congressional Republicans are attempting to roll back the EPA rules. The health equity angle (communities of color near military bases have highest exposure) is underreported.",
-   keyOrgs:[{name:"Environmental Working Group",url:"https://www.ewg.org/tapwater/pfas"},{name:"PEER — Public Employees for Environmental Responsibility",url:"https://www.peer.org"},{name:"Environmental Defense Fund",url:"https://www.edf.org"},{name:"Earthjustice",url:"https://earthjustice.org/issues/chemical-safety"}],
-   regulatoryWindow:"EPA PFAS MCL compliance deadline 2027. DOD PFAS cleanup mandate. Congressional rollback attempts 2026.",
-   sources:[{title:"EPA — PFAS National Primary Drinking Water Regulation",url:"https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas"},{title:"EWG — PFAS Contamination Map",url:"https://www.ewg.org/research/national-pfas-testing/"},{title:"Environmental Health News",url:"https://www.ehn.org/pfas-contamination"}],
-   ncrs:{tipping_threshold:8,conformity_trap_risk:7,benefit_visibility:8,penalty_reduction:7,broad_angle_potential:8,leader_persistence:7,overall_readiness:45},wefCategory:"Environmental",deployWindow:"act-now",trajectory:"↑",
-   slogans:["#BanPFAS","Forever chemicals forever problem","Clean water is a right"]},
-
-  // ===== UN GLOBAL CASES 2026 (IDs 200-211) =====
-
-  {id:200,name:"Global Plastics Treaty (INC-5.4 Negotiations)",region:"Global",year:2026,failed:false,
-   issue:"Plastic Pollution",
-   description:"The UN Intergovernmental Negotiating Committee (INC) is working toward a legally binding global plastics treaty covering the full plastic lifecycle. After stalled negotiations at INC-5.1 (Busan, Nov 2024) and INC-5.2 (Geneva, Aug 2025) and the resignation of the chair, a new chair (Julio Cordano of Chile) was elected at the procedural INC-5.3 session on Feb 7, 2026. Substantive negotiations expected at INC-5.4 (date/location TBD, mid-2026).",
-   whyNow:"Negotiations are at a critical inflection point: a new chair has been elected after months of obstruction. Civil society pushing for a reset with an ambitious, legally binding treaty that addresses plastic production, not just waste. The INC-5.4 session is the next major make-or-break moment before the process loses all momentum.",
-   keyOrgs:[{name:"Center for International Environmental Law (CIEL)",url:"https://www.ciel.org"},{name:"UNEP INC Secretariat",url:"https://www.unep.org/inc-plastic-pollution"},{name:"Break Free From Plastic",url:"https://www.breakfreefromplastic.org"},{name:"High Ambition Coalition to End Plastic Pollution",url:"https://hactoendplasticpollution.org"}],
-   regulatoryWindow:"INC-5.4 (mid-2026, TBD) is the next formal negotiation session. Window for civil society pressure is open NOW ahead of scheduling and text finalization.",
-   sources:[{title:"CIEL — INC-5.3 Reaction",url:"https://www.ciel.org/news/inc-5-3-reaction/",verified:true},{title:"UNEP INC Plastic Pollution Hub",url:"https://www.unep.org/inc-plastic-pollution",verified:true}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:4,benefit_visibility:8,penalty_reduction:7,broad_angle_potential:9,leader_persistence:6,overall_readiness:41},wefCategory:"Environmental",deployWindow:"act-now",trajectory:"↑",
-   slogans:["#EndPlasticPollution","#TurnOffTheTap","Break Free From Plastic","#PlasticsTreaty"],tags:["treaty-path","compound-crisis"]},
-
-  {id:201,name:"BBNJ High Seas Treaty — First COP",region:"Global",year:2026,failed:false,
-   issue:"Ocean Governance / Biodiversity",
-   description:"The UN High Seas Treaty (BBNJ Agreement — Biodiversity Beyond National Jurisdiction) entered into force on January 17, 2026, after 60 countries ratified. It creates the first legal framework to protect marine biodiversity in international waters covering ~50% of Earth's surface. The first Conference of Parties (COP1) must be held within one year of entry into force.",
-   whyNow:"COP1 will set the rules for marine protected areas, environmental impact assessments, and benefit-sharing of marine genetic resources for decades. Civil society has a narrow window to shape implementation mechanisms. The 30x30 ocean protection target requires urgent designation of high seas MPAs starting now.",
-   keyOrgs:[{name:"High Seas Alliance",url:"https://highseasalliance.org"},{name:"Ocean Conservancy",url:"https://oceanconservancy.org"},{name:"World Resources Institute — Oceans",url:"https://www.wri.org/insights/high-seas-treaty-explainer"}],
-   regulatoryWindow:"PrepCom 3 (March 23–April 2, 2026) and COP1 (by Jan 2027) are key institutional windows. MPA nominations and benefit-sharing rules being written NOW.",
-   sources:[{title:"High Seas Alliance — Treaty Enters Into Force",url:"https://highseasalliance.org/2026/01/16/historic-high-seas-treaty-enters-into-force-launching-a-new-era-of-global-ocean-governance/",verified:true}],
-   ncrs:{tipping_threshold:6,conformity_trap_risk:5,benefit_visibility:7,penalty_reduction:6,broad_angle_potential:8,leader_persistence:7,overall_readiness:39},wefCategory:"Environmental",deployWindow:"act-now",trajectory:"↑↑",
-   slogans:["#HighSeasTreaty","#30x30","#ProtectTheHighSeas"],tags:["treaty-path","biodiversity"]},
-
-  {id:202,name:"COP31 — Climate Justice & Fossil Fuel Phase-Out",region:"Global",year:2026,failed:false,
-   issue:"Climate Change",
-   description:"The 31st UN Climate Conference (COP31) will be hosted November 9–20, 2026, with Australia as President of Negotiations and a Pacific pre-COP co-hosted by Australia and Pacific island nations. This COP is the first major climate check-in after the 2025 Global Stocktake, and is expected to pressure countries to update their NDCs for 2035 targets.",
-   whyNow:"Australia's presidency creates tension: a coal-exporting nation leading climate negotiations. Civil society mobilizing to demand Australia prove climate leadership through domestic fossil fuel phase-out. Pacific islands provide high emotional stakes. Loss and Damage Fund, NDC ambition, and fossil fuel non-proliferation treaty are key pressure points.",
-   keyOrgs:[{name:"WWF Australia",url:"https://wwf.org.au/what-we-do/climate/cop31-australias-opportunity/"},{name:"Australian Youth Climate Coalition (AYCC)",url:"https://www.aycc.org.au"},{name:"350.org Pacific",url:"https://350.org"},{name:"Pacific Climate Warriors",url:"https://www.pacificclimatewarriors.org"}],
-   regulatoryWindow:"NDC 2035 targets due by COP31. Loss and Damage Fund capitalization, $1.3 trillion climate finance goal under NCQG are active negotiation items.",
-   sources:[{title:"WWF Australia — COP31",url:"https://wwf.org.au/what-we-do/climate/cop31-australias-opportunity/",verified:true},{title:"UNFCCC — Road to COP31",url:"https://unfccc.int/cop31/the-road-to-antalya",verified:true}],
-   ncrs:{tipping_threshold:8,conformity_trap_risk:6,benefit_visibility:7,penalty_reduction:7,broad_angle_potential:9,leader_persistence:8,overall_readiness:45},wefCategory:"Environmental",deployWindow:"prepare",trajectory:"↑↑",
-   slogans:["#COP31","#FossilFuelPhaseOut","#LossAndDamage","#PacificsCOP","#ClimateJustice"],tags:["treaty-path","climate"]},
-
-  {id:203,name:"Loss and Damage Fund — Civil Society Mobilization",region:"Global",year:2026,failed:false,
-   issue:"Climate Finance / Climate Justice",
-   description:"The Fund for Responding to Loss and Damage (FRLD), established at COP27 and operationalized at COP28, is the world's first dedicated mechanism to compensate developing nations for climate harms they did not cause. Civil society is demanding at least $400 billion/year in disbursements through the FRLD, and $724 billion in new grants under the New Collective Quantified Goal (NCQG) by 2030.",
-   whyNow:"The FRLD Board is operationalizing direct access, governance, and eligibility rules right now in 2026. Early Board decisions will determine whether the fund reaches frontline communities or gets captured by multilateral bureaucracy. The Loss and Damage Youth Coalition (900+ members, 70+ countries) is a rising mobilization force.",
-   keyOrgs:[{name:"Loss and Damage Collaboration",url:"https://www.lossanddamagecollaboration.org"},{name:"Loss and Damage Youth Coalition",url:"https://ldyouth.org"},{name:"Climate Action Network International",url:"https://climatenetwork.org"}],
-   regulatoryWindow:"FRLD Board sessions in 2026 are setting direct access rules and first disbursement mechanisms. COP31 (Nov 2026) is the next major capitalization pressure point.",
-   sources:[{title:"Loss and Damage Collaboration — Finance Project",url:"https://www.lossanddamagecollaboration.org/loss-and-damage-finance-project",verified:true},{title:"FRLD Board — Official",url:"https://www.frld.org/board",verified:true}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:5,benefit_visibility:8,penalty_reduction:8,broad_angle_potential:8,leader_persistence:7,overall_readiness:43},wefCategory:"Geopolitical",deployWindow:"act-now",trajectory:"↑",
-   slogans:["#LossAndDamage","#PayUpForClimateJustice","#ClimateJustice"],tags:["climate-finance","global-south"]},
-
-  {id:204,name:"WHO Pandemic Accord — Ratification & Implementation",region:"Global",year:2026,failed:false,
-   issue:"Global Health / Health Equity",
-   description:"The WHO Pandemic Agreement (Accord) was agreed in principle at the WHO Intergovernmental Negotiating Body (INB) in April 2025 and adopted at the World Health Assembly in May 2025. It is now in the ratification phase in 2026. Civil society celebrated the deal as a 'first step' but criticized diluted provisions on intellectual property, technology transfer, and access to medical countermeasures.",
-   whyNow:"The accord's effectiveness depends entirely on how ambiguous provisions on IP waivers, pathogen sharing (PABS system), and equitable access are interpreted in implementing regulations. Big Pharma lobbied hard to weaken the text; now civil society must push governments to implement strongly. WHA79 (May 2026) is the next major review.",
-   keyOrgs:[{name:"People's Medicines Alliance",url:"https://peoplesmedicines.org"},{name:"Médecins Sans Frontières — Access Campaign",url:"https://www.msf.org/access-medicines"},{name:"Oxfam Health",url:"https://www.oxfam.org/en/what-we-do/issues/health"}],
-   regulatoryWindow:"WHA79 (May 2026) is the next major WHO governance moment. PABS implementing agreement negotiations are ongoing in 2026.",
-   sources:[{title:"People's Medicines Alliance — WHO Agreement Reaction",url:"https://peoplesmedicines.org/resources/media-releases/who-pandemic-agreement-must-only-be-the-first-step/",verified:true}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:6,benefit_visibility:7,penalty_reduction:8,broad_angle_potential:8,leader_persistence:7,overall_readiness:43},wefCategory:"Societal",deployWindow:"prepare",trajectory:"↑",
-   slogans:["#PandemicTreaty","#PeoplesVaccine","#HealthEquity"],tags:["health-equity","pandemic-prep"]},
-
-  {id:205,name:"Stop Killer Robots — Autonomous Weapons Treaty",region:"Global",year:2026,failed:false,
-   issue:"Disarmament / AI Ethics",
-   description:"The Stop Killer Robots coalition (274+ organizations) is campaigning for a binding international treaty to ban fully autonomous weapons systems that can select and attack targets without human control. The UN General Assembly's First Committee adopted resolutions on autonomous weapons for three consecutive years. A growing bloc of states has signaled readiness to start treaty negotiations in 2026.",
-   whyNow:"AI-driven autonomous targeting is being deployed in active conflicts (Gaza, Ukraine), making the issue viscerally urgent. A UNGA resolution in November 2025 showed growing state consensus. The UN Secretary-General has called these weapons 'morally repugnant.' 2026–2027 is the window for formal treaty mandate.",
-   keyOrgs:[{name:"Stop Killer Robots",url:"https://stopkillerrobots.org"},{name:"Human Rights Watch — Arms",url:"https://www.hrw.org/topic/arms"},{name:"Amnesty International — Arms Control",url:"https://www.amnesty.org/en/what-we-do/arms-control/"},{name:"Article 36",url:"https://article36.org"}],
-   regulatoryWindow:"Conference on Disarmament (Jan–Mar 2026, Geneva), First Committee UNGA (Oct–Nov 2026). 2026 is the critical year for escalating from resolutions to formal treaty negotiations mandate.",
-   sources:[{title:"Stop Killer Robots — News",url:"https://stopkillerrobots.org/news/",verified:true},{title:"Stop Killer Robots Homepage",url:"https://stopkillerrobots.org",verified:true}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:4,benefit_visibility:8,penalty_reduction:9,broad_angle_potential:9,leader_persistence:8,overall_readiness:45},wefCategory:"Technological",deployWindow:"prepare",trajectory:"↑↑",
-   slogans:["#StopKillerRobots","#BanKillerRobots","Keep a Human In The Loop"],tags:["ai-governance","military-tech"]},
-
-  {id:206,name:"CSW70 — Women's Access to Justice",region:"Global",year:2026,failed:false,
-   issue:"Gender Equality / Women's Rights",
-   description:"The 70th Session of the Commission on the Status of Women (CSW70), held March 9–19, 2026 at UN Headquarters, is the UN's largest annual gathering on gender equality. The priority theme is 'Ensuring and strengthening access to justice for all women and girls.' Over 10,000 delegates from government, civil society, and NGOs attend.",
-   whyNow:"The session happens at a moment of sharp global backlash against gender rights — rollback of abortion rights, femicide crises in Latin America, rollback of LGBTQ+ protections. The 'access to justice' theme directly engages legal system reform and discriminatory laws. This is a prime moment for feminist activists to set the global agenda.",
-   keyOrgs:[{name:"UN Women",url:"https://www.unwomen.org"},{name:"DAWN",url:"https://dawnnet.org"},{name:"Feminist Green New Deal coalition",url:"https://feministgreennewdeal.com"},{name:"AWID",url:"https://www.awid.org"}],
-   regulatoryWindow:"CSW70 Agreed Conclusions (adopted March 19, 2026) establish 5-year global policy benchmarks on women's access to justice. Key window to embed strong language on reproductive rights, GBV legal accountability.",
-   sources:[{title:"UN Women — CSW70",url:"https://www.unwomen.org/en/how-we-work/commission-on-the-status-of-women/csw70-2026",verified:true}],
-   ncrs:{tipping_threshold:6,conformity_trap_risk:5,benefit_visibility:7,penalty_reduction:8,broad_angle_potential:8,leader_persistence:7,overall_readiness:41},wefCategory:"Societal",deployWindow:"act-now",trajectory:"↑",
-   slogans:["#CSW70","#FeministFuture","#WomensRights","#GenderJustice"],tags:["gender-equality","human-rights"]},
-
-  {id:207,name:"UN Permanent Forum on Indigenous Issues (UNPFII 25)",region:"Global",year:2026,failed:false,
-   issue:"Indigenous Rights / Health",
-   description:"The 25th Session of UNPFII meets April 20–May 1, 2026 at UN Headquarters with the theme 'Ensuring Indigenous Peoples' health, including in the context of conflict.' This brings together Indigenous delegates, member states, and UN agencies to address Indigenous health rights intersecting with armed conflict, climate displacement, and territorial dispossession.",
-   whyNow:"Multiple ongoing crises intersect: Gaza conflict, Sudan, Myanmar, and Canada residential school health legacy. The theme explicitly connects health, conflict, and territorial rights. UNPFII recommendations carry formal status in UN system and can influence BBNJ, CBD, UNFCCC, and INC plastics processes.",
-   keyOrgs:[{name:"UN Permanent Forum on Indigenous Issues",url:"https://social.desa.un.org/issues/indigenous-peoples/unpfii"},{name:"International Indigenous Peoples Forum on Climate Change",url:"https://indigenousclimateportal.com"},{name:"Cultural Survival",url:"https://www.culturalsurvival.org"}],
-   regulatoryWindow:"UNPFII 25 recommendations (May 2026) formally submitted to ECOSOC and UN agencies. These influence BBNJ PrepCom, CBD COP, and HLPF SDG reviews. FPIC operationalization is the key battleground.",
-   sources:[{title:"UNPFII 25th Session — UN DESA",url:"https://social.desa.un.org/issues/indigenous-peoples/unpfii/25th-session",verified:true}],
-   ncrs:{tipping_threshold:5,conformity_trap_risk:5,benefit_visibility:7,penalty_reduction:9,broad_angle_potential:8,leader_persistence:7,overall_readiness:41},wefCategory:"Societal",deployWindow:"prepare",trajectory:"↑",
-   slogans:["#UNPFII25","#IndigenousRights","#FPIC","#NothingAboutUsWithoutUs"],tags:["indigenous-rights","health-equity"]},
-
-  {id:208,name:"Global Digital Compact — AI Governance Implementation",region:"Global",year:2026,failed:false,
-   issue:"Digital Governance / AI",
-   description:"The Global Digital Compact (GDC), adopted at the UN Summit of the Future (September 2024), is a comprehensive framework for digital cooperation and AI governance. 2026 is the first full year of GDC implementation, with civil society pushing for meaningful inclusion in AI governance forums, regulation of surveillance technologies, and bridging the digital divide.",
-   whyNow:"The GDC's AI provisions are being operationalized exactly as generative AI's social impacts are peaking. The ITU's AI for Good Global Summit (July 7–10, 2026, Geneva) is a major convergence point. Civil society is fighting to prevent GDC from becoming a pro-industry document.",
-   keyOrgs:[{name:"UN Office for Digital and Emerging Technologies",url:"https://www.un.org/digital-emerging-technologies"},{name:"Association for Progressive Communications",url:"https://www.apc.org"},{name:"Access Now",url:"https://www.accessnow.org"},{name:"Algorithm Watch",url:"https://algorithmwatch.org"}],
-   regulatoryWindow:"GDC implementation began January 2026. AI for Good Summit (July 2026) is first major accountability checkpoint. Internet Governance Forum 2026 will feature civil society GDC monitoring.",
-   sources:[{title:"Global Digital Compact — UN",url:"https://www.un.org/digital-emerging-technologies/global-digital-compact",verified:true},{title:"AI for Good Summit 2026",url:"https://aiforgood.itu.int/summit26/",verified:true}],
-   ncrs:{tipping_threshold:6,conformity_trap_risk:7,benefit_visibility:6,penalty_reduction:7,broad_angle_potential:8,leader_persistence:6,overall_readiness:40},wefCategory:"Technological",deployWindow:"watch",trajectory:"↑",
-   slogans:["#GlobalDigitalCompact","#AIGovernance","#DigitalJustice","#AIAccountability"],tags:["ai-governance","digital-rights"]},
-
-  {id:209,name:"UNCCD COP17 — Land Degradation and Desertification",region:"Global",year:2026,failed:false,
-   issue:"Land Rights / Desertification",
-   description:"The 17th Conference of the Parties to the UN Convention to Combat Desertification (UNCCD COP17) will be held in Ulaanbaatar, Mongolia, August 17–28, 2026. It focuses on land degradation, drought resilience, and desertification affecting over 3.2 billion people globally. This COP arrives as the UNCCD's Land Degradation Neutrality (LDN) targets approach the 2030 deadline.",
-   whyNow:"Mongolia hosting shifts the spotlight to Central Asian nomadic communities and the devastating impact of dzud (extreme cold and snow events). Civil society pushing for recognition of land rights, pastoralist communities, and the connection between land degradation and forced migration.",
-   keyOrgs:[{name:"UNCCD Secretariat",url:"https://www.unccd.int"},{name:"International Land Coalition",url:"https://www.landcoalition.org"},{name:"World Agroforestry",url:"https://www.worldagroforestry.org"}],
-   regulatoryWindow:"COP17 (Aug 2026) is the primary decision point for UNCCD drought protocol finalization, LDN progress review, and land rights commitments.",
-   sources:[{title:"UNCCD Convention to Combat Desertification",url:"https://www.unccd.int",verified:true}],
-   ncrs:{tipping_threshold:5,conformity_trap_risk:5,benefit_visibility:6,penalty_reduction:7,broad_angle_potential:7,leader_persistence:6,overall_readiness:36},wefCategory:"Environmental",deployWindow:"watch",trajectory:"↑",
-   slogans:["#UNCCDCOP17","#LandIsLife","#FightDesertification","#RestoreLand"],tags:["land-rights","climate-adaptation"]},
-
-  {id:210,name:"HLPF 2026 — SDG Accountability (Water, Energy, Cities)",region:"Global",year:2026,failed:false,
-   issue:"Sustainable Development / SDGs",
-   description:"The High-level Political Forum on Sustainable Development (HLPF 2026) meets July 6–15, 2026 at UN Headquarters. It will conduct in-depth reviews of SDGs 6 (water), 7 (energy), 9 (infrastructure), 11 (cities), and 17 (partnerships). 36 countries will present Voluntary National Reviews. With 4 years to the 2030 SDG deadline, this is a critical accountability moment.",
-   whyNow:"The SDG midpoint (2023) showed the world drastically off track — only 17% of SDG targets are on course. HLPF 2026 is the major follow-up accountability moment specifically for water, energy, and cities — three SDGs critical to climate adaptation and urban equity.",
-   keyOrgs:[{name:"UN DESA HLPF Secretariat",url:"https://hlpf.un.org/2026"},{name:"SDG Action Campaign",url:"https://www.sdgactioncampaign.org"},{name:"Global Policy Forum",url:"https://www.globalpolicy.org"}],
-   regulatoryWindow:"HLPF 2026 Ministerial Declaration (July 15, 2026) and country VNRs create accountability benchmarks.",
-   sources:[{title:"HLPF 2026 — Official",url:"https://hlpf.un.org/2026",verified:true}],
-   ncrs:{tipping_threshold:5,conformity_trap_risk:7,benefit_visibility:6,penalty_reduction:6,broad_angle_potential:7,leader_persistence:5,overall_readiness:36},wefCategory:"Societal",deployWindow:"watch",trajectory:"→",
-   slogans:["#HLPF2026","#SDGs2030","#LeaveNoOneBehind","#WaterForAll"],tags:["sdgs","development"]},
-
-  {id:211,name:"Universal Periodic Review (UPR) — Human Rights Accountability",region:"Global",year:2026,failed:false,
-   issue:"Human Rights",
-   description:"The Universal Periodic Review (UPR) is the UN mechanism reviewing every country's human rights record in rotating cycles. In 2026, three sessions (January, May, November) will review 42 countries including Australia, France, Germany, and Saudi Arabia. Civil society organizations submit 'stakeholder reports' that directly influence state recommendations.",
-   whyNow:"With global human rights backsliding — from LGBTQ+ rights rollbacks to crackdowns on environmental defenders — UPR 2026 provides concrete leverage mechanisms. Australia under review in January 2026 (as it holds COP31 presidency) creates a unique accountability moment.",
-   keyOrgs:[{name:"UPR Info NGO",url:"https://upr-info.org"},{name:"Amnesty International",url:"https://www.amnesty.org"},{name:"Human Rights Watch",url:"https://www.hrw.org"},{name:"CIVICUS",url:"https://civicus.org"}],
-   regulatoryWindow:"UPR stakeholder submissions due 6-8 months before each session. January 2026 session (Australia under review): leverage moment given COP31 presidency.",
-   sources:[{title:"UPR Info — States Under Review",url:"https://upr-info.org",verified:true}],
-   ncrs:{tipping_threshold:4,conformity_trap_risk:6,benefit_visibility:5,penalty_reduction:8,broad_angle_potential:7,leader_persistence:6,overall_readiness:36},wefCategory:"Societal",deployWindow:"watch",trajectory:"→",
-   slogans:["#UPR2026","#HumanRightsReview","#HoldGovernmentsAccountable"],tags:["human-rights","accountability"]},
-
-  // ===== CANADA CASES 2026 (IDs 250-260) =====
-
-  {id:250,name:"Alberta Sovereignty & Separation Movement",region:"Canada — Alberta",year:2026,failed:false,
-   issue:"Provincial Sovereignty / Separatism",
-   description:"The Alberta Prosperity Project (APP), a far-right separatist group, is collecting signatures under Danielle Smith's Citizen Initiative Act to trigger a fall 2026 referendum on Alberta leaving Canada. With a May 2 deadline to gather 177,732 valid signatures, the APP faces challenges. A competing 'Forever Canadian' petition gathered 456,365 signatures in 2025.",
-   whyNow:"The APP referendum push has a hard May 2026 deadline. The Carney-led Liberal federal government is viewed by many conservative Albertans as antithetical to Alberta's oil interests. A provincial election looms in 2027, making 2026 the critical inflection year.",
-   keyOrgs:[{name:"Alberta Prosperity Project",url:"https://www.albertaprosperityproject.ca"},{name:"Take Back Alberta",url:"https://www.takebackalberta.ca"},{name:"rabble.ca (coverage)",url:"https://rabble.ca/politics/canadian-politics/is-the-alberta-prosperity-project-having-trouble-getting-signatures-for-separation-petition/"}],
-   regulatoryWindow:"May 2, 2026 signature deadline under Citizen Initiative Act; constitutional courts will likely be involved. Provincial election 2027.",
-   sources:[{title:"rabble.ca — APP Signature Troubles",url:"https://rabble.ca/politics/canadian-politics/is-the-alberta-prosperity-project-having-trouble-getting-signatures-for-separation-petition/",verified:true},{title:"The Tyee — Preston Manning vs APP",url:"https://thetyee.ca/News/2026/03/02/Preston-Manning-Claps-Back-Alberta-Secession-Leader/",verified:true}],
-   ncrs:{tipping_threshold:5,conformity_trap_risk:7,benefit_visibility:6,penalty_reduction:4,broad_angle_potential:7,leader_persistence:8,overall_readiness:37},wefCategory:"Geopolitical",deployWindow:"act-now",trajectory:"→",
-   slogans:["#AlbertaFirst","#FreeAlberta"],tags:["separatism","canadian-politics"]},
-
-  {id:251,name:"Quebec Sovereignty Renaissance — Millennial Wave",region:"Canada — Quebec",year:2026,failed:false,
-   issue:"Provincial Sovereignty / Cultural Independence",
-   description:"A generational shift is underway in Quebec's independence movement. The Parti Québécois, polling ahead heading into the next provincial election, has revived referendum promises. A new Montreal café 'Club Pays' opened in March 2026 specifically as a hub for millennial and Gen Z sovereigntists, inspired by Catalonian independence cafés.",
-   whyNow:"PQ leads provincial polls ahead of 2026-2027 election. Canada's pivot toward national unity in the face of US tariffs has created both pressure on and against sovereigntism. The Catalonian cultural organizing model is being directly transplanted to Montreal.",
-   keyOrgs:[{name:"OUI Québec",url:"https://ouiquebec.qc.ca"},{name:"Parti Québécois",url:"https://pq.org"},{name:"Mouvement national des Québécoises et Québécois",url:"https://www.mnq.quebec"}],
-   regulatoryWindow:"Provincial election cycle (expected 2026-2027). A PQ majority would trigger legislative planning for a third referendum.",
-   sources:[{title:"CBC — Club Pays café opens",url:"https://www.cbc.ca/news/canada/montreal/oui-quebec-cafe-pays-9.7129150",verified:true}],
-   ncrs:{tipping_threshold:4,conformity_trap_risk:8,benefit_visibility:5,penalty_reduction:5,broad_angle_potential:7,leader_persistence:7,overall_readiness:36},wefCategory:"Geopolitical",deployWindow:"prepare",trajectory:"↑",
-   slogans:["#Indépendance","#OuiQuébec","Un pays, c'est une joie collective"],tags:["separatism","canadian-politics"]},
-
-  {id:252,name:"Canada-US Trade War — Buy Canadian Movement",region:"Canada — National",year:2026,failed:false,
-   issue:"Economic Sovereignty / Anti-Tariff",
-   description:"Donald Trump's imposition of broad tariffs on Canadian goods in 2025 triggered a surge of Canadian economic nationalism. 'Buy Canadian' campaigns swept social media and consumer behavior shifted measurably away from American products. The federal government under Mark Carney deployed retaliatory tariffs. Quebec SAQ began removing US liquor.",
-   whyNow:"As of March 2026, the tariff war is still active. Carney's minority Liberal government is defined partly by this conflict. Oil prices soaring post-Iran conflict create Alberta/Ottawa tensions while also giving Canada leverage. CUSMA/USMCA renegotiation window in late 2026.",
-   keyOrgs:[{name:"Council of Canadians",url:"https://canadians.org"},{name:"Canadian Labour Congress",url:"https://clc-ctc.ca"},{name:"Unifor",url:"https://www.unifor.org"}],
-   regulatoryWindow:"CUSMA/USMCA review deadline late 2026. Federal budget 2026 allocating funds for trade diversification.",
-   sources:[{title:"CBC — Quebec whisky moment",url:"https://www.cbc.ca/news/canada/montreal/quebec-whisky-moment-saq-9.7126593",verified:true},{title:"Policy Options — Carney hard choices",url:"https://policyoptions.irpp.org/2026/03/carney-davos-canada-hard-choices/",verified:true}],
-   ncrs:{tipping_threshold:8,conformity_trap_risk:3,benefit_visibility:9,penalty_reduction:7,broad_angle_potential:9,leader_persistence:8,overall_readiness:44},wefCategory:"Economic",deployWindow:"act-now",trajectory:"↑↑",
-   slogans:["#BuyCanadian","#CanadaStrong","Canada is not for sale","Elbows up"],tags:["trade-war","economic-sovereignty"]},
-
-  {id:253,name:"Canada Anti-Austerity Movement — Stop the Cuts",region:"Canada — National",year:2026,failed:false,
-   issue:"Fiscal Austerity / Public Services",
-   description:"The Council of Canadians launched a major 'Stop the Cuts' anti-austerity campaign in 2026, describing proposed federal cuts as '$25 billion per year less for public services with 40,000 jobs eliminated.' CUPE has led healthcare worker organizing including a March 2026 press conference against planned elimination of 50+ nursing jobs.",
-   whyNow:"The Carney Liberal government faces pressure to balance Canada's fiscal position amid trade war disruption. Ontario's structural underfunding of healthcare creates a pincer movement on public services. NDP has lost official party status (only 7 seats), weakening progressive opposition.",
-   keyOrgs:[{name:"Council of Canadians",url:"https://canadians.org"},{name:"CUPE",url:"https://cupe.ca"},{name:"Canadian Centre for Policy Alternatives",url:"https://www.policyalternatives.ca"}],
-   regulatoryWindow:"Federal budget Spring 2026; Ontario fall economic statement 2026; Ontario provincial election 2027.",
-   sources:[{title:"rabble.ca — Ottawa hospital cuts",url:"https://rabble.ca/labour/job-cuts-at-ottawa-hospital-show-deepening-crisis-of-underfunding-across-ontario/",verified:true}],
-   ncrs:{tipping_threshold:6,conformity_trap_risk:4,benefit_visibility:7,penalty_reduction:5,broad_angle_potential:8,leader_persistence:7,overall_readiness:37},wefCategory:"Societal",deployWindow:"act-now",trajectory:"↑",
-   slogans:["#StopTheCuts","#DefendPublicHealthcare","Healthcare is a right"],tags:["austerity","healthcare"]},
-
-  {id:254,name:"Alberta Drug Policy Wars — Harm Reduction vs. Recovery",region:"Canada — Alberta",year:2026,failed:false,
-   issue:"Drug Policy / Healthcare / Civil Rights",
-   description:"Alberta's UCP government under Danielle Smith is systematically closing overdose prevention sites in favour of a 'recovery-oriented system of care.' Red Deer's only OD prevention site closed in 2025; Calgary's is closing in 2026. A government-funded study claims closures didn't cause more deaths — but firefighters on the ground contradict this.",
-   whyNow:"The closure of Calgary's site in 2026 and the fight over Edmonton's remaining sites creates an acute confrontation window. Firefighters, harm reduction advocates, and healthcare professionals are openly contradicting government data. Federal government has leverage through the Canada Health Act.",
-   keyOrgs:[{name:"Moms Stop the Harm",url:"https://www.momsstoptheharm.com"},{name:"Harm Reduction International",url:"https://www.hri.global"},{name:"Canadian Drug Policy Coalition",url:"https://drugpolicy.ca"}],
-   regulatoryWindow:"Federal Canada Health Act enforcement; Alberta election 2027; ongoing court injunctions sought by harm reduction advocates.",
-   sources:[{title:"CBC — Red Deer OD site study",url:"https://www.cbc.ca/news/canada/edmonton/red-deer-overdose-prevention-closure-study-core-alberta-government-9.7128107",verified:true}],
-   ncrs:{tipping_threshold:5,conformity_trap_risk:8,benefit_visibility:6,penalty_reduction:5,broad_angle_potential:5,leader_persistence:9,overall_readiness:38},wefCategory:"Societal",deployWindow:"act-now",trajectory:"↑",
-   slogans:["#HarmReductionSavesLives","#KeepTheSites","The sites were working"],tags:["drug-policy","healthcare"]},
-
-  {id:255,name:"Alberta School Book Bans — Free Expression Under Attack",region:"Canada — Alberta",year:2026,failed:false,
-   issue:"Education / Press & Expression / LGBTQ+ Rights",
-   description:"Alberta's education minister issued a ministerial order in fall 2025 requiring all schools to remove material containing explicit depictions of sexual acts. By early 2026, at least 160 titles had been pulled from shelves — including graphic novel versions of The Handmaid's Tale, 1984, Sandman, and LGBTQ+ memoirs. Nearly three-quarters of all documented Canadian book challenges in 2025 occurred in Alberta.",
-   whyNow:"The ATA secured a court ruling in early 2026 (injunction decision being contested). The overlap with Alberta sovereignty movement is significant — these moves mirror US red-state culture war tactics. The Handmaid's Tale and 1984 being banned creates powerful symbolic resonance that crosses political lines.",
-   keyOrgs:[{name:"Alberta Teachers' Association",url:"https://www.teachers.ab.ca"},{name:"Centre for Free Expression",url:"https://cfe.torontomu.ca"},{name:"Canadian Civil Liberties Association",url:"https://ccla.org"}],
-   regulatoryWindow:"Active court injunctions through 2026. Federal human rights law may be invoked. Alberta election 2027.",
-   sources:[{title:"CBC — 160 titles pulled from Alberta schools",url:"https://www.cbc.ca/news/canada/edmonton/alberta-school-book-ban-order-graphic-novels-9.7118495",verified:true}],
-   ncrs:{tipping_threshold:6,conformity_trap_risk:6,benefit_visibility:7,penalty_reduction:5,broad_angle_potential:7,leader_persistence:8,overall_readiness:39},wefCategory:"Societal",deployWindow:"act-now",trajectory:"↑",
-   slogans:["#BooksNotBans","#FreedomToRead","#LetThemRead"],tags:["book-bans","free-expression","lgbtq"]},
-
-  {id:256,name:"Inuit & Northern Communities Housing Crisis — Nunavut Flash Point",region:"Canada — Nunavut / North",year:2026,failed:false,
-   issue:"Indigenous Rights / Housing / Northern Sovereignty",
-   description:"Nunavut faces an acute and worsening housing crisis with severe overcrowding in most communities. Nunavut MP Lori Idlout (formerly NDP, crossed to Liberals in March 2026) cited housing as her primary motivation for switching parties. The move brings Liberals two seats from a majority and is highly controversial among Nunavummiut.",
-   whyNow:"Idlout's floor-crossing creates an immediate political window: either Carney delivers visible housing results in Nunavut quickly, or Idlout loses all credibility with her constituents. This is a highly compressed political moment — 6-12 months to show results.",
-   keyOrgs:[{name:"Nunavut Tunngavik Incorporated",url:"https://www.tunngavik.com"},{name:"Inuit Tapiriit Kanatami",url:"https://www.itk.ca"},{name:"Qikiqtani Inuit Association",url:"https://www.qia.ca"}],
-   regulatoryWindow:"Federal budget spring 2026; Carney majority likely after April byelections creates legislative window. CMHC Northern Housing Strategy review underway.",
-   sources:[{title:"CBC — Nunavummiut react to Idlout",url:"https://www.cbc.ca/news/canada/north/nunavummiut-lori-idlout-9.7130019",verified:true},{title:"rabble.ca — Idlout crosses floor",url:"https://rabble.ca/politics/canadian-politics/new-democrats-feel-the-carney-burn-as-nunavut-mp-lori-idlout-crosses-floor-to-liberals/",verified:true}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:3,benefit_visibility:9,penalty_reduction:6,broad_angle_potential:6,leader_persistence:7,overall_readiness:38},wefCategory:"Societal",deployWindow:"act-now",trajectory:"↑",
-   slogans:["#NunavutHousing","#InuitPriority"],tags:["indigenous-rights","housing-crisis"]},
-
-  {id:257,name:"NDP Reconstruction & Left Realignment",region:"Canada — National",year:2026,failed:false,
-   issue:"Electoral Politics / Progressive Movement",
-   description:"Canada's NDP is undergoing a crisis of identity and institutional survival. After winning only 7 seats in the 2025 federal election, the party lost official party status. Avi Lewis (documentary filmmaker, son of Stephen Lewis) is leading in NDP leadership fundraising in March 2026. Nunavut MP Lori Idlout's defection to the Liberals signals ongoing collapse of the progressive parliamentary bloc.",
-   whyNow:"The NDP leadership race results will define whether Canada has a viable left-wing federal opposition for the next decade. With Carney commanding the center-left and Pierre Poilievre's Conservatives representing the right, the NDP risks being squeezed out of relevance.",
-   keyOrgs:[{name:"NDP Canada",url:"https://ndp.ca"},{name:"Canadian Centre for Policy Alternatives",url:"https://www.policyalternatives.ca"},{name:"rabble.ca",url:"https://rabble.ca"}],
-   regulatoryWindow:"NDP leadership race 2026. Without official party status, any byelection wins become existential. The party needs 12 seats to regain status.",
-   sources:[{title:"rabble.ca — Avi Lewis leads fundraising",url:"https://rabble.ca/politics/canadian-politics/avi-lewis-pulls-ahead-in-fundraising-as-end-of-federal-ndp-leadership-race-nears/",verified:true}],
-   ncrs:{tipping_threshold:5,conformity_trap_risk:5,benefit_visibility:5,penalty_reduction:6,broad_angle_potential:6,leader_persistence:7,overall_readiness:34},wefCategory:"Geopolitical",deployWindow:"prepare",trajectory:"→",
-   slogans:["#NDPRenewal","#LeftPopulism"],tags:["electoral-politics","progressive-movement"]},
-
-  {id:258,name:"UNDRIP Implementation Gap — Indigenous Rights Regression",region:"Canada — National",year:2026,failed:false,
-   issue:"Indigenous Rights / Anti-Racism / UNDRIP",
-   description:"Canada adopted UNDRIP through federal legislation in 2021 (Bill C-15). However, implementation remains slow and contested. In March 2026, Canada is closing its anti-hate offices — sending the wrong signal on racial equality. First Nations land rights, MMIWG2S action plan implementation, and FPIC requirements continue to generate flashpoints.",
-   whyNow:"The Carney government's first budget and legislative agenda will reveal whether UNDRIP implementation is genuinely prioritized. The closure of anti-hate offices in early 2026 signals potential rollback. AI-generated Indigenous cultural content is a new frontier of rights violation.",
-   keyOrgs:[{name:"Assembly of First Nations",url:"https://afn.ca"},{name:"Inuit Tapiriit Kanatami",url:"https://www.itk.ca"},{name:"Métis National Council",url:"https://www.metisnation.ca"},{name:"Amnesty International Canada",url:"https://www.amnesty.ca"}],
-   regulatoryWindow:"UNDRIP action plan annual reviews; Carney government first budget; specific FPIC court challenges at various stages.",
-   sources:[{title:"Policy Options — Closing anti-hate offices",url:"https://policyoptions.irpp.org/2026/03/closing-anti-hate-offices/",verified:true},{title:"CBC — AI Indigenous culture",url:"https://www.cbc.ca/news/indigenous/ai-indigenous-language-culture-9.7126508",verified:true}],
-   ncrs:{tipping_threshold:6,conformity_trap_risk:4,benefit_visibility:7,penalty_reduction:6,broad_angle_potential:7,leader_persistence:8,overall_readiness:38},wefCategory:"Societal",deployWindow:"act-now",trajectory:"→",
-   slogans:["#LandBack","#MMIWG2S","#UNDRIP","#Reconciliation"],tags:["indigenous-rights","human-rights"]},
-
-  {id:259,name:"Canada Housing Crisis — Tenant Rights & Unaffordability",region:"Canada — National",year:2026,failed:false,
-   issue:"Housing / Economic Rights",
-   description:"Canada's housing affordability crisis — among the worst in the G7 — continues to drive a growing tenant rights and housing justice movement. Average home prices remain 10-12x median income in Toronto and Vancouver. The Canadian Centre for Housing Rights released the first national study on discrimination in rental housing.",
-   whyNow:"Canada's annual inflation fell to 1.8% in February 2026, but housing costs remain structurally elevated. With Carney government potentially reaching a majority, advocates pushing for binding housing rights legislation. CCHR's new discrimination report provides fresh legal ammunition.",
-   keyOrgs:[{name:"Canadian Centre for Housing Rights",url:"https://housingrightscanada.com"},{name:"ACORN Canada",url:"https://www.acorncanada.org"},{name:"Wellesley Institute",url:"https://www.wellesleyinstitute.com"}],
-   regulatoryWindow:"Carney government housing legislation expected 2026-2027. CMHC mandate review. Provincial eviction moratorium debates in BC and Ontario.",
-   sources:[{title:"CCHR — Discrimination in rental housing",url:"https://housingrightscanada.com/reports/measuring-discrimination-in-rental-housing-across-canada/",verified:true}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:3,benefit_visibility:8,penalty_reduction:7,broad_angle_potential:9,leader_persistence:8,overall_readiness:42},wefCategory:"Economic",deployWindow:"act-now",trajectory:"↑",
-   slogans:["#HousingIsARight","#RentControl","#EndRenovictions"],tags:["housing-crisis","economic-justice"]},
-
-  {id:260,name:"Canada Climate Policy — Post-Carbon Tax, Industrial Strategy",region:"Canada — National",year:2026,failed:false,
-   issue:"Climate / Energy / Just Transition",
-   description:"After the political controversy and eventual scrapping of the consumer carbon tax by the Carney government, Canada's climate movement faces a strategic pivot. Policy attention shifted to industrial emissions, building codes, clean electricity regulations, and climate adaptation. Alberta's UCP weakened water basin protections in March 2026. ATCO wrote down $408M in wind and solar assets due to Alberta power policy changes.",
-   whyNow:"The Iran-US war has caused global oil prices to soar — creating both a window and a challenge for Canadian climate action. The Carney government is a former Bank of England governor who coined the 'tragedy of the horizon' on climate — there is a unique opportunity to anchor industrial climate policy.",
-   keyOrgs:[{name:"Environmental Defence Canada",url:"https://environmentaldefence.ca"},{name:"David Suzuki Foundation",url:"https://davidsuzuki.org"},{name:"Clean Prosperity",url:"https://cleanprosperity.ca"}],
-   regulatoryWindow:"Federal Clean Electricity Regulations 2026; Oil and Gas Emissions Cap; Clean Economy legislation under potential Carney majority.",
-   sources:[{title:"Policy Options — Climate adaptation barriers",url:"https://policyoptions.irpp.org/2026/03/climate-adaptation-canada-barriers/",verified:true},{title:"CBC — Alberta river basins",url:"https://www.cbc.ca/news/canada/calgary/alberta-river-basins-peace-slave-athabasca-basin-water-act-9.7128174",verified:true}],
-   ncrs:{tipping_threshold:7,conformity_trap_risk:5,benefit_visibility:6,penalty_reduction:6,broad_angle_potential:7,leader_persistence:8,overall_readiness:39},wefCategory:"Environmental",deployWindow:"prepare",trajectory:"↑",
-   slogans:["#ClimateAction","#JustTransition","#CleanEconomy"],tags:["climate","just-transition"]}
-];
-
-// Load cases.json and merge with inline 2026 cases
+// Loading plastics policy data...
 let casesDataLoaded = false;
 function loadCasesData() {
   fetch('cases.json')
@@ -2256,61 +1824,9 @@ const FORECAST_FALLBACK_DATA = {
 
 // ===== CANDIDATES, PRIORITY MOVEMENTS, KEY ACTORS, PATTERNS =====
 const CANDIDATES=[
-  {
-    name:'Anti-Authoritarianism / Democracy',
-    score:10,status:'hot',
-    desc:'25M+ in US streets. ACLU filed 400+ legal challenges.',
-    description:'The United States is experiencing its largest sustained protest movement since the civil rights era, with over 25 million people mobilizing against democratic backsliding, executive overreach, and institutional capture. The movement spans labor unions, legal organizations, faith communities, and spontaneous citizen action.',
-    whyNow:'Courts are being packed, civil service protections gutted, and federal agencies dismantled in real time. The 2026 midterm elections represent the first electoral accountability moment. Every week of inaction normalizes the abnormal.',
-    keyOrgs:[{name:'ACLU',url:'https://www.aclu.org'},{name:'Protect Democracy',url:'https://protectdemocracy.org'},{name:'Indivisible',url:'https://indivisible.org'},{name:'State attorneys general coalition',url:'https://naag.org'}],
-    regulatoryWindow:'November 2026 midterm elections — first electoral test. Federal court challenges ongoing through 2026-2027.',
-    sources:[{title:'ACLU — Cases & Advocacy',url:'https://www.aclu.org/cases'},{title:'Protect Democracy — Authoritarian Playbook',url:'https://protectdemocracy.org/work/the-authoritarian-playbook/'},{title:'NY Times — Democracy Protests Tracker',url:'https://www.nytimes.com/news-event/trump-second-term'}],
-    ncrs:{tipping_threshold:9,conformity_trap_risk:8,benefit_visibility:9,penalty_reduction:6,broad_angle_potential:9,leader_persistence:8,overall_readiness:49}
-  },
-  {
-    name:'Fast Fashion / Atacama / Shein IPO',
-    score:8,status:'hot',
-    desc:'Shein London IPO under UK Parliament scrutiny over supply chain labor.',
-    description:'The Atacama Desert in Chile has become a global symbol of fast fashion\'s end-of-life crisis — mountains of discarded clothes from Shein, Zara, and H&M pile up in one of the most biodiverse regions on Earth. Shein\'s attempted London IPO is a choke point for accountability, with UK parliamentarians demanding supply chain transparency.',
-    whyNow:'Shein\'s IPO timeline creates a concrete accountability window. New EU textile labeling rules require extended producer responsibility by 2025-2026. Chile passed anti-fast-fashion legislation. Internal documents show Shein knew about labor violations.',
-    keyOrgs:[{name:'Fashion Revolution',url:'https://www.fashionrevolution.org'},{name:'Clean Clothes Campaign',url:'https://cleanclothes.org'},{name:'Remake',url:'https://remake.world'},{name:'Ellen MacArthur Foundation',url:'https://www.ellenmacarthurfoundation.org'}],
-    regulatoryWindow:'EU Extended Producer Responsibility for textiles (2025-2026). UK Parliament Shein IPO scrutiny. Chile textile waste law already passed.',
-    sources:[{title:'The Guardian — Atacama Desert Clothes Dump',url:'https://www.theguardian.com/environment/2023/nov/08/atacama-desert-fast-fashion-dumping-ground'},{title:'Fashion Revolution — Who Made My Clothes',url:'https://www.fashionrevolution.org/about/transparency/'},{title:'Business of Fashion — Shein IPO Controversy',url:'https://www.businessoffashion.com/articles/sustainability/shein-ipo-london-scrutiny/'}],
-    ncrs:{tipping_threshold:9,conformity_trap_risk:9,benefit_visibility:7,penalty_reduction:8,broad_angle_potential:8,leader_persistence:5,overall_readiness:46}
-  },
-  {
-    name:'Loss & Damage / Climate Finance',
-    score:8,status:'warm',
-    desc:'L&D Fund operational but only $700M pledged vs $400B/year needed.',
-    description:'The Loss and Damage Fund — a historic acknowledgment that rich nations owe compensation for climate harm already done to vulnerable nations — was established at COP27 but remains catastrophically underfunded. The $700 million pledged represents less than 0.2% of the estimated $400 billion annual need. Meanwhile, the Pacific ICJ advisory opinion (July 2025) has created new legal leverage.',
-    whyNow:'The ICJ advisory opinion creates binding legal obligations for the first time. COP31 in Australia (a coal exporter) in November 2026 is a compound pressure moment. Pacific Island nations have moral authority and international legal standing simultaneously.',
-    keyOrgs:[{name:'Pacific Islands Forum',url:'https://www.forumsec.org'},{name:'Loss and Damage Collaboration',url:'https://www.lossanddamagecollaboration.org'},{name:'V20 Vulnerable Group',url:'https://www.v-20.org'},{name:'Climate Action Network',url:'https://climatenetwork.org'}],
-    regulatoryWindow:'COP31 Australia November 2026. ICJ follow-on litigation building. G7/G20 finance negotiations ongoing.',
-    sources:[{title:'ICJ — Climate Change Advisory Opinion',url:'https://www.icj-cij.org/case/187'},{title:'Loss and Damage Collaboration',url:'https://www.lossanddamagecollaboration.org'},{title:'Carbon Brief — L&D Fund Analysis',url:'https://www.carbonbrief.org/qa-the-new-loss-and-damage-fund/'}],
-    ncrs:{tipping_threshold:7,conformity_trap_risk:6,benefit_visibility:8,penalty_reduction:5,broad_angle_potential:8,leader_persistence:8,overall_readiness:42}
-  },
-  {
-    name:'Plastics Treaty STALLED',
-    score:7,status:'warm',
-    desc:'INC-5.1 Busan FAILED. Deep divide: High Ambition Coalition vs petrostate bloc.',
-    description:'The global plastics treaty negotiations collapsed at INC-5.1 in Busan in November 2024, with petrostate bloc nations (Russia, Saudi Arabia, Iran) blocking consensus. The High Ambition Coalition of 100+ nations wants binding production caps; petrostate nations want only recycling standards. This is the same divide that stalled climate talks for decades.',
-    whyNow:'INC-5.2 is scheduled for 2025. Microplastics are now found in human blood, breast milk, and placentas — making this a health issue, not just environmental. The same plastic industry documents-as-tobacco-moment strategy that worked with Big Tobacco is emerging.',
-    keyOrgs:[{name:'UNEP INC Secretariat',url:'https://www.unep.org/inc-plastic-pollution'},{name:'High Ambition Coalition',url:'https://www.hacfornature.org'},{name:'Break Free From Plastic',url:'https://www.breakfreefromplastic.org'},{name:'CIEL',url:'https://www.ciel.org'}],
-    regulatoryWindow:'INC-5.2 resumed negotiations (2025). EU PPWR (Packaging and Packaging Waste Regulation) passed 2024.',
-    sources:[{title:'UNEP — Global Plastics Treaty Negotiations',url:'https://www.unep.org/inc-plastic-pollution'},{title:'The Guardian — Busan Talks Collapse',url:'https://www.theguardian.com/environment/2024/dec/02/un-plastic-pollution-treaty-talks-collapse-busan'},{title:'Break Free From Plastic Annual Report',url:'https://www.breakfreefromplastic.org/plastic-waste-audit-report-2023/'}],
-    ncrs:{tipping_threshold:6,conformity_trap_risk:5,benefit_visibility:8,penalty_reduction:5,broad_angle_potential:8,leader_persistence:6,overall_readiness:38}
-  },
-  {
-    name:'Kenya Gen Z Model',
-    score:8,status:'warm',
-    desc:'June-July 2024 uprising forced Ruto to withdraw Finance Bill.',
-    description:'Kenya\'s June-July 2024 uprising — leaderless, TikTok-organized, Gen Z-led — forced President Ruto to withdraw the Finance Bill within 48 hours of parliament storming. This is the first successful Gen Z-native revolution: no legacy NGOs, no political parties, just digital coordination and radical transparency. The model is now being studied and replicated across Africa.',
-    whyNow:'The model is spreading: similar youth-led digital movements are emerging in Uganda, Nigeria, and Ghana. The structural conditions (youth unemployment, digital connectivity, austerity budgets) are identical across Sub-Saharan Africa. The playbook has been documented and shared.',
-    keyOrgs:[{name:'PAWA254',url:'https://pawa254.org'},{name:'Amnesty International Kenya',url:'https://www.amnesty.or.ke'},{name:'Article 19 Africa',url:'https://www.article19.org/africa/'}],
-    regulatoryWindow:'Kenyan constitutional reform windows. AU youth engagement frameworks. IMF austerity conditions driving next Finance Bill equivalents across continent.',
-    sources:[{title:'The Atlantic — Kenya\'s Gen Z Revolution',url:'https://www.theatlantic.com/international/archive/2024/07/kenya-protests-gen-z/679114/'},{title:'Al Jazeera — Finance Bill Protests',url:'https://www.aljazeera.com/news/2024/6/25/kenya-protests-finance-bill'},{title:'BBC Africa — Ruto Withdraws Finance Bill',url:'https://www.bbc.com/news/articles/c3ggl89pz9lo'}],
-    ncrs:{tipping_threshold:8,conformity_trap_risk:8,benefit_visibility:8,penalty_reduction:6,broad_angle_potential:8,leader_persistence:7,overall_readiness:45}
-  }
+  {name: 'UN Global Plastics Treaty (INC)', score: 9, status: 'hot', desc: 'INC negotiations ongoing. Petrostate bloc blocking binding treaty at Busan.', ncrs: {tipping_threshold:8, conformity_trap_risk:6, benefit_visibility:9, penalty_reduction:7, broad_angle_potential:9, leader_persistence:8, overall_readiness:47}},
+  {name: 'US Break Free From Plastic Pollution Act', score: 8, status: 'hot', desc: 'Federal bill mandating EPR and phasing out single-use plastics.', ncrs: {tipping_threshold:7, conformity_trap_risk:6, benefit_visibility:8, penalty_reduction:6, broad_angle_potential:8, leader_persistence:7, overall_readiness:42}},
+  {name: 'EU Packaging & Packaging Waste Regulation (PPWR)', score: 8, status: 'warm', desc: 'EU mandate for reuse targets and recycled content across all packaging.', ncrs: {tipping_threshold:6, conformity_trap_risk:5, benefit_visibility:8, penalty_reduction:7, broad_angle_potential:8, leader_persistence:8, overall_readiness:42}}
 ];
 
 const PRIORITY_MOVEMENTS = [
@@ -2403,7 +1919,7 @@ const ECOSYSTEM_FALLBACK={domains:[{name:'Climate & Environment',orgs:[{name:'UN
 // ===== HELPER FUNCTIONS =====
 function getRegionGroup(r){const x=(r||'').toLowerCase();if(x.includes('global'))return'Global';if(['nigeria','kenya','sudan','africa'].some(y=>x.includes(y)))return'Africa/MENA';if(['india','hong kong','asia','pacific'].some(y=>x.includes(y)))return'Asia/Pacific';if(['chile','brazil','united states','america'].some(y=>x.includes(y)))return'Americas';if(['uk','france','europe'].some(y=>x.includes(y)))return'Europe';return'Global';}
 let filteredCases=[],currentSort='score',currentPage=1;const PAGE_SIZE=20;
-function scoreColor(p){return p>=80?'#ff6b6b':p>=50?'#ffd93d':'#00d4aa';}
+function scoreColor(p){return p>=80?'#ff6b6b':p>=50?'#ffd93d':'#0ea5e9';}
 function outcomeLabel(n){return['Suppressed','Awareness Only','Partial Win','Cultural Shift','Major Win','Full Change'][n]||'Unknown';}
 function getPastMovementBadge(c) {
   // Use outcome_score from enriched data (0-5 scale)
@@ -2646,7 +2162,7 @@ function renderForecast() {
         <div class="calendar-event-date">${e.date}</div>
         <div class="calendar-event-title">${e.title}</div>
         ${e.desc ? `<div style="font-size:10px;color:var(--text-muted);margin:4px 0;line-height:1.4;">${e.desc.substring(0,100)}…</div>` : ''}
-        <div class="calendar-event-movements" style="margin-top:4px;">${e.movements.map(m => `<span style="display:inline-block;background:rgba(0,212,170,0.1);color:var(--accent);border-radius:3px;padding:1px 5px;margin:1px;font-size:9px;">${m}</span>`).join('')}</div>
+        <div class="calendar-event-movements" style="margin-top:4px;">${e.movements.map(m => `<span style="display:inline-block;background:rgba(14,165,233,0.1);color:var(--accent);border-radius:3px;padding:1px 5px;margin:1px;font-size:9px;">${m}</span>`).join('')}</div>
         ${e.orgs ? `<div style="font-size:9px;color:var(--text-muted);margin-top:5px;border-top:1px solid var(--border);padding-top:4px;">🤝 ${e.orgs.substring(0,60)}…</div>` : ''}
       </div>`).join('')}</div>`;
   });
@@ -2759,7 +2275,7 @@ function openForecastModal(y, i) {
           <div class="enriched-actor-list">${actors.map(a => {
             const name = typeof a === 'object' ? a.name : a;
             const verified = typeof a === 'object' ? a.verified : null;
-            const badge = verified === true ? '<span style="color:#00d4aa;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
+            const badge = verified === true ? '<span style="color:#0ea5e9;margin-left:3px;">✓</span>' : verified === 'implied' ? '<span style="color:#ffd93d;margin-left:3px;">~</span>' : '';
             return `<span class="enriched-actor-tag">${name}${badge}</span>`;
           }).join('')}</div>
         </div>`;
@@ -3437,7 +2953,7 @@ document.addEventListener('keydown', (e) => {
   <div class="report-modal">
     <button class="report-modal-close" id="report-modal-close">×</button>
     <div class="report-modal-title">Suggest a correction</div>
-    <div class="report-modal-subtitle">Help us keep the data accurate. Paste a link, share a fact, or describe what's wrong.</div>
+    <div class="report-modal-subtitle">Know about a plastic bill, ban, or campaign we're missing? Share it here. Paste a link, share a fact, or describe what's wrong.</div>
     
     <div class="report-context" id="report-context" style="display:none;">
       Reporting on: <strong id="report-case-name"></strong>
